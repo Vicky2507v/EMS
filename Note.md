@@ -1,0 +1,5 @@
+-- New Task --
+- Apply DTO
+- Logging
+- Swagger
+- JUnit 5
