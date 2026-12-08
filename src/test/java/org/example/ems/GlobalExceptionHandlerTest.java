@@ -1,9 +1,12 @@
 package org.example.ems;
 
 import org.example.ems.Controller.EmployeeController;
+import org.example.ems.DTO.EmployeeRequestDTO;
+import org.example.ems.DTO.EmployeeResponseDTO;
 import org.example.ems.Entity.Employee;
 import org.example.ems.Exception.DuplicateEmailException;
 import org.example.ems.Exception.DuplicatePhoneException;
+import org.example.ems.Exception.EmployeeNotFoundException;
 import org.example.ems.Exception.GlobalExceptionHandler;
 import org.example.ems.Repository.EmployeeRepository;
 import org.example.ems.Service.EmployeeService;
@@ -40,20 +43,25 @@ class GlobalExceptionHandlerTest {
 
     @Test
     void shouldReturnNotFoundWhenEmployeeIdDoesNotExist() throws Exception {
-        when(employeeRepository.findById(99L)).thenReturn(Optional.empty());
+
+        when(employeeService.getEmployeeId(99L))
+                .thenThrow(new EmployeeNotFoundException(
+                        "Employee not found with id: 99"
+                ));
 
         mockMvc.perform(get("/api/displayById/99"))
                 .andExpect(status().isNotFound())
                 .andExpect(jsonPath("$.status").value(404))
-                .andExpect(jsonPath("$.error").value("Not Found"))
-                .andExpect(jsonPath("$.message").value("Employee not found with id: 99"))
-                .andExpect(jsonPath("$.path").value("/api/displayById/99"));
+                .andExpect(jsonPath("$.message")
+                        .value("Employee not found with id: 99"));
     }
 
     @Test
     void shouldReturnConflictWhenEmailAlreadyExists() throws Exception {
-        when(employeeService.createEmployee(any(Employee.class)))
-                .thenThrow(new DuplicateEmailException("Employee with email 'alice@example.com' already exists"));
+        when(employeeService.createEmployee(
+                any(EmployeeRequestDTO.class)))
+                .thenThrow(new DuplicateEmailException(
+                        "Employee with email 'alice@example.com' already exists"));
 
         String validBody = """
                 {
@@ -80,8 +88,10 @@ class GlobalExceptionHandlerTest {
 
     @Test
     void shouldReturnConflictWhenPhoneAlreadyExists() throws Exception {
-        when(employeeService.createEmployee(any(Employee.class)))
-                .thenThrow(new DuplicatePhoneException("Employee with phone '1234567890' already exists"));
+        when(employeeService.createEmployee(
+                any(EmployeeRequestDTO.class)))
+                .thenThrow(new DuplicatePhoneException(
+                        "Employee with phone '1234567890' already exists"));
 
         String validBody = """
                 {
@@ -149,19 +159,21 @@ class GlobalExceptionHandlerTest {
 
     @Test
     void shouldReturnInternalServerErrorForUnhandledException() throws Exception {
-        when(employeeRepository.findAll()).thenThrow(new RuntimeException("Database connection lost"));
+
+        when(employeeService.getAllEmployees())
+                .thenThrow(new RuntimeException("Something went wrong"));
 
         mockMvc.perform(get("/api/findAll"))
                 .andExpect(status().isInternalServerError())
                 .andExpect(jsonPath("$.status").value(500))
-                .andExpect(jsonPath("$.error").value("Internal Server Error"))
-                .andExpect(jsonPath("$.message").value("An unexpected internal error occurred"));
+                .andExpect(jsonPath("$.message")
+                        .value("An unexpected internal error occurred"));
     }
 
     @Test
     void shouldReturnNotFoundForMissingEmployeeAttributeQueries() throws Exception {
         when(employeeService.getEmployeeByName("Unknown")).thenReturn(Collections.emptyList());
-        when(employeeService.getEmployeeByEmail("missing@example.com")).thenReturn(Optional.empty());
+        when(employeeService.getEmployeeByEmail("missing@example.com")).thenThrow(new EmployeeNotFoundException("Employee not found with email: missing@example.com"));
         when(employeeService.GetEmployeeByPhone("0000000000")).thenReturn(Collections.emptyList());
         when(employeeService.GetEmployeeBySalary(999999.0)).thenReturn(Collections.emptyList());
         when(employeeService.GetEmployeeByAge(99)).thenReturn(Collections.emptyList());

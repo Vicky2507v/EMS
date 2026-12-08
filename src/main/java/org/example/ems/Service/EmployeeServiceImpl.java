@@ -1,126 +1,261 @@
+
 package org.example.ems.Service;
 
+import org.example.ems.DTO.EmployeeRequestDTO;
+import org.example.ems.DTO.EmployeeResponseDTO;
 import org.example.ems.Entity.Employee;
 import org.example.ems.Exception.DuplicateEmailException;
 import org.example.ems.Exception.DuplicatePhoneException;
 import org.example.ems.Exception.EmployeeNotFoundException;
 import org.example.ems.Repository.EmployeeRepository;
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.data.domain.Page;
+
 import org.springframework.stereotype.Service;
-import org.springframework.data.domain.Pageable;
 
 import java.util.List;
-import java.util.Optional;
+import java.util.stream.Collectors;
 
 @Service
 public class EmployeeServiceImpl implements EmployeeService {
 
-    @Autowired
-    private EmployeeRepository employeeRepository;
+    private final EmployeeRepository employeeRepository;
 
-    public boolean createEmployee(Employee employee) {
-            if(employee.getName() == null || employee.getDepartment() == null ||
-                    employee.getEmail() == null || employee.getName().isEmpty() || employee.getDepartment().isEmpty() || employee.getEmail().isEmpty()) {
-                return false;
-            }
-            if (employeeRepository.findEmployeeByEmail(employee.getEmail()).isPresent()) {
-                throw new DuplicateEmailException("Employee with email '" + employee.getEmail() + "' already exists");
-            }
-            if (employee.getPhone() != null && !employeeRepository.findEmployeeByPhone(employee.getPhone()).isEmpty()) {
-                throw new DuplicatePhoneException("Employee with phone '" + employee.getPhone() + "' already exists");
-            }
-            employeeRepository.save(employee);
-            return true;
-   }
-
-    public boolean deleteEmployee(Employee employee) {
-
-        if(employeeRepository.existsById(employee.getId())) {
-            employeeRepository.deleteById(employee.getId());
-            return true;
-        } else {
-            return false;
-        }
-
+    public EmployeeServiceImpl(EmployeeRepository employeeRepository) {
+        this.employeeRepository = employeeRepository;
     }
 
-    public Optional<Employee> getEmployeeId(Employee employee) {
+    // DTO TO ENTITY
+    private Employee convertToEntity(EmployeeRequestDTO dto) {
 
-        if(employeeRepository.existsById(employee.getId())) {
-            return employeeRepository.findById(employee.getId());
-        } else {
-            return Optional.empty();
-        }
+        Employee employee = new Employee();
+
+        employee.setName(dto.getName());
+        employee.setDepartment(dto.getDepartment());
+        employee.setEmail(dto.getEmail());
+        employee.setPhone(dto.getPhone());
+        employee.setSalary(dto.getSalary());
+        employee.setAge(dto.getAge());
+        employee.setDesignation(dto.getDesignation());
+        employee.setGender(dto.getGender());
+
+        return employee;
     }
 
-    public List<Employee> getAllEmployees() {
+    // ENTITY TO DTO
+    private EmployeeResponseDTO convertToDTO(Employee employee) {
 
-        return employeeRepository.findAll();
+        EmployeeResponseDTO dto = new EmployeeResponseDTO();
 
+        dto.setId(employee.getId());
+        dto.setName(employee.getName());
+        dto.setDepartment(employee.getDepartment());
+        dto.setEmail(employee.getEmail());
+        dto.setPhone(employee.getPhone());
+        dto.setSalary(employee.getSalary());
+        dto.setAge(employee.getAge());
+        dto.setDesignation(employee.getDesignation());
+        dto.setGender(employee.getGender());
+
+        return dto;
     }
 
-    public boolean updateEmployee(Employee employee) {
+    // CREATE EMPLOYEE
+    @Override
+    public EmployeeResponseDTO createEmployee(EmployeeRequestDTO dto) {
 
-        if (!employeeRepository.existsById(employee.getId())) {
-            throw new EmployeeNotFoundException("Employee not found with id: " + employee.getId());
+        if (employeeRepository.findEmployeeByEmail(dto.getEmail()).isPresent()) {
+            throw new DuplicateEmailException(
+                    "Employee with email '" + dto.getEmail() + "' already exists"
+            );
         }
 
-        employeeRepository.findEmployeeByEmail(employee.getEmail())
-                .filter(existing -> !existing.getId().equals(employee.getId()))
+        if (dto.getPhone() != null &&
+                !employeeRepository.findEmployeeByPhone(dto.getPhone()).isEmpty()) {
+
+            throw new DuplicatePhoneException(
+                    "Employee with phone '" + dto.getPhone() + "' already exists"
+            );
+        }
+
+        Employee employee = convertToEntity(dto);
+
+        Employee savedEmployee = employeeRepository.save(employee);
+
+        return convertToDTO(savedEmployee);
+    }
+
+    // DELETE EMPLOYEE
+    @Override
+    public boolean deleteEmployee(Long id) {
+
+        Employee employee = employeeRepository.findById(id)
+                .orElseThrow(() ->
+                        new EmployeeNotFoundException(
+                                "Employee not found with id: " + id
+                        )
+                );
+
+        employeeRepository.delete(employee);
+
+        return true;
+    }
+
+    // GET EMPLOYEE BY ID
+    @Override
+    public EmployeeResponseDTO getEmployeeId(Long id) {
+
+        Employee employee = employeeRepository.findById(id)
+                .orElseThrow(() ->
+                        new EmployeeNotFoundException(
+                                "Employee not found with id: " + id
+                        )
+                );
+
+        return convertToDTO(employee);
+    }
+
+    // GET ALL EMPLOYEES
+    @Override
+    public List<EmployeeResponseDTO> getAllEmployees() {
+
+        return employeeRepository.findAll()
+                .stream()
+                .map(this::convertToDTO)
+                .collect(Collectors.toList());
+    }
+
+    // UPDATE EMPLOYEE
+    @Override
+    public EmployeeResponseDTO updateEmployee(
+            Long id, EmployeeRequestDTO dto) {
+
+        Employee employee = employeeRepository.findById(id)
+                .orElseThrow(() ->
+                        new EmployeeNotFoundException(
+                                "Employee not found with id: " + id
+                        )
+                );
+
+        // Check duplicate email
+        employeeRepository.findEmployeeByEmail(dto.getEmail())
+                .filter(existing -> !existing.getId().equals(id))
                 .ifPresent(existing -> {
-                    throw new DuplicateEmailException("Employee with email '" + employee.getEmail() + "' already exists");
+                    throw new DuplicateEmailException(
+                            "Employee with email '" + dto.getEmail() + "' already exists"
+                    );
                 });
 
-        if (employee.getPhone() != null) {
-            boolean phoneInUseByOther = employeeRepository.findEmployeeByPhone(employee.getPhone()).stream()
-                    .anyMatch(existing -> !existing.getId().equals(employee.getId()));
+        // Check duplicate phone
+        if (dto.getPhone() != null) {
+
+            boolean phoneInUseByOther =
+                    employeeRepository.findEmployeeByPhone(dto.getPhone())
+                            .stream()
+                            .anyMatch(existing ->
+                                    !existing.getId().equals(id));
+
             if (phoneInUseByOther) {
-                throw new DuplicatePhoneException("Employee with phone '" + employee.getPhone() + "' already exists");
+                throw new DuplicatePhoneException(
+                        "Employee with phone '" + dto.getPhone() + "' already exists"
+                );
             }
         }
 
-        employeeRepository.save(employee);
-        return true;
+        employee.setName(dto.getName());
+        employee.setDepartment(dto.getDepartment());
+        employee.setEmail(dto.getEmail());
+        employee.setPhone(dto.getPhone());
+        employee.setSalary(dto.getSalary());
+        employee.setAge(dto.getAge());
+        employee.setDesignation(dto.getDesignation());
+        employee.setGender(dto.getGender());
 
+        Employee updatedEmployee = employeeRepository.save(employee);
+
+        return convertToDTO(updatedEmployee);
     }
 
-    public List<Employee> getEmployeeDepartment(String department) {
+    // GET EMPLOYEE BY DEPARTMENT
+    @Override
+    public List<EmployeeResponseDTO> getEmployeeDepartment(String department) {
 
-        return employeeRepository.findByDepartment(department);
-
+        return employeeRepository.findByDepartment(department)
+                .stream()
+                .map(this::convertToDTO)
+                .collect(Collectors.toList());
     }
 
-    public List<Employee> getEmployeeByName(String name) {
+    // GET EMPLOYEE BY NAME
+    @Override
+    public List<EmployeeResponseDTO> getEmployeeByName(String name) {
 
-        return employeeRepository.findEmployeeByName(name);
-
+        return employeeRepository.findEmployeeByName(name)
+                .stream()
+                .map(this::convertToDTO)
+                .collect(Collectors.toList());
     }
 
-    public Optional<Employee> getEmployeeByEmail(String email) {
+    // GET EMPLOYEE BY EMAIL
+    @Override
+    public EmployeeResponseDTO getEmployeeByEmail(String email) {
 
-        return employeeRepository.findEmployeeByEmail(email);
+        Employee employee = employeeRepository.findEmployeeByEmail(email)
+                .orElseThrow(() ->
+                        new EmployeeNotFoundException(
+                                "Employee not found with email: " + email
+                        )
+                );
 
+        return convertToDTO(employee);
     }
 
-    public List<Employee> GetEmployeeByPhone(String phone) {
-        return employeeRepository.findEmployeeByPhone(phone);
+    // GET EMPLOYEE BY PHONE
+    @Override
+    public List<EmployeeResponseDTO> GetEmployeeByPhone(String phone) {
+
+        return employeeRepository.findEmployeeByPhone(phone)
+                .stream()
+                .map(this::convertToDTO)
+                .collect(Collectors.toList());
     }
 
-    public List<Employee> GetEmployeeBySalary(Double salary) {
-        return employeeRepository.findEmployeeBySalary(salary);
+    // GET EMPLOYEE BY SALARY
+    @Override
+    public List<EmployeeResponseDTO> GetEmployeeBySalary(Double salary) {
+
+        return employeeRepository.findEmployeeBySalary(salary)
+                .stream()
+                .map(this::convertToDTO)
+                .collect(Collectors.toList());
     }
 
-    public List<Employee> GetEmployeeByAge(int age) {
-        return employeeRepository.findEmployeeByAge(age);
+    // GET EMPLOYEE BY AGE
+    @Override
+    public List<EmployeeResponseDTO> GetEmployeeByAge(int age) {
+
+        return employeeRepository.findEmployeeByAge(age)
+                .stream()
+                .map(this::convertToDTO)
+                .collect(Collectors.toList());
     }
 
-    public List<Employee> findEmployeeByDesignation(String designation) {
-        return employeeRepository.findEmployeeByDesignation(designation);
+    // GET EMPLOYEE BY DESIGNATION
+    @Override
+    public List<EmployeeResponseDTO> findEmployeeByDesignation(
+            String designation) {
+
+        return employeeRepository.findEmployeeByDesignation(designation)
+                .stream()
+                .map(this::convertToDTO)
+                .collect(Collectors.toList());
     }
 
-    public List<Employee> findEmployeeByGender(String gender) {
-        return employeeRepository.findEmployeeByGender(gender);
-    }
+    // GET EMPLOYEE BY GENDER
+    @Override
+    public List<EmployeeResponseDTO> findEmployeeByGender(String gender) {
 
+        return employeeRepository.findEmployeeByGender(gender)
+                .stream()
+                .map(this::convertToDTO)
+                .collect(Collectors.toList());
+    }
 }

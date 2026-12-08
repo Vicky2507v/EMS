@@ -1,26 +1,37 @@
+
 package org.example.ems.Service;
 
-import org.example.ems.Entity.Employee;
-import org.springframework.data.domain.Page;
-
-import java.awt.print.Pageable;
 import java.util.List;
-import java.util.Optional;
+
+import org.example.ems.DTO.EmployeeRequestDTO;
+import org.example.ems.DTO.EmployeeResponseDTO;
 
 public interface EmployeeService {
 
-    boolean createEmployee(Employee employee);
-    boolean deleteEmployee(Employee employee);
-    Optional<Employee> getEmployeeId(Employee employee);
-    List<Employee> getAllEmployees();
-    boolean updateEmployee(Employee employee);
-    List<Employee> getEmployeeDepartment(String department);
-    List<Employee> getEmployeeByName(String name);
-    Optional<Employee> getEmployeeByEmail(String email);
-    List<Employee> GetEmployeeByPhone(String phone);
-    List<Employee> GetEmployeeBySalary(Double salary);
-    List<Employee> GetEmployeeByAge(int age);
-    List<Employee> findEmployeeByDesignation(String designation);
-    List<Employee> findEmployeeByGender(String gender);
+    EmployeeResponseDTO createEmployee(EmployeeRequestDTO employee);
 
+    boolean deleteEmployee(Long id);
+
+    EmployeeResponseDTO getEmployeeId(Long id);
+
+    List<EmployeeResponseDTO> getAllEmployees();
+
+    EmployeeResponseDTO updateEmployee(
+            Long id, EmployeeRequestDTO employee);
+
+    List<EmployeeResponseDTO> getEmployeeDepartment(String department);
+
+    List<EmployeeResponseDTO> getEmployeeByName(String name);
+
+    EmployeeResponseDTO getEmployeeByEmail(String email);
+
+    List<EmployeeResponseDTO> GetEmployeeByPhone(String phone);
+
+    List<EmployeeResponseDTO> GetEmployeeBySalary(Double salary);
+
+    List<EmployeeResponseDTO> GetEmployeeByAge(int age);
+
+    List<EmployeeResponseDTO> findEmployeeByDesignation(String designation);
+
+    List<EmployeeResponseDTO> findEmployeeByGender(String gender);
 }
