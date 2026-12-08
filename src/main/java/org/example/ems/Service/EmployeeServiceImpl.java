@@ -9,6 +9,8 @@ import org.example.ems.Exception.DuplicatePhoneException;
 import org.example.ems.Exception.EmployeeNotFoundException;
 import org.example.ems.Repository.EmployeeRepository;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -16,6 +18,9 @@ import java.util.stream.Collectors;
 
 @Service
 public class EmployeeServiceImpl implements EmployeeService {
+
+    private static final Logger logger =
+            LoggerFactory.getLogger(EmployeeServiceImpl.class);
 
     private final EmployeeRepository employeeRepository;
 
@@ -77,8 +82,11 @@ public class EmployeeServiceImpl implements EmployeeService {
         }
 
         Employee employee = convertToEntity(dto);
+        logger.info("Creating new employee: {}", dto.getName());
 
         Employee savedEmployee = employeeRepository.save(employee);
+
+        logger.info("Employee created successfully with ID: {}", savedEmployee.getId());
 
         return convertToDTO(savedEmployee);
     }
@@ -94,7 +102,12 @@ public class EmployeeServiceImpl implements EmployeeService {
                         )
                 );
 
+
+        logger.info("Deleting employee: {}", employee.getName());
+
         employeeRepository.delete(employee);
+
+        logger.info("Employee deleted successfully with ID: {}", employee.getId());
 
         return true;
     }
@@ -109,24 +122,30 @@ public class EmployeeServiceImpl implements EmployeeService {
                                 "Employee not found with id: " + id
                         )
                 );
+        logger.info("Getting employee: {}", employee.getName());
 
         return convertToDTO(employee);
+
     }
 
     // GET ALL EMPLOYEES
     @Override
     public List<EmployeeResponseDTO> getAllEmployees() {
 
+        logger.info("Getting all employees: {}",  employeeRepository.findAll());
+
         return employeeRepository.findAll()
                 .stream()
                 .map(this::convertToDTO)
                 .collect(Collectors.toList());
+
     }
 
     // UPDATE EMPLOYEE
     @Override
-    public EmployeeResponseDTO updateEmployee(
-            Long id, EmployeeRequestDTO dto) {
+    public EmployeeResponseDTO updateEmployee(Long id, EmployeeRequestDTO dto) {
+
+        logger.info("Updating employee: {}", id);
 
         Employee employee = employeeRepository.findById(id)
                 .orElseThrow(() ->
@@ -178,15 +197,20 @@ public class EmployeeServiceImpl implements EmployeeService {
     @Override
     public List<EmployeeResponseDTO> getEmployeeDepartment(String department) {
 
+        logger.info("Getting employee department: {}", department);
+
         return employeeRepository.findByDepartment(department)
                 .stream()
                 .map(this::convertToDTO)
                 .collect(Collectors.toList());
+
     }
 
     // GET EMPLOYEE BY NAME
     @Override
     public List<EmployeeResponseDTO> getEmployeeByName(String name) {
+
+        logger.info("Getting employee by name: {}", name);
 
         return employeeRepository.findEmployeeByName(name)
                 .stream()
@@ -197,6 +221,8 @@ public class EmployeeServiceImpl implements EmployeeService {
     // GET EMPLOYEE BY EMAIL
     @Override
     public EmployeeResponseDTO getEmployeeByEmail(String email) {
+
+        logger.info("Getting employee by email: {}", email);
 
         Employee employee = employeeRepository.findEmployeeByEmail(email)
                 .orElseThrow(() ->
@@ -212,6 +238,8 @@ public class EmployeeServiceImpl implements EmployeeService {
     @Override
     public List<EmployeeResponseDTO> GetEmployeeByPhone(String phone) {
 
+        logger.info("Getting employee by phone: {}", phone);
+
         return employeeRepository.findEmployeeByPhone(phone)
                 .stream()
                 .map(this::convertToDTO)
@@ -222,6 +250,8 @@ public class EmployeeServiceImpl implements EmployeeService {
     @Override
     public List<EmployeeResponseDTO> GetEmployeeBySalary(Double salary) {
 
+        logger.info("Getting employee by salary: {}", salary);
+
         return employeeRepository.findEmployeeBySalary(salary)
                 .stream()
                 .map(this::convertToDTO)
@@ -231,6 +261,8 @@ public class EmployeeServiceImpl implements EmployeeService {
     // GET EMPLOYEE BY AGE
     @Override
     public List<EmployeeResponseDTO> GetEmployeeByAge(int age) {
+
+        logger.info("Getting employee by age: {}", age);
 
         return employeeRepository.findEmployeeByAge(age)
                 .stream()
@@ -243,6 +275,8 @@ public class EmployeeServiceImpl implements EmployeeService {
     public List<EmployeeResponseDTO> findEmployeeByDesignation(
             String designation) {
 
+        logger.info("Getting employee by designation: {}", designation);
+
         return employeeRepository.findEmployeeByDesignation(designation)
                 .stream()
                 .map(this::convertToDTO)
@@ -252,6 +286,8 @@ public class EmployeeServiceImpl implements EmployeeService {
     // GET EMPLOYEE BY GENDER
     @Override
     public List<EmployeeResponseDTO> findEmployeeByGender(String gender) {
+
+        logger.info("Getting employee by gender: {}", gender);
 
         return employeeRepository.findEmployeeByGender(gender)
                 .stream()

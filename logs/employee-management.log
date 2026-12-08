@@ -1,0 +1,4 @@
+2026-12-09T00:01:23.693+05:30  INFO 20456 --- [EMS] [http-nio-8989-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-09T00:01:23.693+05:30  INFO 20456 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-09T00:01:23.706+05:30  INFO 20456 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 13 ms
+2026-12-09T00:01:23.777+05:30  INFO 20456 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by name: Vikram
