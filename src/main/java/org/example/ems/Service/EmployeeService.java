@@ -35,4 +35,5 @@ public interface EmployeeService {
 
     List<EmployeeResponseDTO> findEmployeeByGender(String gender);
 
+    List<EmployeeResponseDTO> getEmployeesByDepartmentId(Long departmentId);
 }

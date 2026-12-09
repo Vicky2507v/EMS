@@ -10,7 +10,7 @@ import java.util.Optional;
 @Repository
 public interface EmployeeRepository extends JpaRepository<Employee, Long> {
 
-    List<Employee> findByDepartment(String department);
+    List<Employee> findByDepartment_Name(String department);
     List<Employee> findEmployeeByName(String name);
     Optional<Employee> findEmployeeByEmail(String email);
     List<Employee> findEmployeeByPhone(String phone);
@@ -18,5 +18,5 @@ public interface EmployeeRepository extends JpaRepository<Employee, Long> {
     List<Employee> findEmployeeByAge(int age);
     List<Employee> findEmployeeByDesignation(String designation);
     List<Employee> findEmployeeByGender(String gender);
-
+    List<Employee> findByDepartment_Id(Long departmentId);
 }

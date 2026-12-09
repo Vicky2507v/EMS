@@ -112,12 +112,9 @@ public class EmployeeController {
             description = "Update existing employee details"
     )
     @PutMapping("/api/updateEmployee/{id}")
-    public ResponseEntity<EmployeeResponseDTO> updateEmployee(
-            @PathVariable Long id,
-            @Valid @RequestBody EmployeeRequestDTO employee) {
+    public ResponseEntity<EmployeeResponseDTO> updateEmployee(@PathVariable Long id, @Valid @RequestBody EmployeeRequestDTO employee) {
 
-        EmployeeResponseDTO updatedEmployee =
-                employeeService.updateEmployee(id, employee);
+        EmployeeResponseDTO updatedEmployee = employeeService.updateEmployee(id, employee);
 
         return ResponseEntity.ok(updatedEmployee);
     }
@@ -162,11 +159,9 @@ public class EmployeeController {
             summary = "Get Employee By Email",
             description = "Find employee using email"
     )
-    public ResponseEntity<EmployeeResponseDTO>
-    getEmployeeByEmail(@PathVariable String email) {
+    public ResponseEntity<EmployeeResponseDTO> getEmployeeByEmail(@PathVariable String email) {
 
-        EmployeeResponseDTO employee =
-                employeeService.getEmployeeByEmail(email);
+        EmployeeResponseDTO employee = employeeService.getEmployeeByEmail(email);
 
         return ResponseEntity.ok(employee);
     }

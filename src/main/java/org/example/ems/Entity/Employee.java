@@ -3,7 +3,7 @@ package org.example.ems.Entity;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
-import org.antlr.v4.runtime.misc.NotNull;
+import jakarta.validation.constraints.NotNull;
 import org.aspectj.bridge.IMessage;
 import org.hibernate.validator.constraints.UniqueElements;
 import org.jspecify.annotations.NonNull;
@@ -22,9 +22,9 @@ public class Employee {
     @NotBlank(message = "Name cannot be blank")
     private String name;
 
-    @Column
-    @NotBlank(message="Department cannot be blank")
-    private String department;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "department_id")
+    private Department department;
 
     @Column(unique = true)
     @NonNull
@@ -71,11 +71,11 @@ public class Employee {
         this.name = name;
     }
 
-    public String getDepartment() {
+    public Department getDepartment() {
         return department;
     }
 
-    public void setDepartment(String department) {
+    public void setDepartment(Department department) {
         this.department = department;
     }
 

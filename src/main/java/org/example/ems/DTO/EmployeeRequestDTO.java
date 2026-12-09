@@ -7,8 +7,8 @@ public class EmployeeRequestDTO {
     @NotBlank(message = "Name is required")
     private String name;
 
-    @NotBlank(message = "Department is required")
-    private String department;
+    @NotNull
+    private Long departmentId;
 
     @Email(message = "Enter a valid Email")
     @NotBlank(message = "Email is required")
@@ -38,12 +38,12 @@ public class EmployeeRequestDTO {
         this.name = name;
     }
 
-    public String getDepartment() {
-        return department;
+    public Long getDepartmentId() {
+        return departmentId;
     }
 
-    public void setDepartment(String department) {
-        this.department = department;
+    public void setDepartmentId(Long departmentId) {
+        this.departmentId = departmentId;
     }
 
     public String getEmail() {

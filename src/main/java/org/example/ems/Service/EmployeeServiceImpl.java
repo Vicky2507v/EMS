@@ -3,10 +3,12 @@ package org.example.ems.Service;
 
 import org.example.ems.DTO.EmployeeRequestDTO;
 import org.example.ems.DTO.EmployeeResponseDTO;
+import org.example.ems.Entity.Department;
 import org.example.ems.Entity.Employee;
 import org.example.ems.Exception.DuplicateEmailException;
 import org.example.ems.Exception.DuplicatePhoneException;
 import org.example.ems.Exception.EmployeeNotFoundException;
+import org.example.ems.Repository.DepartmentRepository;
 import org.example.ems.Repository.EmployeeRepository;
 
 import org.slf4j.Logger;
@@ -23,9 +25,14 @@ public class EmployeeServiceImpl implements EmployeeService {
             LoggerFactory.getLogger(EmployeeServiceImpl.class);
 
     private final EmployeeRepository employeeRepository;
+    private final DepartmentRepository departmentRepository;
 
-    public EmployeeServiceImpl(EmployeeRepository employeeRepository) {
+    public EmployeeServiceImpl(
+            EmployeeRepository employeeRepository,
+            DepartmentRepository departmentRepository) {
+
         this.employeeRepository = employeeRepository;
+        this.departmentRepository = departmentRepository;
     }
 
     // DTO TO ENTITY
@@ -34,13 +41,18 @@ public class EmployeeServiceImpl implements EmployeeService {
         Employee employee = new Employee();
 
         employee.setName(dto.getName());
-        employee.setDepartment(dto.getDepartment());
         employee.setEmail(dto.getEmail());
         employee.setPhone(dto.getPhone());
         employee.setSalary(dto.getSalary());
         employee.setAge(dto.getAge());
         employee.setDesignation(dto.getDesignation());
         employee.setGender(dto.getGender());
+
+        Department department = departmentRepository.findById(dto.getDepartmentId())
+                .orElseThrow(() ->
+                        new IllegalArgumentException("Department not found with id: " + dto.getDepartmentId()));
+
+        employee.setDepartment(department);
 
         return employee;
     }
@@ -52,13 +64,15 @@ public class EmployeeServiceImpl implements EmployeeService {
 
         dto.setId(employee.getId());
         dto.setName(employee.getName());
-        dto.setDepartment(employee.getDepartment());
         dto.setEmail(employee.getEmail());
         dto.setPhone(employee.getPhone());
         dto.setSalary(employee.getSalary());
         dto.setAge(employee.getAge());
         dto.setDesignation(employee.getDesignation());
         dto.setGender(employee.getGender());
+
+        dto.setDepartmentId(employee.getDepartment().getId());
+        dto.setDepartmentName(employee.getDepartment().getName());
 
         return dto;
     }
@@ -147,6 +161,7 @@ public class EmployeeServiceImpl implements EmployeeService {
 
         logger.info("Updating employee: {}", id);
 
+        // 1. Check whether employee exists
         Employee employee = employeeRepository.findById(id)
                 .orElseThrow(() ->
                         new EmployeeNotFoundException(
@@ -154,33 +169,47 @@ public class EmployeeServiceImpl implements EmployeeService {
                         )
                 );
 
-        // Check duplicate email
+        // 2. Check duplicate email
         employeeRepository.findEmployeeByEmail(dto.getEmail())
                 .filter(existing -> !existing.getId().equals(id))
                 .ifPresent(existing -> {
+                    logger.warn("Duplicate email detected: {}", dto.getEmail());
+
                     throw new DuplicateEmailException(
-                            "Employee with email '" + dto.getEmail() + "' already exists"
+                            "Employee with email '" + dto.getEmail()
+                                    + "' already exists"
                     );
                 });
 
-        // Check duplicate phone
+        // 3. Check duplicate phone
         if (dto.getPhone() != null) {
 
             boolean phoneInUseByOther =
                     employeeRepository.findEmployeeByPhone(dto.getPhone())
                             .stream()
                             .anyMatch(existing ->
-                                    !existing.getId().equals(id));
+                                    !existing.getId().equals(id)
+                            );
 
             if (phoneInUseByOther) {
+
+                logger.warn("Duplicate phone detected");
+
                 throw new DuplicatePhoneException(
-                        "Employee with phone '" + dto.getPhone() + "' already exists"
+                        "Employee with phone '" + dto.getPhone()
+                                + "' already exists"
                 );
             }
         }
 
+        // 4. Check whether department exists
+        Department department = departmentRepository.findById(dto.getDepartmentId())
+                .orElseThrow(() -> new IllegalArgumentException(
+                        "Department not found with id: " + dto.getDepartmentId()));
+
+        // 5. Update employee details
         employee.setName(dto.getName());
-        employee.setDepartment(dto.getDepartment());
+        employee.setDepartment(department);
         employee.setEmail(dto.getEmail());
         employee.setPhone(dto.getPhone());
         employee.setSalary(dto.getSalary());
@@ -188,8 +217,12 @@ public class EmployeeServiceImpl implements EmployeeService {
         employee.setDesignation(dto.getDesignation());
         employee.setGender(dto.getGender());
 
+        // 6. Save updated employee
         Employee updatedEmployee = employeeRepository.save(employee);
 
+        logger.info("Employee updated successfully: {}", id);
+
+        // 7. Return response DTO
         return convertToDTO(updatedEmployee);
     }
 
@@ -199,7 +232,7 @@ public class EmployeeServiceImpl implements EmployeeService {
 
         logger.info("Getting employee department: {}", department);
 
-        return employeeRepository.findByDepartment(department)
+        return employeeRepository.findByDepartment_Name(department)
                 .stream()
                 .map(this::convertToDTO)
                 .collect(Collectors.toList());
@@ -294,4 +327,20 @@ public class EmployeeServiceImpl implements EmployeeService {
                 .map(this::convertToDTO)
                 .collect(Collectors.toList());
     }
+
+    public List<EmployeeResponseDTO> getEmployeesByDepartmentId(Long departmentId) {
+        // First check whether department exists
+        departmentRepository.findById(departmentId)
+                .orElseThrow(() ->
+                        new IllegalArgumentException("Department not found with id: " + departmentId));
+
+        // Find all employees belonging to this department
+        List<Employee> employees =
+                employeeRepository.findByDepartment_Id(departmentId);
+
+        return employees.stream()
+                .map(this::convertToDTO)
+                .collect(Collectors.toList());
+    }
+
 }
