@@ -29,4 +29,6 @@ public interface EmployeeRepository
     List<Employee> findByGenderIgnoreCase(String gender);
 
     List<Employee> findByDepartment_Id(Long departmentId);
+
+//    List<Employee> findByDepartment_Id(Long departmentId);
 }

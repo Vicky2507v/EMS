@@ -1,5 +1,6 @@
 package org.example.ems.Service;
 
+import org.example.ems.DTO.EmployeeResponseDTO;
 import org.example.ems.Entity.Department;
 
 import java.util.List;
@@ -12,4 +13,5 @@ public interface DepartmentService {
     Optional<Department> getDepartmentById(long id);
     Department deleteDepartment(long id);
     Department updateDepartment(long id, Department department);
+    List<EmployeeResponseDTO> getEmployeesByDepartmentId(Long departmentId);
 }

@@ -637,3 +637,8 @@ Caused by: org.hibernate.HibernateException: Unable to determine Dialect without
 2026-12-10T23:14:34.278+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 16
 2026-12-10T23:15:29.732+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 17
 2026-12-10T23:15:30.404+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 17
+2026-12-10T23:45:46.098+05:30  INFO 20992 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-10T23:45:46.305+05:30  INFO 20992 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-10T23:45:46.437+05:30  INFO 20992 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-10T23:45:46.529+05:30  INFO 20992 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-10T23:45:46.559+05:30  INFO 20992 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

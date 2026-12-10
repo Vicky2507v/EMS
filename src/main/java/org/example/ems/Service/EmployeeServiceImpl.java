@@ -359,19 +359,29 @@ public class EmployeeServiceImpl implements EmployeeService {
     }
 
     // GET EMPLOYEES BY DEPARTMENT ID
-    public List<EmployeeResponseDTO> getEmployeesByDepartmentId(
-            Long departmentId) {
+    @Override
+    public List<EmployeeResponseDTO> getEmployeesByDepartmentId(Long departmentId) {
 
-        departmentRepository.findById(departmentId)
-                .orElseThrow(() ->
-                        new IllegalArgumentException(
-                                "Department not found with ID: "
-                                        + departmentId
-                        )
-                );
+        logger.info("Fetching employees for department ID: {}", departmentId);
 
-        return employeeRepository.findByDepartment_Id(departmentId)
-                .stream()
+        // Check whether department exists
+        try {
+            departmentRepository.findById(departmentId)
+                    .orElseThrow(() ->
+                            new Exception(
+                                    "Department not found with ID: " + departmentId
+                            )
+                    );
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+
+        // Fetch employees belonging to this department
+        List<Employee> employees =
+                employeeRepository.findByDepartment_Id(departmentId);
+
+        // Convert Employee entities into DTOs
+        return employees.stream()
                 .map(this::convertToDTO)
                 .collect(Collectors.toList());
     }
