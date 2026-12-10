@@ -1,14 +1,14 @@
 
 package org.example.ems.Service;
 
-import java.util.List;
-
 import org.example.ems.DTO.EmployeeRequestDTO;
 import org.example.ems.DTO.EmployeeResponseDTO;
 
+import java.util.List;
+
 public interface EmployeeService {
 
-    EmployeeResponseDTO createEmployee(EmployeeRequestDTO employee);
+    EmployeeResponseDTO createEmployee(EmployeeRequestDTO dto);
 
     boolean deleteEmployee(Long id);
 
@@ -17,9 +17,10 @@ public interface EmployeeService {
     List<EmployeeResponseDTO> getAllEmployees();
 
     EmployeeResponseDTO updateEmployee(
-            Long id, EmployeeRequestDTO employee);
+            Long id, EmployeeRequestDTO dto);
 
-    List<EmployeeResponseDTO> getEmployeeDepartment(String department);
+    List<EmployeeResponseDTO> getEmployeeDepartment(
+            String department);
 
     List<EmployeeResponseDTO> getEmployeeByName(String name);
 
@@ -31,7 +32,8 @@ public interface EmployeeService {
 
     List<EmployeeResponseDTO> GetEmployeeByAge(int age);
 
-    List<EmployeeResponseDTO> findEmployeeByDesignation(String designation);
+    List<EmployeeResponseDTO> findEmployeeByDesignation(
+            String designation);
 
     List<EmployeeResponseDTO> findEmployeeByGender(String gender);
 
