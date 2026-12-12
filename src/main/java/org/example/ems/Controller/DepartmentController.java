@@ -1,6 +1,7 @@
 package org.example.ems.Controller;
 
 import jakarta.validation.Valid;
+import org.example.ems.DTO.DepartmentResponseDTO;
 import org.example.ems.DTO.EmployeeResponseDTO;
 import org.example.ems.Entity.Department;
 import org.example.ems.Repository.DepartmentRepository;
@@ -69,11 +70,30 @@ public class DepartmentController {
 
     }
 
-    @GetMapping({"/api/department/{id}/employees", "/{id}/employees"})
-    public ResponseEntity<List<EmployeeResponseDTO>> getEmployeesByDepartment(@PathVariable Long id) {
+    // GET EMPLOYEES BY DEPARTMENT ID
+    @GetMapping("/api/departments/{id}/employees")
+    public ResponseEntity<List<EmployeeResponseDTO>> getEmployeesByDepartment(
+            @PathVariable Long id) {
 
         return ResponseEntity.ok(
                 employeeService.getEmployeesByDepartmentId(id)
+        );
+    }
+
+    @GetMapping("/{id}/employees")
+    public ResponseEntity<List<EmployeeResponseDTO>> getEmployeesByDepartmentId(@PathVariable Long id) {
+
+        return ResponseEntity.ok(
+                employeeService.getEmployeesByDepartmentId(id)
+        );
+    }
+
+    @GetMapping("/api/departments/{id}")
+    public ResponseEntity<DepartmentResponseDTO> getDepartmentWithEmployees(
+            @PathVariable Long id) {
+
+        return ResponseEntity.ok(
+                departmentService.getDepartmentWithEmployees(id)
         );
     }
 

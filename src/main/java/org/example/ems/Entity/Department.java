@@ -24,7 +24,7 @@ public class Department {
     @NotBlank(message = "department description can't be blank")
     private String description;
 
-    @OneToMany(mappedBy = "department")
+    @OneToMany(mappedBy = "department", fetch = FetchType.LAZY)
     @JsonIgnore
     private List<Employee> employees = new ArrayList<>();
 

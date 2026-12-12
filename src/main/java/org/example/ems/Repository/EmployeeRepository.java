@@ -30,5 +30,4 @@ public interface EmployeeRepository
 
     List<Employee> findByDepartment_Id(Long departmentId);
 
-//    List<Employee> findByDepartment_Id(Long departmentId);
 }

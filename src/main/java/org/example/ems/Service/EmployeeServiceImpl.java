@@ -5,6 +5,7 @@ import org.example.ems.DTO.EmployeeRequestDTO;
 import org.example.ems.DTO.EmployeeResponseDTO;
 import org.example.ems.Entity.Department;
 import org.example.ems.Entity.Employee;
+import org.example.ems.Exception.DepartmentNotFoundException;
 import org.example.ems.Exception.DuplicateEmailException;
 import org.example.ems.Exception.DuplicatePhoneException;
 import org.example.ems.Exception.EmployeeNotFoundException;
@@ -360,25 +361,23 @@ public class EmployeeServiceImpl implements EmployeeService {
 
     // GET EMPLOYEES BY DEPARTMENT ID
     @Override
+    @Transactional(readOnly = true)
     public List<EmployeeResponseDTO> getEmployeesByDepartmentId(Long departmentId) {
 
         logger.info("Fetching employees for department ID: {}", departmentId);
 
         // Check whether department exists
-        try {
-            departmentRepository.findById(departmentId)
-                    .orElseThrow(() ->
-                            new Exception(
-                                    "Department not found with ID: " + departmentId
-                            )
-                    );
-        } catch (Exception e) {
-            throw new RuntimeException(e);
-        }
+        departmentRepository.findById(departmentId)
+                .orElseThrow(() ->
+                        new DepartmentNotFoundException("Department not found with ID: " + departmentId)
+                );
 
         // Fetch employees belonging to this department
         List<Employee> employees =
                 employeeRepository.findByDepartment_Id(departmentId);
+
+        logger.info("Found {} employees in department ID: {}",
+                employees.size(), departmentId);
 
         // Convert Employee entities into DTOs
         return employees.stream()

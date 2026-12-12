@@ -1,5 +1,10 @@
 package org.example.ems.Exception;
 
+import jakarta.servlet.http.HttpServletRequest;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+
 import java.time.LocalDateTime;
 import java.util.Map;
 
@@ -27,6 +32,21 @@ public class ErrorResponse {
     public ErrorResponse(int status, String error, String message, String path, Map<String, String> fieldErrors) {
         this(status, error, message, path);
         this.fieldErrors = fieldErrors;
+    }
+
+    @ExceptionHandler(DepartmentNotFoundException.class)
+    public ResponseEntity<ErrorResponse> handleDepartmentNotFoundException(
+            DepartmentNotFoundException ex,
+            HttpServletRequest request) {
+
+        ErrorResponse error = new ErrorResponse();
+
+        error.setError("Department Not Found");
+        error.setMessage(ex.getMessage());
+        error.setPath(request.getRequestURI());
+        error.setStatus(HttpStatus.NOT_FOUND.value());
+
+        return new ResponseEntity<>(error, HttpStatus.NOT_FOUND);
     }
 
     public LocalDateTime getTimestamp() {

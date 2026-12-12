@@ -1,161 +1,19 @@
-2026-12-10T00:01:28.762+05:30  INFO 21016 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Getting employee department: Human Resources
-2026-12-10T00:01:39.846+05:30  INFO 21016 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Getting all employees: [org.example.ems.Entity.Employee@27cd1dd3, org.example.ems.Entity.Employee@6f5fea29, org.example.ems.Entity.Employee@763e1263, org.example.ems.Entity.Employee@2ba9a226, org.example.ems.Entity.Employee@64c51105, org.example.ems.Entity.Employee@745ba116, org.example.ems.Entity.Employee@727008f4, org.example.ems.Entity.Employee@142e3c0e, org.example.ems.Entity.Employee@58af4ab7, org.example.ems.Entity.Employee@715513a5, org.example.ems.Entity.Employee@31082d3, org.example.ems.Entity.Employee@66bb00f3, org.example.ems.Entity.Employee@44e30461, org.example.ems.Entity.Employee@1df2ef63, org.example.ems.Entity.Employee@1a73f014, org.example.ems.Entity.Employee@2471c731, org.example.ems.Entity.Employee@786d0fd2, org.example.ems.Entity.Employee@726e6e4b, org.example.ems.Entity.Employee@7798c342]
-2026-12-10T00:02:35.859+05:30  INFO 21016 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-10T00:02:35.983+05:30  INFO 21016 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-10T00:02:36.007+05:30  INFO 21016 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T00:02:36.029+05:30  INFO 21016 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-10T00:02:36.062+05:30  INFO 21016 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-10T08:30:02.511+05:30  INFO 15452 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 15452 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
-2026-12-10T08:30:02.516+05:30 DEBUG 15452 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
-2026-12-10T08:30:02.517+05:30  INFO 15452 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-12-10T08:30:04.785+05:30  INFO 15452 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-10T08:30:04.896+05:30  INFO 15452 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 95 ms. Found 2 JPA repository interfaces.
-2026-12-10T08:30:05.794+05:30  INFO 15452 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
-2026-12-10T08:30:05.840+05:30  INFO 15452 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-10T08:30:05.841+05:30  INFO 15452 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-10T08:30:05.948+05:30  INFO 15452 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3346 ms
-2026-12-10T08:30:06.329+05:30  INFO 15452 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-10T08:30:06.426+05:30  INFO 15452 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-10T08:30:07.074+05:30  INFO 15452 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-10T08:30:07.129+05:30  INFO 15452 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-10T08:30:08.774+05:30  WARN 15452 --- [EMS] [main] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 1045, SQLState: 28000
-2026-12-10T08:30:08.774+05:30  WARN 15452 --- [EMS] [main] org.hibernate.orm.jdbc.error             : Access denied for user 'root'@'localhost' (using password: YES)
-2026-12-10T08:30:08.777+05:30  WARN 15452 --- [EMS] [main] org.hibernate.orm.jdbc                   : HHH100046: Could not obtain connection to query JDBC database metadata
-
-org.hibernate.exception.AuthException: Unable to obtain isolated JDBC connection [Access denied for user 'root'@'localhost' (using password: YES)] [n/a]
-	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:87) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:34) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:115) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:101) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:51) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:366) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironment(JdbcEnvironmentInitiator.java:143) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:120) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:80) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:133) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:260) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:235) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:212) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.model.relational.Database.<init>(Database.java:44) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:251) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:203) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:180) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1388) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.populateSessionFactoryBuilder(EntityManagerFactoryBuilderImpl.java:1468) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1450) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:440) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:416) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1875) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1824) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:346) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:344) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:203) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:978) ~[spring-context-7.1.0.jar:7.1.0]
-	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:622) ~[spring-context-7.1.0.jar:7.1.0]
-	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:742) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:431) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.example.ems.EmsApplication.main(EmsApplication.java:10) ~[classes/:na]
-Caused by: java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: YES)
-	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121) ~[mysql-connector-j-26.10.0.jar:26.10.0]
-	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114) ~[mysql-connector-j-26.10.0.jar:26.10.0]
-	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:840) ~[mysql-connector-j-26.10.0.jar:26.10.0]
-	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:416) ~[mysql-connector-j-26.10.0.jar:26.10.0]
-	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:237) ~[mysql-connector-j-26.10.0.jar:26.10.0]
-	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:180) ~[mysql-connector-j-26.10.0.jar:26.10.0]
-	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144) ~[HikariCP-7.1.0.jar:na]
-	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:373) ~[HikariCP-7.1.0.jar:na]
-	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:210) ~[HikariCP-7.1.0.jar:na]
-	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488) ~[HikariCP-7.1.0.jar:na]
-	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:576) ~[HikariCP-7.1.0.jar:na]
-	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:97) ~[HikariCP-7.1.0.jar:na]
-	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111) ~[HikariCP-7.1.0.jar:na]
-	at org.hibernate.engine.jdbc.connections.internal.DataSourceConnectionProvider.getConnection(DataSourceConnectionProvider.java:149) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:508) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:48) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	... 37 common frames omitted
-
-2026-12-10T08:30:08.786+05:30 ERROR 15452 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
-2026-12-10T08:30:08.787+05:30  WARN 15452 --- [EMS] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
-2026-12-10T08:30:08.790+05:30  INFO 15452 --- [EMS] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
-2026-12-10T08:30:08.809+05:30  INFO 15452 --- [EMS] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
-
-Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
-2026-12-10T08:30:08.824+05:30 ERROR 15452 --- [EMS] [main] o.s.boot.SpringApplication               : Application run failed
-
-org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1828) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:346) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:344) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:203) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:978) ~[spring-context-7.1.0.jar:7.1.0]
-	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:622) ~[spring-context-7.1.0.jar:7.1.0]
-	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:742) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:431) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-4.2.0.jar:4.2.0]
-	at org.example.ems.EmsApplication.main(EmsApplication.java:10) ~[classes/:na]
-Caused by: org.hibernate.service.spi.ServiceException: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
-	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:273) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:235) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:212) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.model.relational.Database.<init>(Database.java:44) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:251) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:203) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:180) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1388) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.populateSessionFactoryBuilder(EntityManagerFactoryBuilderImpl.java:1468) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1450) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:440) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:416) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1875) ~[spring-beans-7.1.0.jar:7.1.0]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1824) ~[spring-beans-7.1.0.jar:7.1.0]
-	... 15 common frames omitted
-Caused by: org.hibernate.HibernateException: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
-	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.determineDialect(DialectFactoryImpl.java:190) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.buildDialect(DialectFactoryImpl.java:86) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentWithDefaults(JdbcEnvironmentInitiator.java:200) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:452) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironment(JdbcEnvironmentInitiator.java:143) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:120) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:80) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:133) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:260) ~[hibernate-core-7.4.15.Final.jar:7.4.15.Final]
-	... 31 common frames omitted
-
-2026-12-10T19:36:30.389+05:30  INFO 20104 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 20104 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
-2026-12-10T19:36:30.393+05:30 DEBUG 20104 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
-2026-12-10T19:36:30.395+05:30  INFO 20104 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-12-10T19:36:31.572+05:30  INFO 20104 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-10T19:36:31.649+05:30  INFO 20104 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 61 ms. Found 2 JPA repository interfaces.
-2026-12-10T19:36:32.465+05:30  INFO 20104 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
-2026-12-10T19:36:32.513+05:30  INFO 20104 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-10T19:36:32.513+05:30  INFO 20104 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-10T19:36:32.592+05:30  INFO 20104 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2145 ms
-2026-12-10T19:36:32.891+05:30  INFO 20104 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-10T19:36:32.995+05:30  INFO 20104 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-10T19:36:33.640+05:30  INFO 20104 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-10T19:36:33.687+05:30  INFO 20104 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-10T19:36:34.394+05:30  INFO 20104 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@614cbec4
-2026-12-10T19:36:34.410+05:30  INFO 20104 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-10T19:36:34.556+05:30  INFO 20104 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-12T10:24:35.020+05:30  INFO 21692 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 21692 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
+2026-12-12T10:24:35.028+05:30 DEBUG 21692 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-12T10:24:35.029+05:30  INFO 21692 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-12T10:24:36.084+05:30  INFO 21692 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-12T10:24:36.144+05:30  INFO 21692 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 2 JPA repository interfaces.
+2026-12-12T10:24:36.748+05:30  INFO 21692 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
+2026-12-12T10:24:36.772+05:30  INFO 21692 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-12T10:24:36.772+05:30  INFO 21692 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-12T10:24:36.847+05:30  INFO 21692 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1744 ms
+2026-12-12T10:24:37.060+05:30  INFO 21692 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-12T10:24:37.158+05:30  INFO 21692 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-12T10:24:37.730+05:30  INFO 21692 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-12T10:24:37.776+05:30  INFO 21692 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-12T10:24:38.550+05:30  INFO 21692 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@57afe44b
+2026-12-12T10:24:38.552+05:30  INFO 21692 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-12T10:24:38.833+05:30  INFO 21692 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -167,70 +25,38 @@ Caused by: org.hibernate.HibernateException: Unable to determine Dialect without
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-10T19:36:36.275+05:30  INFO 20104 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-10T19:36:36.417+05:30  INFO 20104 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T19:36:36.508+05:30  INFO 20104 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-10T19:36:36.921+05:30  WARN 20104 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-10T19:36:37.568+05:30  INFO 20104 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
-2026-12-10T19:36:37.575+05:30  INFO 20104 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 7.891 seconds (process running for 15.929)
-2026-12-10T19:36:37.590+05:30  WARN 20104 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
-2026-12-10T19:36:37.591+05:30  WARN 20104 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
-2026-12-10T19:47:51.244+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-10T19:47:51.278+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-10T19:47:51.461+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 183 ms
-2026-12-10T19:47:52.725+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Getting all employees: [org.example.ems.Entity.Employee@4f34748b, org.example.ems.Entity.Employee@66bbfe78, org.example.ems.Entity.Employee@13b77103, org.example.ems.Entity.Employee@549f3e2e, org.example.ems.Entity.Employee@443dc6b4, org.example.ems.Entity.Employee@7d4cb875, org.example.ems.Entity.Employee@555be1b6, org.example.ems.Entity.Employee@7898cb7d, org.example.ems.Entity.Employee@523ababc, org.example.ems.Entity.Employee@4aad2f9e, org.example.ems.Entity.Employee@4071212c, org.example.ems.Entity.Employee@7e8cd97c, org.example.ems.Entity.Employee@79e4734b, org.example.ems.Entity.Employee@5a167236, org.example.ems.Entity.Employee@51dc7827, org.example.ems.Entity.Employee@38b227e8, org.example.ems.Entity.Employee@11bc8f6f, org.example.ems.Entity.Employee@5bef689c, org.example.ems.Entity.Employee@69c03e86]
-2026-12-10T19:48:09.462+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Getting employee: Priya Sharma
-2026-12-10T19:48:34.720+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Deleting employee: Amit Verma
-2026-12-10T19:48:34.837+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Employee deleted successfully with ID: 19
-2026-12-10T19:48:46.880+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Deleting employee: Amit Verma
-2026-12-10T19:48:46.882+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Employee deleted successfully with ID: 18
-2026-12-10T19:49:22.572+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Creating new employee: Rahul Sharma
-2026-12-10T19:49:22.622+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Employee created successfully with ID: 20
-2026-12-10T19:49:32.118+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Getting employee department: Human Resources
-2026-12-10T19:49:36.017+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by name: Vikram
-2026-12-10T19:49:46.774+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by name: Neha
-2026-12-10T19:49:59.603+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by email: amit.joshi@yopmail.com
-2026-12-10T19:50:03.008+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by phone: +91 8976543210
-2026-12-10T19:50:06.238+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by salary: 60000.0
-2026-12-10T19:50:09.523+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by age: 31
-2026-12-10T19:50:13.043+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by designation: Accountant
-2026-12-10T19:50:18.151+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by gender: Male
-2026-12-10T19:51:58.550+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Creating new employee: Rohan Kapoor
-2026-12-10T19:51:58.550+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Employee created successfully with ID: 21
-2026-12-10T19:52:22.539+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Deleting employee: Rohan Kapoor
-2026-12-10T19:52:22.550+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Employee deleted successfully with ID: 21
-2026-12-10T19:52:40.629+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Getting employee: Priya Sharma
-2026-12-10T19:52:43.908+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Getting employee: Priya
-2026-12-10T19:52:58.146+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Getting all employees: [org.example.ems.Entity.Employee@25140204, org.example.ems.Entity.Employee@662c5823, org.example.ems.Entity.Employee@5db67d24, org.example.ems.Entity.Employee@5ee275d6, org.example.ems.Entity.Employee@5b63582c, org.example.ems.Entity.Employee@5f8aee23, org.example.ems.Entity.Employee@31bbf7ab, org.example.ems.Entity.Employee@7cba688f, org.example.ems.Entity.Employee@3dd9ed0c, org.example.ems.Entity.Employee@35aae762, org.example.ems.Entity.Employee@5bc258d3, org.example.ems.Entity.Employee@7413ad34, org.example.ems.Entity.Employee@6508f37, org.example.ems.Entity.Employee@6423e968, org.example.ems.Entity.Employee@2dee31ff, org.example.ems.Entity.Employee@44fd437b, org.example.ems.Entity.Employee@465655e4, org.example.ems.Entity.Employee@3dc58cef]
-2026-12-10T19:56:07.187+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Updating employee: 1
-2026-12-10T19:56:23.937+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Updating employee: 1
-2026-12-10T19:56:27.901+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Updating employee: 1
-2026-12-10T19:56:38.496+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Getting employee department: Human Resources
-2026-12-10T19:56:46.001+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by name: Neha
-2026-12-10T19:56:55.461+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by email: amit.joshi@yopmail.com
-2026-12-10T19:57:00.714+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by phone: +91 8976543210
-2026-12-10T19:57:15.303+05:30  INFO 20104 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by age: 31
-2026-12-10T21:02:11.996+05:30  INFO 20104 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-10T21:02:12.284+05:30  INFO 20104 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-10T21:02:12.406+05:30  INFO 20104 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:02:12.561+05:30  INFO 20104 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-10T21:02:12.603+05:30  INFO 20104 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-10T21:02:23.958+05:30  INFO 20664 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 20664 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
-2026-12-10T21:02:23.964+05:30 DEBUG 20664 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
-2026-12-10T21:02:23.966+05:30  INFO 20664 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-12-10T21:02:25.272+05:30  INFO 20664 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-10T21:02:25.432+05:30  INFO 20664 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 130 ms. Found 2 JPA repository interfaces.
-2026-12-10T21:02:26.113+05:30  INFO 20664 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
-2026-12-10T21:02:26.165+05:30  INFO 20664 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-10T21:02:26.165+05:30  INFO 20664 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-10T21:02:26.237+05:30  INFO 20664 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2163 ms
-2026-12-10T21:02:26.470+05:30  INFO 20664 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-10T21:02:26.555+05:30  INFO 20664 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-10T21:02:27.413+05:30  INFO 20664 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-10T21:02:27.454+05:30  INFO 20664 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-10T21:02:28.003+05:30  INFO 20664 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2aa0feb2
-2026-12-10T21:02:28.005+05:30  INFO 20664 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-10T21:02:28.144+05:30  INFO 20664 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-12T10:24:40.212+05:30  INFO 21692 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-12T10:24:40.347+05:30  INFO 21692 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T10:24:40.486+05:30  INFO 21692 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-12T10:24:40.876+05:30  WARN 21692 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-12T10:24:41.489+05:30  INFO 21692 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
+2026-12-12T10:24:41.497+05:30  INFO 21692 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 7.177 seconds (process running for 8.349)
+2026-12-12T10:24:41.507+05:30  WARN 21692 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-12T10:24:41.507+05:30  WARN 21692 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-12T10:24:56.630+05:30  INFO 21692 --- [EMS] [http-nio-8989-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-12T10:24:56.630+05:30  INFO 21692 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-12T10:24:56.630+05:30  INFO 21692 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-12T10:43:14.277+05:30  INFO 21692 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-12T10:43:14.400+05:30  INFO 21692 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-12T10:43:14.457+05:30  INFO 21692 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T10:43:14.527+05:30  INFO 21692 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-12T10:43:14.623+05:30  INFO 21692 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-12T10:43:22.548+05:30  INFO 356 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 356 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
+2026-12-12T10:43:22.552+05:30 DEBUG 356 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-12T10:43:22.553+05:30  INFO 356 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-12T10:43:23.585+05:30  INFO 356 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-12T10:43:23.645+05:30  INFO 356 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 2 JPA repository interfaces.
+2026-12-12T10:43:24.233+05:30  INFO 356 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
+2026-12-12T10:43:24.247+05:30  INFO 356 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-12T10:43:24.248+05:30  INFO 356 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-12T10:43:24.316+05:30  INFO 356 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1662 ms
+2026-12-12T10:43:24.532+05:30  INFO 356 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-12T10:43:24.622+05:30  INFO 356 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-12T10:43:25.179+05:30  INFO 356 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-12T10:43:25.234+05:30  INFO 356 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-12T10:43:25.857+05:30  INFO 356 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77a85e76
+2026-12-12T10:43:25.859+05:30  INFO 356 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-12T10:43:26.012+05:30  INFO 356 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -242,41 +68,38 @@ Caused by: org.hibernate.HibernateException: Unable to determine Dialect without
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-10T21:02:29.621+05:30  INFO 20664 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-10T21:02:29.757+05:30  INFO 20664 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:02:29.826+05:30  INFO 20664 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-10T21:02:30.123+05:30  WARN 20664 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-10T21:02:30.646+05:30  INFO 20664 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
-2026-12-10T21:02:30.651+05:30  INFO 20664 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 7.925 seconds (process running for 9.895)
-2026-12-10T21:02:30.670+05:30  WARN 20664 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
-2026-12-10T21:02:30.670+05:30  WARN 20664 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
-2026-12-10T21:02:35.099+05:30  INFO 20664 --- [EMS] [http-nio-8989-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-10T21:02:35.099+05:30  INFO 20664 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-10T21:02:35.099+05:30  INFO 20664 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
-2026-12-10T21:02:35.215+05:30  INFO 20664 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Getting employee: Priya
-2026-12-10T21:02:46.653+05:30  INFO 20664 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Getting all employees: [org.example.ems.Entity.Employee@46777fc8, org.example.ems.Entity.Employee@6d24c89f, org.example.ems.Entity.Employee@6009049f, org.example.ems.Entity.Employee@1b82bc1a, org.example.ems.Entity.Employee@6676199d, org.example.ems.Entity.Employee@2d5d55fc, org.example.ems.Entity.Employee@5589134, org.example.ems.Entity.Employee@bb48fe9, org.example.ems.Entity.Employee@5d58c5f3, org.example.ems.Entity.Employee@1aed8911, org.example.ems.Entity.Employee@5b7d6a49, org.example.ems.Entity.Employee@74196d08, org.example.ems.Entity.Employee@6ff55925, org.example.ems.Entity.Employee@16f7b796, org.example.ems.Entity.Employee@530ee81c, org.example.ems.Entity.Employee@7d80ea1e, org.example.ems.Entity.Employee@1bab76f4, org.example.ems.Entity.Employee@30cb3910]
-2026-12-10T21:03:45.793+05:30  INFO 20664 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Getting employee by designation: Accountant
-2026-12-10T21:11:41.769+05:30  INFO 20664 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-10T21:11:42.171+05:30  INFO 20664 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-10T21:11:42.343+05:30  INFO 20664 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:11:42.519+05:30  INFO 20664 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-10T21:11:42.901+05:30  INFO 20664 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-10T21:12:26.399+05:30  INFO 12556 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 12556 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
-2026-12-10T21:12:26.403+05:30 DEBUG 12556 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
-2026-12-10T21:12:26.405+05:30  INFO 12556 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-12-10T21:12:28.705+05:30  INFO 12556 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-10T21:12:29.071+05:30  INFO 12556 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 348 ms. Found 2 JPA repository interfaces.
-2026-12-10T21:12:30.181+05:30  INFO 12556 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
-2026-12-10T21:12:30.209+05:30  INFO 12556 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-10T21:12:30.209+05:30  INFO 12556 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-10T21:12:30.322+05:30  INFO 12556 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3782 ms
-2026-12-10T21:12:30.654+05:30  INFO 12556 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-10T21:12:30.754+05:30  INFO 12556 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-10T21:12:33.470+05:30  INFO 12556 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-10T21:12:33.689+05:30  INFO 12556 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-10T21:12:35.643+05:30  INFO 12556 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77a85e76
-2026-12-10T21:12:35.761+05:30  INFO 12556 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-10T21:12:36.182+05:30  INFO 12556 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-12T10:43:27.411+05:30  INFO 356 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-12T10:43:27.612+05:30  INFO 356 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T10:43:27.717+05:30  INFO 356 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-12T10:43:28.093+05:30  WARN 356 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-12T10:43:28.892+05:30  INFO 356 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
+2026-12-12T10:43:28.898+05:30  INFO 356 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 7.147 seconds (process running for 8.183)
+2026-12-12T10:43:28.906+05:30  WARN 356 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-12T10:43:28.906+05:30  WARN 356 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-12T10:44:00.123+05:30  INFO 356 --- [EMS] [http-nio-8989-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-12T10:44:00.123+05:30  INFO 356 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-12T10:44:00.123+05:30  INFO 356 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-12T10:57:46.319+05:30  INFO 356 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-12T10:57:46.417+05:30  INFO 356 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-12T10:57:46.465+05:30  INFO 356 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T10:57:46.526+05:30  INFO 356 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-12T10:57:46.638+05:30  INFO 356 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-12T10:57:57.744+05:30  INFO 10532 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 10532 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
+2026-12-12T10:57:57.747+05:30 DEBUG 10532 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-12T10:57:57.748+05:30  INFO 10532 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-12T10:57:58.835+05:30  INFO 10532 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-12T10:57:58.904+05:30  INFO 10532 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 2 JPA repository interfaces.
+2026-12-12T10:57:59.470+05:30  INFO 10532 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
+2026-12-12T10:57:59.494+05:30  INFO 10532 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-12T10:57:59.494+05:30  INFO 10532 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-12T10:57:59.563+05:30  INFO 10532 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1763 ms
+2026-12-12T10:57:59.779+05:30  INFO 10532 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-12T10:57:59.886+05:30  INFO 10532 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-12T10:58:00.388+05:30  INFO 10532 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-12T10:58:00.434+05:30  INFO 10532 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-12T10:58:00.957+05:30  INFO 10532 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77a85e76
+2026-12-12T10:58:00.959+05:30  INFO 10532 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-12T10:58:01.063+05:30  INFO 10532 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -288,41 +111,46 @@ Caused by: org.hibernate.HibernateException: Unable to determine Dialect without
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-10T21:12:40.868+05:30  INFO 12556 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-10T21:12:41.571+05:30  INFO 12556 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:12:41.868+05:30  INFO 12556 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-10T21:12:43.172+05:30  WARN 12556 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-10T21:12:44.524+05:30  INFO 12556 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
-2026-12-10T21:12:44.533+05:30  INFO 12556 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 19.222 seconds (process running for 20.617)
-2026-12-10T21:12:44.553+05:30  WARN 12556 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
-2026-12-10T21:12:44.553+05:30  WARN 12556 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
-2026-12-10T21:13:37.176+05:30  INFO 12556 --- [EMS] [http-nio-8989-exec-5] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-10T21:13:37.176+05:30  INFO 12556 --- [EMS] [http-nio-8989-exec-5] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-10T21:13:37.176+05:30  INFO 12556 --- [EMS] [http-nio-8989-exec-5] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
-2026-12-10T21:13:37.569+05:30  INFO 12556 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Getting all employees: [org.example.ems.Entity.Employee@8386a87, org.example.ems.Entity.Employee@35233c4, org.example.ems.Entity.Employee@2bb3d2dd, org.example.ems.Entity.Employee@60ae6f48, org.example.ems.Entity.Employee@64686c4c, org.example.ems.Entity.Employee@7636af16, org.example.ems.Entity.Employee@43a6be37, org.example.ems.Entity.Employee@50615d24, org.example.ems.Entity.Employee@77cc4168, org.example.ems.Entity.Employee@34411e98, org.example.ems.Entity.Employee@42e05921, org.example.ems.Entity.Employee@18b2a424, org.example.ems.Entity.Employee@d60715b, org.example.ems.Entity.Employee@31690bb1, org.example.ems.Entity.Employee@72fa200d, org.example.ems.Entity.Employee@bb78960, org.example.ems.Entity.Employee@796a22ef, org.example.ems.Entity.Employee@7618cca2]
-2026-12-10T21:13:53.808+05:30  INFO 12556 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Getting employee: Priya
-2026-12-10T21:13:59.185+05:30  INFO 12556 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Getting employee: Karan Shah
-2026-12-10T21:32:45.607+05:30  INFO 12556 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-10T21:32:45.833+05:30  INFO 12556 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-10T21:32:45.907+05:30  INFO 12556 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:32:45.987+05:30  INFO 12556 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-10T21:32:46.101+05:30  INFO 12556 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-10T21:36:34.101+05:30  INFO 18904 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 18904 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
-2026-12-10T21:36:34.104+05:30 DEBUG 18904 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
-2026-12-10T21:36:34.105+05:30  INFO 18904 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-12-10T21:36:35.047+05:30  INFO 18904 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-10T21:36:35.111+05:30  INFO 18904 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 2 JPA repository interfaces.
-2026-12-10T21:36:35.648+05:30  INFO 18904 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
-2026-12-10T21:36:35.663+05:30  INFO 18904 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-10T21:36:35.663+05:30  INFO 18904 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-10T21:36:35.738+05:30  INFO 18904 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1584 ms
-2026-12-10T21:36:35.937+05:30  INFO 18904 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-10T21:36:36.027+05:30  INFO 18904 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-10T21:36:36.547+05:30  INFO 18904 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-10T21:36:36.595+05:30  INFO 18904 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-10T21:36:37.353+05:30  INFO 18904 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@57afe44b
-2026-12-10T21:36:37.355+05:30  INFO 18904 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-10T21:36:37.525+05:30  INFO 18904 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-12T10:58:02.291+05:30  INFO 10532 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-12T10:58:02.370+05:30  INFO 10532 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T10:58:02.464+05:30  INFO 10532 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-12T10:58:02.787+05:30  WARN 10532 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-12T10:58:03.235+05:30  INFO 10532 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
+2026-12-12T10:58:03.242+05:30  INFO 10532 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 6.58 seconds (process running for 7.964)
+2026-12-12T10:58:03.250+05:30  WARN 10532 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-12T10:58:03.250+05:30  WARN 10532 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-12T10:58:08.852+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-12T10:58:08.857+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-12T10:58:08.858+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-12T10:58:08.925+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Fetching employees for department ID: 1
+2026-12-12T10:58:09.462+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Found 8 employees in department ID: 1
+2026-12-12T10:58:18.316+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Fetching employees for department ID: 2
+2026-12-12T10:58:18.323+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Found 2 employees in department ID: 2
+2026-12-12T10:58:22.907+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Fetching employees for department ID: 3
+2026-12-12T10:58:22.907+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Found 2 employees in department ID: 3
+2026-12-12T11:00:37.700+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Fetching employees for department ID: 3
+2026-12-12T11:00:37.711+05:30  INFO 10532 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Found 2 employees in department ID: 3
+2026-12-12T11:32:16.258+05:30  INFO 10532 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-12T11:32:16.375+05:30  INFO 10532 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-12T11:32:16.448+05:30  INFO 10532 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T11:32:16.546+05:30  INFO 10532 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-12T11:32:16.579+05:30  INFO 10532 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-12T11:32:29.497+05:30  INFO 22912 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 22912 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
+2026-12-12T11:32:29.502+05:30 DEBUG 22912 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-12T11:32:29.503+05:30  INFO 22912 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-12T11:32:30.831+05:30  INFO 22912 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-12T11:32:30.916+05:30  INFO 22912 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 71 ms. Found 2 JPA repository interfaces.
+2026-12-12T11:32:31.617+05:30  INFO 22912 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
+2026-12-12T11:32:31.667+05:30  INFO 22912 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-12T11:32:31.667+05:30  INFO 22912 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-12T11:32:31.734+05:30  INFO 22912 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2150 ms
+2026-12-12T11:32:31.946+05:30  INFO 22912 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-12T11:32:32.027+05:30  INFO 22912 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-12T11:32:32.640+05:30  INFO 22912 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-12T11:32:32.684+05:30  INFO 22912 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-12T11:32:33.129+05:30  INFO 22912 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77a85e76
+2026-12-12T11:32:33.131+05:30  INFO 22912 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-12T11:32:33.291+05:30  INFO 22912 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -334,58 +162,38 @@ Caused by: org.hibernate.HibernateException: Unable to determine Dialect without
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-10T21:36:38.964+05:30  INFO 18904 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-10T21:36:39.190+05:30  INFO 18904 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:36:39.267+05:30  INFO 18904 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-10T21:36:39.597+05:30  WARN 18904 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-10T21:36:40.071+05:30  INFO 18904 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
-2026-12-10T21:36:40.076+05:30  INFO 18904 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 6.776 seconds (process running for 7.734)
-2026-12-10T21:36:40.092+05:30  WARN 18904 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
-2026-12-10T21:36:40.093+05:30  WARN 18904 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
-2026-12-10T21:36:57.960+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-10T21:36:57.960+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-10T21:36:57.975+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 15 ms
-2026-12-10T21:36:58.126+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Fetching employee with ID: 15
-2026-12-10T21:37:06.759+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
-2026-12-10T21:37:31.281+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by age: 31
-2026-12-10T21:37:34.326+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by salary: 60000.0
-2026-12-10T21:37:37.914+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by phone: +91 8976543210
-2026-12-10T21:37:41.075+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by phone: +91 8976543210
-2026-12-10T21:38:24.338+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by phone: +91 9876543210
-2026-12-10T21:38:32.156+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Searching employee by email: amit.joshi@yopmail.com
-2026-12-10T21:38:35.153+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by name: Neha
-2026-12-10T21:38:40.627+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Human Resources
-2026-12-10T21:38:51.859+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Accountant
-2026-12-10T21:39:07.044+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Updating employee with ID: 1
-2026-12-10T21:39:07.071+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully. ID: 1
-2026-12-10T21:39:29.661+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Accountant
-2026-12-10T21:39:47.143+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Updating employee with ID: 1
-2026-12-10T21:39:47.159+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully. ID: 1
-2026-12-10T21:39:53.600+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
-2026-12-10T21:39:56.479+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Fetching employee with ID: 15
-2026-12-10T21:40:53.064+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Creating employee: Priya Roy
-2026-12-10T21:40:53.170+05:30  INFO 18904 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Employee created successfully. ID: 22
-2026-12-10T21:46:37.413+05:30  INFO 18904 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-10T21:46:37.737+05:30  INFO 18904 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-10T21:46:37.812+05:30  INFO 18904 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:46:37.912+05:30  INFO 18904 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-10T21:46:38.007+05:30  INFO 18904 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-10T21:46:52.550+05:30  INFO 8604 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 8604 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
-2026-12-10T21:46:52.552+05:30 DEBUG 8604 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
-2026-12-10T21:46:52.553+05:30  INFO 8604 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-12-10T21:46:53.496+05:30  INFO 8604 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-10T21:46:53.554+05:30  INFO 8604 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 42 ms. Found 2 JPA repository interfaces.
-2026-12-10T21:46:54.106+05:30  INFO 8604 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
-2026-12-10T21:46:54.121+05:30  INFO 8604 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-10T21:46:54.121+05:30  INFO 8604 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-10T21:46:54.190+05:30  INFO 8604 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1575 ms
-2026-12-10T21:46:54.403+05:30  INFO 8604 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-10T21:46:54.489+05:30  INFO 8604 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-10T21:46:54.983+05:30  INFO 8604 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-10T21:46:55.024+05:30  INFO 8604 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-10T21:46:55.667+05:30  INFO 8604 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77a85e76
-2026-12-10T21:46:55.670+05:30  INFO 8604 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-10T21:46:55.824+05:30  INFO 8604 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-12T11:32:34.561+05:30  INFO 22912 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-12T11:32:34.732+05:30  INFO 22912 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T11:32:34.820+05:30  INFO 22912 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-12T11:32:35.131+05:30  WARN 22912 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-12T11:32:35.573+05:30  INFO 22912 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
+2026-12-12T11:32:35.579+05:30  INFO 22912 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 7.106 seconds (process running for 8.16)
+2026-12-12T11:32:35.588+05:30  WARN 22912 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-12T11:32:35.588+05:30  WARN 22912 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-12T11:32:40.799+05:30  INFO 22912 --- [EMS] [http-nio-8989-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-12T11:32:40.799+05:30  INFO 22912 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-12T11:32:40.799+05:30  INFO 22912 --- [EMS] [http-nio-8989-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-12T11:33:47.973+05:30  INFO 22912 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-12T11:33:47.995+05:30  INFO 22912 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-12T11:33:47.998+05:30  INFO 22912 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T11:33:48.000+05:30  INFO 22912 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-12T11:33:48.010+05:30  INFO 22912 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-12T11:46:49.345+05:30  INFO 4184 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 4184 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
+2026-12-12T11:46:49.357+05:30 DEBUG 4184 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-12T11:46:49.358+05:30  INFO 4184 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-12T11:46:50.910+05:30  INFO 4184 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-12T11:46:50.963+05:30  INFO 4184 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 2 JPA repository interfaces.
+2026-12-12T11:46:51.442+05:30  INFO 4184 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
+2026-12-12T11:46:51.488+05:30  INFO 4184 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-12T11:46:51.489+05:30  INFO 4184 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-12T11:46:51.547+05:30  INFO 4184 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2117 ms
+2026-12-12T11:46:51.714+05:30  INFO 4184 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-12T11:46:51.780+05:30  INFO 4184 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-12T11:46:52.203+05:30  INFO 4184 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-12T11:46:52.237+05:30  INFO 4184 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-12T11:46:52.656+05:30  INFO 4184 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77a85e76
+2026-12-12T11:46:52.658+05:30  INFO 4184 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-12T11:46:52.738+05:30  INFO 4184 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -397,35 +205,38 @@ Caused by: org.hibernate.HibernateException: Unable to determine Dialect without
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-10T21:46:57.145+05:30  INFO 8604 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-10T21:46:57.354+05:30  INFO 8604 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:46:57.441+05:30  INFO 8604 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-10T21:46:58.180+05:30  WARN 8604 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-10T21:46:58.935+05:30  INFO 8604 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
-2026-12-10T21:46:58.942+05:30  INFO 8604 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 7.412 seconds (process running for 8.734)
-2026-12-10T21:46:58.952+05:30  WARN 8604 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
-2026-12-10T21:46:58.953+05:30  WARN 8604 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
-2026-12-10T21:49:18.459+05:30  INFO 8604 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-10T21:49:18.568+05:30  INFO 8604 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-10T21:49:18.577+05:30  INFO 8604 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:49:18.581+05:30  INFO 8604 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-10T21:49:18.607+05:30  INFO 8604 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-10T21:49:31.038+05:30  INFO 9236 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 9236 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
-2026-12-10T21:49:31.041+05:30 DEBUG 9236 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
-2026-12-10T21:49:31.042+05:30  INFO 9236 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-12-10T21:49:31.801+05:30  INFO 9236 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-10T21:49:31.853+05:30  INFO 9236 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 45 ms. Found 2 JPA repository interfaces.
-2026-12-10T21:49:32.307+05:30  INFO 9236 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
-2026-12-10T21:49:32.321+05:30  INFO 9236 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-10T21:49:32.321+05:30  INFO 9236 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-10T21:49:32.374+05:30  INFO 9236 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1253 ms
-2026-12-10T21:49:32.521+05:30  INFO 9236 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-10T21:49:32.603+05:30  INFO 9236 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-10T21:49:32.994+05:30  INFO 9236 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-10T21:49:33.026+05:30  INFO 9236 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-10T21:49:33.394+05:30  INFO 9236 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@99223ac
-2026-12-10T21:49:33.395+05:30  INFO 9236 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-10T21:49:33.476+05:30  INFO 9236 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-12T11:46:53.866+05:30  INFO 4184 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-12T11:46:53.980+05:30  INFO 4184 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T11:46:54.051+05:30  INFO 4184 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-12T11:46:54.350+05:30  WARN 4184 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-12T11:46:54.731+05:30  INFO 4184 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
+2026-12-12T11:46:54.737+05:30  INFO 4184 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 6.36 seconds (process running for 7.672)
+2026-12-12T11:46:54.755+05:30  WARN 4184 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-12T11:46:54.755+05:30  WARN 4184 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-12T11:47:01.441+05:30  INFO 4184 --- [EMS] [http-nio-8989-exec-6] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-12T11:47:01.441+05:30  INFO 4184 --- [EMS] [http-nio-8989-exec-6] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-12T11:47:01.441+05:30  INFO 4184 --- [EMS] [http-nio-8989-exec-6] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-12T11:48:18.253+05:30  INFO 4184 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-12T11:48:18.276+05:30  INFO 4184 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-12T11:48:18.279+05:30  INFO 4184 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T11:48:18.281+05:30  INFO 4184 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-12T11:48:18.291+05:30  INFO 4184 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-12T11:52:45.567+05:30  INFO 22312 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 22312 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
+2026-12-12T11:52:45.569+05:30 DEBUG 22312 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-12T11:52:45.572+05:30  INFO 22312 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-12T11:52:46.392+05:30  INFO 22312 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-12T11:52:46.439+05:30  INFO 22312 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 45 ms. Found 2 JPA repository interfaces.
+2026-12-12T11:52:46.905+05:30  INFO 22312 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
+2026-12-12T11:52:46.919+05:30  INFO 22312 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-12T11:52:46.919+05:30  INFO 22312 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-12T11:52:46.983+05:30  INFO 22312 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1357 ms
+2026-12-12T11:52:47.174+05:30  INFO 22312 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-12T11:52:47.254+05:30  INFO 22312 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-12T11:52:47.736+05:30  INFO 22312 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-12T11:52:47.774+05:30  INFO 22312 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-12T11:52:48.195+05:30  INFO 22312 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77a85e76
+2026-12-12T11:52:48.197+05:30  INFO 22312 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-12T11:52:48.277+05:30  INFO 22312 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -437,208 +248,21 @@ Caused by: org.hibernate.HibernateException: Unable to determine Dialect without
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-10T21:49:34.537+05:30  INFO 9236 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-10T21:49:34.610+05:30  INFO 9236 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:49:34.686+05:30  INFO 9236 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-10T21:49:34.941+05:30  WARN 9236 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-10T21:49:35.275+05:30  INFO 9236 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
-2026-12-10T21:49:35.279+05:30  INFO 9236 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 4.845 seconds (process running for 5.624)
-2026-12-10T21:49:35.281+05:30  WARN 9236 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
-2026-12-10T21:49:35.282+05:30  WARN 9236 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
-2026-12-10T21:50:05.168+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-10T21:50:05.168+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-10T21:50:05.176+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 8 ms
-2026-12-10T21:50:05.238+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Accountant
-2026-12-10T21:50:48.632+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Site Engineer
-2026-12-10T21:50:56.469+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: SiteEngineer
-2026-12-10T21:51:00.012+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Site Engineer
-2026-12-10T21:51:05.161+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Site Engineer
-2026-12-10T21:51:33.793+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 1
-2026-12-10T21:51:33.865+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 1
-2026-12-10T21:53:51.922+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 1
-2026-12-10T21:53:51.947+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 1
-2026-12-10T21:54:04.196+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Site Engineer
-2026-12-10T21:54:17.359+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 1
-2026-12-10T21:54:17.369+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 1
-2026-12-10T21:54:48.838+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Site Engineer
-2026-12-10T21:55:06.595+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Accountant
-2026-12-10T21:55:42.018+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: HR Executive
-2026-12-10T21:56:42.035+05:30  INFO 9236 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: HR Executive
-2026-12-10T21:58:44.232+05:30  INFO 9236 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-10T21:58:44.376+05:30  INFO 9236 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-10T21:58:44.419+05:30  INFO 9236 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:58:44.461+05:30  INFO 9236 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-10T21:58:44.526+05:30  INFO 9236 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-10T21:58:59.539+05:30  INFO 20504 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 20504 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
-2026-12-10T21:58:59.543+05:30 DEBUG 20504 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
-2026-12-10T21:58:59.544+05:30  INFO 20504 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-12-10T21:59:00.497+05:30  INFO 20504 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-10T21:59:00.561+05:30  INFO 20504 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 2 JPA repository interfaces.
-2026-12-10T21:59:01.182+05:30  INFO 20504 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
-2026-12-10T21:59:01.227+05:30  INFO 20504 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-10T21:59:01.227+05:30  INFO 20504 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-10T21:59:01.300+05:30  INFO 20504 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1704 ms
-2026-12-10T21:59:01.509+05:30  INFO 20504 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-10T21:59:01.594+05:30  INFO 20504 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-10T21:59:02.146+05:30  INFO 20504 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-10T21:59:02.191+05:30  INFO 20504 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-10T21:59:02.738+05:30  INFO 20504 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77a85e76
-2026-12-10T21:59:02.746+05:30  INFO 20504 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-10T21:59:02.896+05:30  INFO 20504 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 26.7
-	Default catalog/schema: ems/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-12-10T21:59:04.204+05:30  INFO 20504 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-10T21:59:04.346+05:30  INFO 20504 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T21:59:04.420+05:30  INFO 20504 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-10T21:59:04.733+05:30  WARN 20504 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-10T21:59:05.145+05:30  INFO 20504 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
-2026-12-10T21:59:05.151+05:30  INFO 20504 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 6.291 seconds (process running for 12.461)
-2026-12-10T21:59:05.168+05:30  WARN 20504 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
-2026-12-10T21:59:05.168+05:30  WARN 20504 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
-2026-12-10T22:00:31.573+05:30  INFO 20504 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-10T22:00:31.683+05:30  INFO 20504 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-10T22:00:31.686+05:30  INFO 20504 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T22:00:31.689+05:30  INFO 20504 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-10T22:00:31.701+05:30  INFO 20504 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-10T22:01:58.349+05:30  INFO 20992 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 20992 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
-2026-12-10T22:01:58.351+05:30 DEBUG 20992 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
-2026-12-10T22:01:58.353+05:30  INFO 20992 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
-2026-12-10T22:01:59.259+05:30  INFO 20992 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-10T22:01:59.404+05:30  INFO 20992 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 136 ms. Found 2 JPA repository interfaces.
-2026-12-10T22:01:59.997+05:30  INFO 20992 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
-2026-12-10T22:02:00.009+05:30  INFO 20992 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-10T22:02:00.009+05:30  INFO 20992 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-10T22:02:00.073+05:30  INFO 20992 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1679 ms
-2026-12-10T22:02:00.241+05:30  INFO 20992 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-10T22:02:00.319+05:30  INFO 20992 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-10T22:02:00.721+05:30  INFO 20992 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-10T22:02:00.753+05:30  INFO 20992 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-10T22:02:01.163+05:30  INFO 20992 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@57afe44b
-2026-12-10T22:02:01.164+05:30  INFO 20992 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-10T22:02:01.248+05:30  INFO 20992 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 26.7
-	Default catalog/schema: ems/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-12-10T22:02:02.363+05:30  INFO 20992 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-10T22:02:02.435+05:30  INFO 20992 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T22:02:02.503+05:30  INFO 20992 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-10T22:02:02.841+05:30  WARN 20992 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-10T22:02:03.358+05:30  INFO 20992 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
-2026-12-10T22:02:03.364+05:30  INFO 20992 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 5.621 seconds (process running for 6.627)
-2026-12-10T22:02:03.381+05:30  WARN 20992 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
-2026-12-10T22:02:03.382+05:30  WARN 20992 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
-2026-12-10T22:02:11.553+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-10T22:02:11.553+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-10T22:02:11.563+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 10 ms
-2026-12-10T22:02:11.616+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: HR Executive
-2026-12-10T22:02:28.961+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Accountant
-2026-12-10T22:07:35.385+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Product Designer 
-2026-12-10T22:07:50.999+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Product Designer
-2026-12-10T22:07:59.774+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Backend Developer
-2026-12-10T22:08:15.523+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Senior Developer
-2026-12-10T22:08:47.107+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
-2026-12-10T22:09:23.748+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by designation: HR
-2026-12-10T22:09:58.166+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: HR
-2026-12-10T22:11:35.803+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Marketing
-2026-12-10T22:12:02.193+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Civil
-2026-12-10T22:12:22.192+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Electrical
-2026-12-10T22:12:46.287+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: IT
-2026-12-10T22:12:53.814+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Marketing
-2026-12-10T22:13:08.830+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Administration
-2026-12-10T22:13:43.112+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Procurement
-2026-12-10T22:13:54.054+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Administration
-2026-12-10T22:15:09.244+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Design
-2026-12-10T22:15:27.687+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Finance
-2026-12-10T22:15:48.664+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Information Technology
-2026-12-10T22:21:30.473+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: HR
-2026-12-10T22:21:35.839+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Finance
-2026-12-10T22:21:50.795+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Finance
-2026-12-10T22:22:03.034+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Marketing
-2026-12-10T22:22:20.963+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Finance
-2026-12-10T22:32:12.410+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
-2026-12-10T22:32:24.210+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
-2026-12-10T22:32:53.769+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: Finance
-2026-12-10T22:39:10.509+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Fetching employee with ID: 20
-2026-12-10T22:39:49.494+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Fetching employee with ID: 20
-2026-12-10T22:40:25.261+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 20
-2026-12-10T22:40:25.393+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 20
-2026-12-10T22:41:18.901+05:30  WARN 20992 --- [EMS] [http-nio-8989-exec-9] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 1451, SQLState: 23000
-2026-12-10T22:41:18.901+05:30  WARN 20992 --- [EMS] [http-nio-8989-exec-9] org.hibernate.orm.jdbc.error             : Cannot delete or update a parent row: a foreign key constraint fails (`ems`.`employee`, CONSTRAINT `FKbejtwvg9bxus2mffsm3swj3u9` FOREIGN KEY (`department_id`) REFERENCES `department` (`id`))
-2026-12-10T22:41:44.100+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Employee deleted successfully. ID: 20
-2026-12-10T22:41:47.005+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Employee deleted successfully. ID: 22
-2026-12-10T22:42:55.090+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
-2026-12-10T22:44:09.127+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 2
-2026-12-10T22:44:09.142+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 2
-2026-12-10T22:45:29.492+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 3
-2026-12-10T22:45:29.504+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 3
-2026-12-10T22:46:28.851+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 4
-2026-12-10T22:46:28.865+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 4
-2026-12-10T22:48:37.314+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 5
-2026-12-10T22:48:37.323+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 5
-2026-12-10T22:50:05.963+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 5
-2026-12-10T22:50:13.230+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 6
-2026-12-10T22:50:13.254+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 6
-2026-12-10T22:52:47.916+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 7
-2026-12-10T22:52:47.922+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 7
-2026-12-10T22:53:49.080+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
-2026-12-10T22:54:47.052+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 8
-2026-12-10T22:54:47.070+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 8
-2026-12-10T22:56:38.115+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 9
-2026-12-10T22:56:38.131+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 9
-2026-12-10T22:57:53.736+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 10
-2026-12-10T22:57:53.740+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 10
-2026-12-10T22:59:59.113+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 11
-2026-12-10T22:59:59.123+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 11
-2026-12-10T23:01:44.432+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 11
-2026-12-10T23:02:19.031+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 11
-2026-12-10T23:02:26.039+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 11
-2026-12-10T23:02:26.039+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 11
-2026-12-10T23:03:30.145+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
-2026-12-10T23:04:08.120+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 12
-2026-12-10T23:04:49.302+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 12
-2026-12-10T23:04:52.884+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 12
-2026-12-10T23:04:52.885+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 12
-2026-12-10T23:06:28.532+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 13
-2026-12-10T23:06:51.019+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 13
-2026-12-10T23:06:51.028+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 13
-2026-12-10T23:08:43.560+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 14
-2026-12-10T23:08:43.594+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 14
-2026-12-10T23:09:44.343+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 15
-2026-12-10T23:09:44.346+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 15
-2026-12-10T23:10:47.795+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 15
-2026-12-10T23:10:53.867+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 15
-2026-12-10T23:10:57.868+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 15
-2026-12-10T23:10:57.882+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 15
-2026-12-10T23:11:45.853+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 15
-2026-12-10T23:11:50.510+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 15
-2026-12-10T23:11:53.142+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 15
-2026-12-10T23:11:53.159+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 15
-2026-12-10T23:13:10.258+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 15
-2026-12-10T23:13:22.023+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 15
-2026-12-10T23:13:22.043+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 15
-2026-12-10T23:14:34.278+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 16
-2026-12-10T23:14:34.278+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 16
-2026-12-10T23:15:29.732+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 17
-2026-12-10T23:15:30.404+05:30  INFO 20992 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 17
-2026-12-10T23:45:46.098+05:30  INFO 20992 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-10T23:45:46.305+05:30  INFO 20992 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-10T23:45:46.437+05:30  INFO 20992 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-10T23:45:46.529+05:30  INFO 20992 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-10T23:45:46.559+05:30  INFO 20992 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-12T11:52:49.380+05:30  INFO 22312 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-12T11:52:49.446+05:30  INFO 22312 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T11:52:49.512+05:30  INFO 22312 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-12T11:52:49.792+05:30  WARN 22312 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-12T11:52:50.185+05:30  INFO 22312 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
+2026-12-12T11:52:50.191+05:30  INFO 22312 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 5.326 seconds (process running for 6.377)
+2026-12-12T11:52:50.199+05:30  WARN 22312 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-12T11:52:50.199+05:30  WARN 22312 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-12T11:52:55.049+05:30  INFO 22312 --- [EMS] [http-nio-8989-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-12T11:52:55.049+05:30  INFO 22312 --- [EMS] [http-nio-8989-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-12T11:52:55.064+05:30  INFO 22312 --- [EMS] [http-nio-8989-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 15 ms
+2026-12-12T11:52:55.100+05:30  INFO 22312 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T11:52:55.182+05:30  INFO 22312 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T11:53:50.715+05:30  INFO 22312 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-12T11:53:50.738+05:30  INFO 22312 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-12T11:53:50.741+05:30  INFO 22312 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T11:53:50.743+05:30  INFO 22312 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-12T11:53:50.762+05:30  INFO 22312 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
