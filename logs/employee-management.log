@@ -822,3 +822,701 @@
 2026-12-12T12:16:01.934+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
 2026-12-12T12:16:01.936+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
 2026-12-12T12:16:01.936+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:16:22.250+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:16:22.250+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:17:02.244+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:17:02.254+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:17:02.275+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:17:02.277+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:17:02.281+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:17:02.285+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:17:02.296+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:17:02.298+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:17:02.300+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:17:02.300+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:17:02.305+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:17:02.305+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:17:02.308+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:17:02.308+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:17:02.312+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:17:02.329+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:17:02.340+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:17:02.346+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:17:02.356+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:17:02.358+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:17:02.361+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:17:02.361+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:17:02.361+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:17:02.361+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:17:02.361+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:17:02.370+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:17:02.371+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:17:02.373+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:17:02.373+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:17:02.378+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:17:02.378+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:17:02.386+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:17:02.386+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:17:02.388+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:17:02.388+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:17:02.388+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:17:02.388+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:17:02.388+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:17:02.396+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:17:02.396+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:17:02.398+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T12:17:02.398+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:17:02.403+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:17:02.403+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:17:02.403+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:17:02.403+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:17:02.403+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:17:02.411+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:17:02.411+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:17:02.411+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:17:02.412+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:17:02.412+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:17:02.417+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:17:02.420+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:17:02.425+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:17:02.425+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:17:02.428+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:17:02.428+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:17:02.428+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:17:02.434+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:17:02.435+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:17:02.440+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:17:02.440+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:17:02.442+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:17:02.443+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:17:02.445+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:17:02.449+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:17:02.449+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:17:02.452+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:17:02.452+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:17:02.453+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:17:02.456+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:17:02.458+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:17:02.460+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:17:02.460+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:17:02.462+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:17:02.463+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:17:02.466+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:17:02.467+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:17:02.467+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:17:02.467+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T12:17:02.467+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:17:16.832+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:17:16.835+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:17:16.835+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:17:16.838+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:17:16.846+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:17:16.851+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:17:16.851+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:17:16.852+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:17:16.852+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:17:16.854+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:17:16.854+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:17:16.854+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:17:16.862+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:17:16.863+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:17:16.865+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:17:16.865+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:17:16.869+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:17:16.869+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:17:16.875+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:17:16.875+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:17:16.875+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:17:16.875+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:17:16.881+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:17:16.881+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:17:16.881+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:17:16.881+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:17:16.881+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:17:16.881+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:17:16.881+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:17:16.881+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:17:16.895+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:17:16.895+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:17:16.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:17:16.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:17:16.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:17:16.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:17:16.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:17:16.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:17:16.907+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T12:17:16.907+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:17:16.915+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:17:16.915+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:17:16.917+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:17:16.917+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:17:16.917+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:17:16.917+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:17:16.922+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:17:16.922+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:17:16.922+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:17:16.922+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:17:16.929+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:17:16.929+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:17:16.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:17:16.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:17:16.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:17:16.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:17:16.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:17:16.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:17:16.942+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:17:16.942+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:17:16.947+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:17:16.947+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:17:16.949+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:17:16.949+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:17:16.952+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:17:16.952+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:17:16.954+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:17:16.954+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:17:16.961+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:17:16.961+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:17:16.964+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:17:16.964+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:17:16.967+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:17:16.968+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:17:16.969+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:17:16.970+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:17:16.980+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:17:16.980+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:17:16.986+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T12:17:16.986+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:17:28.066+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:17:28.070+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:18:02.591+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:18:02.593+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:18:02.593+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:18:02.593+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:18:02.593+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:18:02.593+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:18:02.603+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:18:02.603+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:18:02.604+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:18:02.604+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:18:02.604+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:18:02.604+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:18:02.604+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:18:02.604+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:18:02.604+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:18:02.604+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:18:02.619+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:18:02.619+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:18:02.629+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:18:02.629+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:18:02.632+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:18:02.632+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:18:02.632+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:18:02.632+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:18:02.638+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:18:02.638+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:18:02.642+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T12:18:02.642+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:18:02.642+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T12:18:02.642+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:18:02.654+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:18:02.654+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:18:02.659+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:18:02.659+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:18:02.659+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:18:02.661+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:18:02.670+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:18:02.670+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:18:02.670+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:18:02.674+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T12:18:02.674+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:18:02.674+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:19:16.931+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:19:16.936+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:19:16.942+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:19:16.946+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:19:16.954+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:19:16.957+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:19:16.959+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:19:16.959+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:19:16.959+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:19:16.959+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:19:16.967+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:19:16.967+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:19:17.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:19:17.113+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:19:17.114+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:19:17.116+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:19:17.122+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:19:17.124+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:19:17.126+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:19:17.129+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:19:17.131+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:19:17.131+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:19:17.144+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:19:17.144+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:19:17.301+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:19:17.301+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:19:17.301+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:19:17.310+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:19:17.315+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:19:17.316+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:19:17.318+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:19:17.319+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:19:17.319+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:19:17.322+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:19:17.326+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:19:17.328+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:19:17.481+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:19:17.485+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T12:19:17.488+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:19:17.492+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:19:17.496+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T12:19:17.497+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T12:19:33.268+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:19:33.461+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:20:10.249+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by salary: 1231.0
+2026-12-12T12:20:17.777+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:20:41.250+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:20:52.731+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Searching employee by email: abc@yopmail.com
+2026-12-12T12:20:56.159+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:21:01.801+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.EmployeeServiceImpl      : Searching employee by email: benjamin@yopmail.com
+2026-12-12T12:21:09.738+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by gender: Other
+2026-12-12T12:21:11.778+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by gender: Male
+2026-12-12T12:21:23.053+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.EmployeeServiceImpl      : Searching employees by department: IT
+2026-12-12T12:22:43.509+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Updating employee ID: 2
+2026-12-12T12:22:43.509+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.EmployeeServiceImpl      : Employee updated successfully: 2
+2026-12-12T12:22:43.532+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:22:56.722+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:23:00.129+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:23:32.531+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:23:32.557+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T12:23:32.562+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:23:32.569+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:23:32.569+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:23:32.574+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:23:32.575+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:23:32.577+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:23:32.581+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:23:32.584+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:23:32.584+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:23:32.584+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:23:32.590+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:23:32.593+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:23:32.593+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:23:32.596+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:23:32.598+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:23:32.600+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:23:32.601+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:23:32.601+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:23:32.610+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:23:32.613+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:23:32.614+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:23:32.616+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:23:32.618+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:23:32.621+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:23:32.626+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:23:32.629+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:23:32.629+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:23:32.629+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:23:32.631+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:23:32.631+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:23:32.631+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:23:32.635+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:23:32.639+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:23:32.642+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:23:32.642+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:23:32.644+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:23:32.648+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:23:32.648+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:23:32.648+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T12:23:32.648+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:23:32.648+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:23:32.648+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T12:23:32.657+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T12:23:32.657+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:23:32.659+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:23:32.659+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:23:32.659+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:23:32.659+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:23:32.659+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:23:32.667+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:23:32.667+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:23:32.667+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:23:32.673+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:23:32.673+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:23:32.676+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:23:32.676+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:23:32.680+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:23:32.682+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:23:32.686+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:23:32.690+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:23:32.690+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:23:32.692+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:23:32.710+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:23:32.713+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:23:32.716+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:23:32.716+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:23:32.718+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:23:32.718+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:23:32.720+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:23:32.721+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:23:32.721+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:23:32.723+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:23:32.723+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:23:32.723+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:23:32.731+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:23:32.732+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:23:32.732+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:23:32.732+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:23:32.733+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:23:32.733+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T12:23:32.737+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:23:32.738+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T12:23:32.740+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:23:32.741+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T12:23:46.915+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:23:46.919+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:23:46.921+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:23:46.924+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:23:46.933+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:23:46.933+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:23:46.934+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:23:46.935+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:23:46.935+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:23:46.936+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:23:46.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:23:46.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:23:46.947+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:23:46.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:23:46.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:23:46.954+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:23:46.959+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:23:46.961+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:23:46.961+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:23:46.962+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:23:46.966+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:23:46.967+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:23:46.967+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:23:46.967+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:23:46.967+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:23:46.967+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:23:46.977+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:23:46.978+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:23:46.978+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:23:46.978+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:23:46.980+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:23:46.980+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:23:46.986+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:23:46.986+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:23:46.986+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:23:46.986+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:23:46.986+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:23:46.994+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:23:46.995+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T12:23:46.996+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:23:46.996+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T12:23:46.996+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T12:23:46.996+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T12:23:46.996+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T12:23:46.996+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T12:23:47.010+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T12:23:47.011+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T12:23:47.011+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T12:23:47.012+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T12:23:47.012+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T12:23:47.015+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T12:23:47.015+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T12:23:47.015+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T12:23:47.021+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T12:23:47.023+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T12:23:47.023+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T12:23:47.024+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T12:23:47.024+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T12:23:47.031+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T12:23:47.031+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T12:23:47.033+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T12:23:47.033+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T12:23:47.035+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T12:23:47.035+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T12:23:47.037+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T12:23:47.037+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T12:23:47.041+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T12:23:47.041+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T12:23:47.043+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T12:23:47.043+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T12:23:47.046+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T12:23:47.048+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T12:23:47.048+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T12:23:47.056+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T12:23:47.065+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T12:23:47.065+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T12:23:47.065+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T12:23:47.066+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T12:23:47.066+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T12:23:47.066+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T12:23:47.066+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T12:23:47.067+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T12:23:47.067+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T12:23:47.098+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T13:14:11.582+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T13:14:11.992+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T13:14:12.014+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T13:14:12.014+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T13:14:12.019+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T13:14:12.019+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T13:14:12.022+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T13:14:12.033+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T13:14:12.034+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T13:14:12.040+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T13:14:12.040+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T13:14:12.040+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T13:14:12.044+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T13:14:12.053+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T13:14:12.059+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T13:14:12.059+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T13:14:12.063+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T13:14:12.063+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T13:14:12.064+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T13:14:12.068+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T13:14:12.068+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T13:14:12.069+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T13:14:12.070+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T13:14:12.071+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T13:14:12.081+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T13:14:12.081+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T13:14:12.082+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T13:14:12.082+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T13:14:12.083+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T13:14:12.083+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T13:14:12.084+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T13:14:12.084+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T13:14:12.084+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T13:14:12.085+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T13:14:12.087+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T13:14:12.087+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T13:14:12.094+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T13:14:12.097+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T13:14:12.102+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T13:14:12.102+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T13:14:12.102+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T13:14:12.104+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T13:14:12.104+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T13:14:12.106+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T13:14:12.107+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T13:14:12.107+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T13:14:12.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T13:14:12.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T13:14:12.113+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T13:14:12.116+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T13:14:12.117+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T13:14:12.119+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T13:14:12.121+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T13:14:12.121+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T13:14:12.124+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T13:14:12.124+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T13:14:12.125+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T13:14:12.126+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T13:14:12.128+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T13:14:12.128+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T13:14:12.139+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T13:14:12.140+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T13:14:12.141+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T13:14:12.142+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T13:14:12.142+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T13:14:12.143+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T13:14:12.143+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T13:14:12.144+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T13:14:12.145+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T13:14:12.145+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T13:14:12.147+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T13:14:12.149+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T13:14:12.157+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T13:14:12.158+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T13:14:12.160+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T13:14:12.160+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T13:14:12.161+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T13:14:12.162+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T13:14:12.162+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T13:14:12.162+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T13:14:12.163+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T13:14:12.164+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T13:14:12.164+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T13:14:12.164+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T13:14:12.174+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T13:14:12.176+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T13:14:12.905+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T13:14:12.905+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T13:14:12.926+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T13:14:12.926+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T13:14:12.926+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T13:14:12.931+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T13:14:12.933+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T13:14:12.933+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T13:14:12.937+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T13:14:12.937+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T13:14:12.939+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T13:14:12.939+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T13:14:12.939+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T13:14:12.939+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T13:14:12.953+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T13:14:12.953+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T13:14:12.953+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T13:14:12.955+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T13:14:12.955+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T13:14:12.955+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T13:14:12.955+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T13:14:12.955+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T13:14:12.957+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T13:14:12.957+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T13:14:12.959+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T13:14:12.959+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T13:14:12.959+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T13:14:12.959+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T13:14:12.969+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T13:14:12.969+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T13:14:12.969+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T13:14:12.969+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T13:14:12.975+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T13:14:12.975+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T13:14:12.975+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T13:14:12.975+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T13:14:12.975+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T13:14:12.981+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T13:14:12.983+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T13:14:12.983+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T13:14:12.985+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T13:14:12.987+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T13:14:12.987+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T13:14:12.987+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T13:14:12.987+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T13:14:12.987+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T13:14:12.994+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T13:14:12.994+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T13:14:12.994+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T13:14:12.994+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T13:14:13.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T13:14:13.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T13:14:13.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T13:14:13.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T13:14:13.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T13:14:13.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T13:14:13.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T13:14:13.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T13:14:13.110+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T13:14:13.126+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T13:14:13.128+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T13:14:13.128+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T13:14:13.129+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T13:14:13.129+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T13:14:13.133+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T13:14:13.137+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T13:14:13.137+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T13:14:13.141+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T13:14:13.142+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T13:14:13.145+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T13:14:13.148+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T13:14:13.148+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T13:14:13.148+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T13:14:13.148+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T13:14:13.155+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T13:14:13.158+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T13:14:13.160+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T13:14:13.160+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T13:14:13.160+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T13:14:13.162+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T13:14:13.166+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T13:14:13.166+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T13:14:13.166+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T13:14:13.166+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T14:15:58.949+05:30  WARN 12128 --- [EMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=56m19s369ms25µs800ns).
+2026-12-12T14:26:40.112+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T14:26:40.754+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.EmployeeServiceImpl      : Fetching all employees
+2026-12-12T14:26:40.801+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T14:26:40.801+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T14:26:40.801+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T14:26:40.801+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T14:26:40.801+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T14:26:40.818+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T14:26:40.818+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T14:26:40.833+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T14:26:40.833+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T14:26:40.833+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T14:26:40.848+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T14:26:40.864+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T14:26:40.872+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T14:26:40.880+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T14:26:40.886+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T14:26:40.888+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T14:26:40.890+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T14:26:40.890+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T14:26:40.890+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T14:26:40.890+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T14:26:40.890+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T14:26:40.890+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T14:26:40.890+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T14:26:40.890+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T14:26:40.896+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T14:26:40.897+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T14:26:40.900+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T14:26:40.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T14:26:40.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T14:26:40.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T14:26:40.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T14:26:40.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T14:26:40.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-12T14:26:40.904+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-12T14:26:40.912+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-12T14:26:40.912+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-12T14:26:40.912+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-12T14:26:40.914+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-12T14:26:40.914+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-12T14:26:40.920+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-12T14:26:40.920+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-12T14:26:40.920+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-12T14:26:40.920+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-12T14:26:40.920+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-12T14:26:40.920+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 8
+2026-12-12T14:26:40.920+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 9
+2026-12-12T14:26:40.920+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 9
+2026-12-12T14:26:40.928+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 8
+2026-12-12T14:26:40.930+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-12T14:26:40.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 10
+2026-12-12T14:26:40.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 11
+2026-12-12T14:26:40.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-12T14:26:40.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 11
+2026-12-12T14:26:40.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 12
+2026-12-12T14:26:40.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 10
+2026-12-12T14:26:40.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 13
+2026-12-12T14:26:40.938+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 15
+2026-12-12T14:26:40.943+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 12
+2026-12-12T14:26:40.944+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 15
+2026-12-12T14:26:40.944+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 13
+2026-12-12T14:26:40.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 16
+2026-12-12T14:26:40.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 16
+2026-12-12T14:26:40.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 17
+2026-12-12T14:26:40.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 14
+2026-12-12T14:26:40.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 17
+2026-12-12T14:26:40.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 14
+2026-12-12T14:26:40.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 19
+2026-12-12T14:26:40.950+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 21
+2026-12-12T14:26:40.958+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 19
+2026-12-12T14:26:40.958+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 21
+2026-12-12T14:26:40.960+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 24
+2026-12-12T14:26:40.962+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 24
+2026-12-12T14:26:40.962+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 22
+2026-12-12T14:26:40.962+05:30  INFO 12128 --- [EMS] [http-nio-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 22
+2026-12-12T14:37:58.301+05:30  INFO 12128 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-12T14:37:58.572+05:30  INFO 12128 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-12T14:37:58.723+05:30  INFO 12128 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T14:37:58.888+05:30  INFO 12128 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-12T14:37:58.999+05:30  INFO 12128 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
