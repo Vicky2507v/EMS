@@ -1,5 +1,5 @@
 -- New Task --
 - `getEmployeesByDepartmentId` pending in DepartmentServiceImpl 
   
-- `Swagger UI` - http://localhost:8989/swagger-ui/index.html#/
-- `Docs` - http://localhost:8989/v3/api-docs
+- `Swagger UI` - http://localhost:10000/swagger-ui/index.html#/
+- `Docs` - http://localhost:10000/v3/api-docs
