@@ -1,6 +1,10 @@
 package org.example.ems.DTO;
 
+import org.example.ems.Entity.EmploymentStatus;
+import org.example.ems.Entity.EmploymentType;
+
 import java.math.BigDecimal;
+import java.time.LocalDate;
 
 public class EmployeeResponseDTO {
 
@@ -25,6 +29,26 @@ public class EmployeeResponseDTO {
     private Long departmentId;
 
     private String departmentName;
+
+    private LocalDate dateOfBirth;
+
+    private LocalDate joiningDate;
+
+    private LocalDate probationEndDate;
+
+    private LocalDate exitDate;
+
+    private EmploymentType employmentType;
+
+    private EmploymentStatus employmentStatus;
+
+    private String profilePhotoUrl;
+
+    private Long managerId;
+
+    private String managerName;
+
+    private String employeeCode;
 
     public Long getDepartmentId() {
         return departmentId;
@@ -112,5 +136,85 @@ public class EmployeeResponseDTO {
 
     public void setGender(String gender) {
         this.gender = gender;
+    }
+
+    public LocalDate getDateOfBirth() {
+        return dateOfBirth;
+    }
+
+    public void setDateOfBirth(LocalDate dateOfBirth) {
+        this.dateOfBirth = dateOfBirth;
+    }
+
+    public LocalDate getJoiningDate() {
+        return joiningDate;
+    }
+
+    public void setJoiningDate(LocalDate joiningDate) {
+        this.joiningDate = joiningDate;
+    }
+
+    public LocalDate getProbationEndDate() {
+        return probationEndDate;
+    }
+
+    public void setProbationEndDate(LocalDate probationEndDate) {
+        this.probationEndDate = probationEndDate;
+    }
+
+    public LocalDate getExitDate() {
+        return exitDate;
+    }
+
+    public void setExitDate(LocalDate exitDate) {
+        this.exitDate = exitDate;
+    }
+
+    public EmploymentType getEmploymentType() {
+        return employmentType;
+    }
+
+    public void setEmploymentType(EmploymentType employmentType) {
+        this.employmentType = employmentType;
+    }
+
+    public EmploymentStatus getEmploymentStatus() {
+        return employmentStatus;
+    }
+
+    public void setEmploymentStatus(EmploymentStatus employmentStatus) {
+        this.employmentStatus = employmentStatus;
+    }
+
+    public String getProfilePhotoUrl() {
+        return profilePhotoUrl;
+    }
+
+    public void setProfilePhotoUrl(String profilePhotoUrl) {
+        this.profilePhotoUrl = profilePhotoUrl;
+    }
+
+    public Long getManagerId() {
+        return managerId;
+    }
+
+    public void setManagerId(Long managerId) {
+        this.managerId = managerId;
+    }
+
+    public String getManagerName() {
+        return managerName;
+    }
+
+    public void setManagerName(String managerName) {
+        this.managerName = managerName;
+    }
+
+    public void setEmployeeCode(String employeeCode) {
+        this.employeeCode = employeeCode;
+    }
+
+    public String getEmployeeCode() {
+        return employeeCode;
     }
 }

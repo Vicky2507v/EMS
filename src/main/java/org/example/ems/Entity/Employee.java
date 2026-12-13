@@ -4,9 +4,12 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
-import org.aspectj.bridge.IMessage;
-import org.hibernate.validator.constraints.UniqueElements;
+import jakarta.validation.constraints.Past;
 import org.jspecify.annotations.NonNull;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 
 @Entity
 @Table(name = "employee")
@@ -54,6 +57,50 @@ public class Employee {
     @Column
     @NotBlank(message = "Gender can't be blank")
     private String gender;
+
+    @Column (
+            name = "employee_code",
+            nullable = false,
+            unique = true,
+            updatable = false
+    )
+    private String employeeCode;
+
+    @Column
+    @NotNull(message = "Date is required")
+    @Past(message = "Date must be in the past")
+    private LocalDate dateOfBirth;
+
+    @Column
+    @NotNull(message = "Date is required")
+    @Past(message = "Joining date is required !!")
+    private LocalDate joiningDate;
+
+    @Column
+    @NotNull(message = "Probation date is required")
+    private LocalDate probationEndDate;
+
+    @Column
+    @NotNull(message = "Exit date is required")
+    private LocalDate exitDate;
+
+    @Enumerated(EnumType.STRING)
+    private EmploymentType employmentType;
+
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private EmploymentStatus employmentStatus;
+
+    @Column
+    private String profilePhotoUrl;
+
+    @Column
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "manager_id")
+    private Employee manager;
+
+    @OneToMany(mappedBy = "manager", fetch = FetchType.LAZY)
+    private List<Employee> teamMembers = new ArrayList<>();
 
     public Long getId() {
         return id;
@@ -125,5 +172,85 @@ public class Employee {
 
     public void setGender(String gender) {
         this.gender = gender;
+    }
+
+    public String getEmployeeCode() {
+        return employeeCode;
+    }
+
+    public void setEmployeeCode(String employeeCode) {
+        this.employeeCode = employeeCode;
+    }
+
+    public LocalDate getDateOfBirth() {
+        return dateOfBirth;
+    }
+
+    public void setDateOfBirth(LocalDate dateOfBirth) {
+        this.dateOfBirth = dateOfBirth;
+    }
+
+    public LocalDate getJoiningDate() {
+        return joiningDate;
+    }
+
+    public void setJoiningDate(LocalDate joiningDate) {
+        this.joiningDate = joiningDate;
+    }
+
+    public LocalDate getProbationEndDate() {
+        return probationEndDate;
+    }
+
+    public void setProbationEndDate(LocalDate probationEndDate) {
+        this.probationEndDate = probationEndDate;
+    }
+
+    public LocalDate getExitDate() {
+        return exitDate;
+    }
+
+    public void setExitDate(LocalDate exitDate) {
+        this.exitDate = exitDate;
+    }
+
+    public EmploymentType getEmploymentType() {
+        return employmentType;
+    }
+
+    public void setEmploymentType(EmploymentType employmentType) {
+        this.employmentType = employmentType;
+    }
+
+    public EmploymentStatus getEmploymentStatus() {
+        return employmentStatus;
+    }
+
+    public void setEmploymentStatus(EmploymentStatus employmentStatus) {
+        this.employmentStatus = employmentStatus;
+    }
+
+    public String getProfilePhotoUrl() {
+        return profilePhotoUrl;
+    }
+
+    public void setProfilePhotoUrl(String profilePhotoUrl) {
+        this.profilePhotoUrl = profilePhotoUrl;
+    }
+
+    public Employee getManager() {
+        return manager;
+    }
+
+    public void setManager(Employee manager) {
+        this.manager = manager;
+    }
+
+    public List<Employee> getTeamMembers() {
+        return teamMembers;
+    }
+
+    public void setTeamMembers(List<Employee> teamMembers) {
+        this.teamMembers = teamMembers;
     }
 }

@@ -93,6 +93,29 @@ public class EmployeeServiceImpl implements EmployeeService {
             dto.setDepartmentName(
                     employee.getDepartment().getName()
             );
+
+            dto.setEmployeeCode(employee.getEmployeeCode());
+
+            dto.setDepartmentId(
+                    employee.getDepartment().getId()
+            );
+
+            dto.setDepartmentName(
+                    employee.getDepartment().getName()
+            );
+
+            dto.setEmploymentStatus(
+                    employee.getEmploymentStatus()
+            );
+
+            dto.setProfilePhotoUrl(
+                    employee.getProfilePhotoUrl()
+            );
+
+            if (employee.getManager() != null) {
+                dto.setManagerId(employee.getManager().getId());
+                dto.setManagerName(employee.getManager().getName());
+            }
         }
 
         return dto;

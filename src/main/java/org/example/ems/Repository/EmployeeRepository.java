@@ -2,15 +2,19 @@
 package org.example.ems.Repository;
 
 import org.example.ems.Entity.Employee;
+import org.example.ems.Entity.EmploymentStatus;
+import org.example.ems.Entity.EmploymentType;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.stereotype.Repository;
 
+import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 
 @Repository
 public interface EmployeeRepository
-        extends JpaRepository<Employee, Long> {
+        extends JpaRepository<Employee, Long>, JpaSpecificationExecutor<Employee> {
 
     List<Employee> findByDepartment_NameIgnoreCase(String department);
 
@@ -29,5 +33,25 @@ public interface EmployeeRepository
     List<Employee> findByGenderIgnoreCase(String gender);
 
     List<Employee> findByDepartment_Id(Long departmentId);
+
+    // Employee Code
+    Optional<Employee> findEmployeeByCode(String employeeCode);
+
+    boolean existsByEmployeeCode(String employeeCode);
+
+    // Reporting Manager
+    List<Employee> findByManager_Id(Long managerId);
+
+    // Employment Status
+    List<Employee> findEmploymentStatus(EmploymentStatus  employmentStatus);
+
+    // Employment Type
+    List<Employee> findByEmploymentType(EmploymentType employmentType);
+
+    // Joining Date
+    List<Employee> findByJoiningDateBetween(LocalDate startDate, LocalDate endDate);
+
+    // Department and status
+    List<Employee> findByDepartment_IdAndEmployeeStatus(Long departmentId, EmploymentStatus employmentStatus);
 
 }

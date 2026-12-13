@@ -158,3 +158,13 @@
 2026-12-13T11:24:14.190+05:30  INFO 3596 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 7.036 seconds (process running for 8.176)
 2026-12-13T11:24:14.200+05:30  WARN 3596 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
 2026-12-13T11:24:14.200+05:30  WARN 3596 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-13T12:02:41.409+05:30  WARN 3596 --- [EMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m59s192ms282µs400ns).
+2026-12-13T12:45:35.201+05:30  WARN 3596 --- [EMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m53s250ms411µs).
+2026-12-13T13:24:25.937+05:30  WARN 3596 --- [EMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=38m50s764ms242µs500ns).
+2026-12-13T14:23:57.329+05:30  WARN 3596 --- [EMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=59m31s391ms22µs400ns).
+2026-12-13T14:40:36.541+05:30  WARN 3596 --- [EMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m39s22ms238µs800ns).
+2026-12-13T15:40:19.105+05:30  INFO 3596 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-13T15:40:19.258+05:30  INFO 3596 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-13T15:40:19.386+05:30  INFO 3596 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-13T15:40:19.553+05:30  INFO 3596 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-13T15:40:19.598+05:30  INFO 3596 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

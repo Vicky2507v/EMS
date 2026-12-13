@@ -1,6 +1,9 @@
 package org.example.ems.DTO;
 
 import jakarta.validation.constraints.*;
+import org.example.ems.Entity.EmploymentType;
+
+import java.time.LocalDate;
 
 public class EmployeeRequestDTO {
 
@@ -25,6 +28,23 @@ public class EmployeeRequestDTO {
     @NotNull(message = "Age is required")
     @Min(value = 18, message = "Age must be at least 18")
     private Integer age;
+
+    @NotNull(message = "DOB is required")
+    @Past(message = "Date of birth must be in the past")
+    private LocalDate dateOfBirth;
+
+    @NotNull(message = "Joining Date is required")
+    @PastOrPresent(message = "Joining date cannot be in the future")
+    private LocalDate joiningDate;
+
+    @NotNull(message = "Probation end date is required")
+    private LocalDate probationEndDate;
+
+    @NotNull(message = "Employment Type is required")
+    private EmploymentType employmentType;
+
+    @NotNull(message = "Manager ID is required")
+    private Long managerId;
 
     private String designation;
 
