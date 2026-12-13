@@ -81,3 +81,80 @@
 2026-12-13T01:04:42.976+05:30  INFO 24116 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-12-13T01:04:42.978+05:30  INFO 24116 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
 2026-12-13T01:04:43.007+05:30  INFO 24116 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-13T09:50:15.857+05:30  INFO 24492 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 24492 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
+2026-12-13T09:50:15.865+05:30 DEBUG 24492 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-13T09:50:15.865+05:30  INFO 24492 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T09:50:17.716+05:30  INFO 24492 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T09:50:17.802+05:30  INFO 24492 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 70 ms. Found 2 JPA repository interfaces.
+2026-12-13T09:50:19.113+05:30  INFO 24492 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 10000 (http)
+2026-12-13T09:50:19.153+05:30  INFO 24492 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-13T09:50:19.153+05:30  INFO 24492 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-13T09:50:19.268+05:30  INFO 24492 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3324 ms
+2026-12-13T09:50:19.694+05:30  INFO 24492 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-13T09:50:19.822+05:30  INFO 24492 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-13T09:50:20.718+05:30  INFO 24492 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T09:50:20.787+05:30  INFO 24492 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-13T09:50:21.651+05:30  INFO 24492 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5f82209e
+2026-12-13T09:50:21.653+05:30  INFO 24492 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-13T09:50:21.890+05:30  INFO 24492 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 26.7
+	Default catalog/schema: ems/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-13T09:50:23.343+05:30  INFO 24492 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-13T09:50:23.568+05:30  INFO 24492 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-13T09:50:23.677+05:30  INFO 24492 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-13T09:50:24.079+05:30  WARN 24492 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T09:50:24.671+05:30  INFO 24492 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 10000 (http) with context path '/'
+2026-12-13T09:50:24.680+05:30  INFO 24492 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 9.572 seconds (process running for 10.88)
+2026-12-13T09:50:24.704+05:30  WARN 24492 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-13T09:50:24.704+05:30  WARN 24492 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-13T10:09:42.767+05:30  WARN 24492 --- [EMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m50s856ms103µs400ns).
+2026-12-13T11:04:01.056+05:30  WARN 24492 --- [EMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m47s539ms952µs400ns).
+2026-12-13T11:23:54.263+05:30  INFO 24492 --- [EMS] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-13T11:23:54.475+05:30  INFO 24492 --- [EMS] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-13T11:23:54.593+05:30  INFO 24492 --- [EMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-13T11:23:54.679+05:30  INFO 24492 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-13T11:23:54.736+05:30  INFO 24492 --- [EMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-13T11:24:08.231+05:30  INFO 3596 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 3596 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
+2026-12-13T11:24:08.236+05:30 DEBUG 3596 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-13T11:24:08.238+05:30  INFO 3596 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T11:24:09.374+05:30  INFO 3596 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T11:24:09.436+05:30  INFO 3596 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 2 JPA repository interfaces.
+2026-12-13T11:24:10.057+05:30  INFO 3596 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 10000 (http)
+2026-12-13T11:24:10.076+05:30  INFO 3596 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-13T11:24:10.077+05:30  INFO 3596 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-13T11:24:10.160+05:30  INFO 3596 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1819 ms
+2026-12-13T11:24:10.394+05:30  INFO 3596 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-13T11:24:10.510+05:30  INFO 3596 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-13T11:24:11.081+05:30  INFO 3596 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T11:24:11.124+05:30  INFO 3596 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-13T11:24:11.652+05:30  INFO 3596 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4efed0e0
+2026-12-13T11:24:11.654+05:30  INFO 3596 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-13T11:24:11.825+05:30  INFO 3596 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ems]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 26.7
+	Default catalog/schema: ems/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-13T11:24:12.979+05:30  INFO 3596 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-13T11:24:13.180+05:30  INFO 3596 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-13T11:24:13.277+05:30  INFO 3596 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-13T11:24:13.638+05:30  WARN 3596 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T11:24:14.182+05:30  INFO 3596 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 10000 (http) with context path '/'
+2026-12-13T11:24:14.190+05:30  INFO 3596 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 7.036 seconds (process running for 8.176)
+2026-12-13T11:24:14.200+05:30  WARN 3596 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-13T11:24:14.200+05:30  WARN 3596 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
