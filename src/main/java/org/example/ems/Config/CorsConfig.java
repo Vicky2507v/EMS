@@ -18,6 +18,7 @@ public class CorsConfig {
 
                 registry.addMapping("/**")
                         .allowedOrigins(
+                                "https://orgnexa.vercel.app",
                                 "https://ems-kappa-topaz.vercel.app"
                         )
                         .allowedMethods(
