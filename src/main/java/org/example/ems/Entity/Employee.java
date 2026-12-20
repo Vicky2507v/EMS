@@ -42,8 +42,7 @@ public class Employee {
     @NotBlank(message = "Phone number can't be blank")
     private String phone;
 
-    @Column
-    @NotNull()
+    @Column(precision = 38, scale = 2)
     private BigDecimal salary;
 
     @NotNull()
