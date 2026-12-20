@@ -1,2 +1,1 @@
-ALTER TABLE employee
-    MODIFY COLUMN salary DECIMAL(38,2);
+ALTER TABLE employee     MODIFY COLUMN salary DECIMAL(38,2);
