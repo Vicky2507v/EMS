@@ -1,92 +1,105 @@
-import { useCallback, useEffect, useState } from 'react';
-import { ArrowDownUp, Eye, Pencil, Plus, Search, Trash2, Users } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { Download, Eye, Pencil, Plus, Search, Trash2, Users } from 'lucide-react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { employeeApi } from '../../api/employeeApi';
+import { departmentApi } from '../../api/departmentApi';
 import { getApiError } from '../../api/axiosConfig';
-import { ConfirmDialog, EmptyState, InlineError, Loading, Modal } from '../../components/common/Feedback';
-import EmployeeForm from './EmployeeForm';
+import { ConfirmDialog, EmptyState, InlineError, Loading } from '../../components/common/Feedback';
 import { notifyEvent } from '../../App';
 
-const SEARCH_OPTIONS = [
-  ['all', 'All employees'], ['name', 'Name'], ['department', 'Department'], ['email', 'Email'], ['phone', 'Phone'],
-  ['salary', 'Salary'], ['age', 'Age'], ['designation', 'Designation'], ['gender', 'Gender'],
-];
+const DEFAULTS = { name: '', employeeCode: '', departmentId: '', designation: '', status: '', employmentType: '', joiningDateFrom: '', joiningDateTo: '', managerId: '' };
+const FILTER_KEYS = Object.keys(DEFAULTS);
 const currency = (value) => new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(Number(value || 0));
-const personInitials = (name = '') => name.split(' ').map((n) => n[0]).slice(0, 2).join('').toUpperCase();
+const initials = (name = '') => name.split(' ').map((part) => part[0]).slice(0, 2).join('').toUpperCase() || '—';
+const readFilters = (params) => Object.fromEntries(FILTER_KEYS.map((key) => [key, params.get(key) || '']));
 
 export default function EmployeeList() {
-  const [employees, setEmployees] = useState([]);
+  const [searchParams, setSearchParams] = useSearchParams();
+  const query = searchParams.toString();
+  const [filters, setFilters] = useState(() => readFilters(searchParams));
+  const [departments, setDepartments] = useState([]);
+  const [managers, setManagers] = useState([]);
+  const [rows, setRows] = useState([]);
+  const [pageInfo, setPageInfo] = useState({ page: 0, size: 10, totalElements: 0, totalPages: 0 });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-  const [searchType, setSearchType] = useState('all');
-  const [query, setQuery] = useState('');
-  const [activeSearch, setActiveSearch] = useState(null);
-  const [formOpen, setFormOpen] = useState(false);
-  const [editing, setEditing] = useState(null);
   const [deleting, setDeleting] = useState(null);
   const [deleteBusy, setDeleteBusy] = useState(false);
-  const [viewing, setViewing] = useState(null);
 
-  const load = useCallback(async () => {
-    setLoading(true); setError('');
-    try { const rows = await employeeApi.list(); setEmployees(Array.isArray(rows) ? rows : []); setActiveSearch(null); }
-    catch (e) { setError(getApiError(e)); }
-    finally { setLoading(false); }
+  useEffect(() => {
+    const controller = new AbortController();
+    departmentApi.list(controller.signal).then((result) => setDepartments(Array.isArray(result) ? result : [])).catch(() => {});
+    employeeApi.filter({ status: 'ACTIVE', size: 100 }, controller.signal).then((people) => setManagers(Array.isArray(people?.content) ? people.content : [])).catch(() => {});
+    return () => controller.abort();
   }, []);
-  useEffect(() => { load(); }, [load]);
-  const runSearch = async (event) => {
+
+  useEffect(() => {
+    const controller = new AbortController();
+    const params = new URLSearchParams(query);
+    setFilters(readFilters(params)); setLoading(true); setError('');
+    const request = Object.fromEntries(params.entries());
+    request.page = Number(request.page || 0); request.size = Number(request.size || 10);
+    employeeApi.filter(request, controller.signal).then((result) => {
+      setRows(Array.isArray(result.content) ? result.content : []);
+      setPageInfo({ page: result.number ?? request.page, size: result.size ?? request.size, totalElements: result.totalElements ?? 0, totalPages: result.totalPages ?? 0 });
+    }).catch((e) => { if (e.name !== 'CanceledError') setError(getApiError(e)); })
+      .finally(() => { if (!controller.signal.aborted) setLoading(false); });
+    return () => controller.abort();
+  }, [query]);
+
+  const activeFilterCount = useMemo(() => FILTER_KEYS.filter((key) => searchParams.get(key)).length, [query]);
+  const updateFilter = (event) => setFilters((current) => ({ ...current, [event.target.name]: event.target.value }));
+  const applyFilters = (event) => {
     event.preventDefault();
-    if (searchType === 'all' || !query.trim()) { setActiveSearch(null); return load(); }
-    setLoading(true); setError(''); setActiveSearch({ type: searchType, query });
-    try { setEmployees(await employeeApi.search(searchType, query.trim())); }
-    catch (e) {
-      if (e?.response?.status === 404) setEmployees([]);
-      else setError(getApiError(e));
-    } finally { setLoading(false); }
+    const params = new URLSearchParams();
+    FILTER_KEYS.forEach((key) => { if (filters[key]) params.set(key, filters[key]); });
+    params.set('page', '0'); params.set('size', searchParams.get('size') || '10'); params.set('sort', searchParams.get('sort') || 'name,asc');
+    setSearchParams(params);
   };
-  const save = async (payload) => {
-    if (editing) await employeeApi.update(editing.id, payload); else await employeeApi.create(payload);
-    await load(); setFormOpen(false); setEditing(null);
-    notifyEvent.dispatchEvent(new CustomEvent('notify', { detail: { type: 'success', message: editing ? 'Employee details updated.' : 'Employee added.' } }));
-  };
+  const clearFilters = () => { setFilters(DEFAULTS); setSearchParams({ page: '0', size: searchParams.get('size') || '10', sort: 'name,asc' }); };
+  const goToPage = (page) => { const next = new URLSearchParams(query); next.set('page', String(page)); setSearchParams(next); };
+  const sortBy = (field) => { const next = new URLSearchParams(query); const current = next.get('sort') || 'name,asc'; const [name, direction = 'asc'] = current.split(','); next.set('sort', name === field && direction === 'asc' ? `${field},desc` : `${field},asc`); next.set('page', '0'); setSearchParams(next); };
   const remove = async () => {
     if (!deleting) return;
     setDeleteBusy(true);
-    try { await employeeApi.remove(deleting.id); await load(); setDeleting(null); notifyEvent.dispatchEvent(new CustomEvent('notify', { detail: { type: 'success', message: 'Employee deleted.' } })); }
+    try { await employeeApi.remove(deleting.id); setDeleting(null); setSearchParams(new URLSearchParams(query)); notifyEvent.dispatchEvent(new CustomEvent('notify', { detail: { type: 'success', message: 'Employee record deleted.' } })); }
     catch (e) { setError(getApiError(e)); setDeleting(null); }
     finally { setDeleteBusy(false); }
   };
-  const showAdd = () => { setEditing(null); setFormOpen(true); };
-  const showEdit = (employee) => { setEditing(employee); setFormOpen(true); };
+  const downloadExcel = async () => {
+    try {
+      const params = Object.fromEntries(new URLSearchParams(query).entries()); delete params.page; delete params.size; delete params.sort;
+      const response = await employeeApi.export(params);
+      const url = URL.createObjectURL(response.data); const anchor = document.createElement('a'); anchor.href = url; anchor.download = 'orgnexa-employees.xlsx'; anchor.click(); URL.revokeObjectURL(url);
+    } catch (e) { setError(getApiError(e)); }
+  };
 
   return <>
-    <div className="page-heading"><div><div className="eyebrow">PEOPLE DIRECTORY</div><h1>Employees</h1><p>Manage employee records, roles, and team assignments.</p></div>
-      <button className="btn btn-primary" onClick={showAdd}><Plus size={17} /> Add employee</button></div>
-    {error && <InlineError message={error} onRetry={load} />}
+    <div className="page-heading"><div><div className="eyebrow">PEOPLE DIRECTORY</div><h1>Employees</h1><p>Manage employee profiles, employment, and team assignments.</p></div><div className="heading-actions"><button className="btn btn-outline-secondary" onClick={downloadExcel}><Download size={16} /> Export Excel</button><Link className="btn btn-primary" to="/employees/new"><Plus size={17} /> Add employee</Link></div></div>
+    {error && <InlineError message={error} onRetry={() => setSearchParams(new URLSearchParams(query))} />}
     <section className="surface-card table-card">
-      <div className="table-toolbar"><div className="record-count"><div className="tiny-icon"><Users size={17} /></div><strong>{loading ? '—' : employees.length}</strong><span>{activeSearch ? 'matching employees' : 'employees'}</span></div>
-        <form className="search-form" onSubmit={runSearch}><select aria-label="Search by" value={searchType} onChange={(e) => setSearchType(e.target.value)} className="form-select search-select">{SEARCH_OPTIONS.map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select>
-          <div className="search-input-wrap"><Search size={16} /><input className="form-control" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={searchType === 'all' ? 'Search employees…' : `Search by ${searchType}…`} aria-label="Search employees" /></div>
-          <button type="submit" className="btn btn-outline-secondary search-submit">Search</button></form>
-      </div>
-      {loading ? <Loading label="Loading employees" /> : employees.length === 0 ? <EmptyState title={activeSearch ? 'No matching employees' : 'No employees yet'} description={activeSearch ? 'Check the search value and try again.' : 'Add your first employee to get the directory started.'} /> :
-        <div className="table-responsive"><table className="table employee-table align-middle"><thead><tr><th><span className="th-label">EMPLOYEE <ArrowDownUp size={12} /></span></th><th>CONTACT</th><th>DEPARTMENT</th><th>DESIGNATION</th><th>AGE / GENDER</th><th className="text-end">SALARY</th><th className="text-end">ACTIONS</th></tr></thead><tbody>
-          {employees.map((employee) => <tr key={employee.id}>
-            <td><div className="employee-cell"><div className="person-initials">{personInitials(employee.name)}</div><div><button className="employee-name" onClick={() => setViewing(employee)}>{employee.name}</button><small>EMP-{String(employee.id).padStart(4, '0')}</small></div></div></td>
-            <td><div className="contact-cell"><span>{employee.email}</span><small>{employee.phone}</small></div></td>
-            <td><span className="department-pill">{employee.departmentName || employee.department || '—'}</span></td>
-            <td className="designation-cell">{employee.designation || '—'}</td>
-            <td><span>{employee.age ?? '—'}</span><small className="subtle-line">{employee.gender || '—'}</small></td>
-            <td className="salary-cell">{currency(employee.salary)}</td>
-            <td><div className="row-actions"><button className="icon-button" aria-label={`View ${employee.name}`} title="View" onClick={() => setViewing(employee)}><Eye size={16} /></button><button className="icon-button" aria-label={`Edit ${employee.name}`} title="Edit" onClick={() => showEdit(employee)}><Pencil size={16} /></button><button className="icon-button danger-hover" aria-label={`Delete ${employee.name}`} title="Delete" onClick={() => setDeleting(employee)}><Trash2 size={16} /></button></div></td>
+      <form className="advanced-filters" onSubmit={applyFilters}>
+        <div className="filter-heading"><div className="record-count"><div className="tiny-icon"><Users size={17} /></div><strong>{loading ? '—' : pageInfo.totalElements.toLocaleString()}</strong><span>employees</span>{activeFilterCount > 0 && <span className="filter-count">{activeFilterCount} filters</span>}</div><div className="filter-actions"><button type="button" className="text-button" onClick={clearFilters}>Clear filters</button><button type="submit" className="btn btn-outline-secondary filter-search"><Search size={14} /> Apply filters</button></div></div>
+        <div className="filter-grid">
+          <label className="filter-field"><span>Name</span><input className="form-control" name="name" value={filters.name} onChange={updateFilter} placeholder="Search employee name" /></label>
+          <label className="filter-field"><span>Employee code</span><input className="form-control" name="employeeCode" value={filters.employeeCode} onChange={updateFilter} placeholder="EMP-0001" /></label>
+          <label className="filter-field"><span>Department</span><select className="form-select" name="departmentId" value={filters.departmentId} onChange={updateFilter}><option value="">All departments</option>{departments.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select></label>
+          <label className="filter-field"><span>Designation</span><input className="form-control" name="designation" value={filters.designation} onChange={updateFilter} placeholder="Any designation" /></label>
+          <label className="filter-field"><span>Status</span><select className="form-select" name="status" value={filters.status} onChange={updateFilter}><option value="">All statuses</option><option value="ACTIVE">Active</option><option value="ON_LEAVE">On leave</option><option value="RESIGNED">Resigned</option><option value="TERMINATED">Terminated</option></select></label>
+          <label className="filter-field"><span>Employment type</span><select className="form-select" name="employmentType" value={filters.employmentType} onChange={updateFilter}><option value="">All types</option><option value="FULL_TIME">Full time</option><option value="PART_TIME">Part time</option><option value="CONTRACT">Contract</option><option value="INTERN">Intern</option></select></label>
+          <label className="filter-field"><span>Joining from</span><input type="date" className="form-control" name="joiningDateFrom" value={filters.joiningDateFrom} onChange={updateFilter} /></label>
+          <label className="filter-field"><span>Joining to</span><input type="date" className="form-control" name="joiningDateTo" value={filters.joiningDateTo} onChange={updateFilter} /></label>
+          <label className="filter-field"><span>Reporting manager</span><select className="form-select" name="managerId" value={filters.managerId} onChange={updateFilter}><option value="">Any manager</option>{managers.filter((person) => person.employmentStatus === 'ACTIVE').map((person) => <option value={person.id} key={person.id}>{person.name}</option>)}</select></label>
+        </div>
+      </form>
+      {loading ? <Loading label="Loading employee records" /> : rows.length === 0 ? <EmptyState title={activeFilterCount ? 'No matching employees' : 'No employees yet'} description={activeFilterCount ? 'Change or clear filters to see more records.' : 'Add an employee to start building your directory.'} /> :
+        <div className="table-responsive"><table className="table employee-table align-middle"><thead><tr><th>EMPLOYEE</th><th>CONTACT</th><th>DEPARTMENT</th><th>DESIGNATION</th><th>STATUS</th><th>JOINED</th><th className="text-end">SALARY</th><th className="text-end">ACTIONS</th></tr></thead><tbody>
+          {rows.map((person) => <tr key={person.id}><td><div className="employee-cell">{person.profilePhotoUrl ? <img className="employee-avatar" src={person.profilePhotoUrl} alt={`${person.name} profile`} /> : <div className="person-initials">{initials(person.name)}</div>}<div><Link className="employee-name" to={`/employees/${person.id}`}>{person.name}</Link><small>{person.employeeCode || `EMP-${String(person.id).padStart(4, '0')}`}</small></div></div></td>
+            <td><div className="contact-cell"><span>{person.email}</span><small>{person.phone}</small></div></td><td><span className="department-pill">{person.departmentName || person.department || '—'}</span></td><td>{person.designation || '—'}</td><td><span className={`status-badge status-${(person.employmentStatus || 'ACTIVE').toLowerCase()}`}>{(person.employmentStatus || 'ACTIVE').replace('_', ' ')}</span></td><td>{person.joiningDate || '—'}</td><td className="salary-cell">{currency(person.salary)}</td><td><div className="row-actions"><Link className="icon-button" aria-label={`View ${person.name}`} title="View profile" to={`/employees/${person.id}`}><Eye size={16} /></Link><Link className="icon-button" aria-label={`Edit ${person.name}`} title="Edit" to={`/employees/${person.id}/edit`}><Pencil size={16} /></Link><button className="icon-button danger-hover" aria-label={`Delete ${person.name}`} title="Delete" onClick={() => setDeleting(person)}><Trash2 size={16} /></button></div></td>
           </tr>)}
         </tbody></table></div>}
-      <div className="table-footer">Showing {loading ? '—' : employees.length} {activeSearch ? 'matching ' : ''}employee{employees.length === 1 ? '' : 's'}</div>
+      <div className="pagination-row"><span>{pageInfo.totalElements ? `Showing ${pageInfo.page * pageInfo.size + 1}–${Math.min((pageInfo.page + 1) * pageInfo.size, pageInfo.totalElements)} of ${pageInfo.totalElements}` : 'No records'}</span><div className="pagination-actions"><label>Rows <select value={pageInfo.size} onChange={(e) => setSearchParams((old) => { const next = new URLSearchParams(old); next.set('size', e.target.value); next.set('page', '0'); return next; })}><option>10</option><option>20</option><option>50</option></select></label><button className="btn btn-light" disabled={pageInfo.page <= 0 || loading} onClick={() => goToPage(pageInfo.page - 1)}>Previous</button><span>Page {pageInfo.totalPages ? pageInfo.page + 1 : 0} of {pageInfo.totalPages}</span><button className="btn btn-light" disabled={pageInfo.page + 1 >= pageInfo.totalPages || loading} onClick={() => goToPage(pageInfo.page + 1)}>Next</button></div></div>
     </section>
-    {formOpen && <EmployeeForm employee={editing} onClose={() => { setFormOpen(false); setEditing(null); }} onSaved={save} />}
-    {deleting && <ConfirmDialog title="Delete employee?" message={`This will permanently remove ${deleting.name}'s employee record.`} busy={deleteBusy} onCancel={() => setDeleting(null)} onConfirm={remove} />}
-    {viewing && <Modal title={viewing.name} subtitle={`${viewing.designation || 'Employee'} · ${viewing.departmentName || viewing.department || 'No department'}`} onClose={() => setViewing(null)}>
-      <div className="detail-grid">{[['Employee ID', `EMP-${String(viewing.id).padStart(4, '0')}`], ['Email', viewing.email], ['Phone', viewing.phone], ['Age', viewing.age], ['Gender', viewing.gender], ['Salary', currency(viewing.salary)], ['Department', viewing.departmentName || viewing.department]].map(([label, value]) => <div className="detail-item" key={label}><span>{label}</span><strong>{value || '—'}</strong></div>)}</div>
-      <div className="modal-actions"><button className="btn btn-light" onClick={() => setViewing(null)}>Close</button><button className="btn btn-primary" onClick={() => { setViewing(null); showEdit(viewing); }}><Pencil size={15} /> Edit employee</button></div>
-    </Modal>}
+    {deleting && <ConfirmDialog title="Delete employee?" message={`This permanently removes ${deleting.name}'s employee record.`} busy={deleteBusy} onCancel={() => setDeleting(null)} onConfirm={remove} />}
   </>;
 }

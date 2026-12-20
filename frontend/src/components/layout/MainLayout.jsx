@@ -3,7 +3,7 @@ import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Building2, LayoutDashboard, Menu, Users, X } from 'lucide-react';
 
 const items = [
-  { to: '/', label: 'Overview', icon: LayoutDashboard, end: true },
+  { to: '/dashboard', label: 'Overview', icon: LayoutDashboard, end: true },
   { to: '/employees', label: 'Employees', icon: Users },
   { to: '/departments', label: 'Departments', icon: Building2 },
 ];
@@ -19,7 +19,7 @@ export default function MainLayout() {
     <aside className={`sidebar ${open ? 'sidebar-open' : ''}`}>
       <div className="brand-row">
         <div className="brand-mark"><Users size={19} strokeWidth={2.3} /></div>
-        <span className="brand-name">People<span>OS</span></span>
+        <span className="brand-name">Orgnexa</span>
         <button className="icon-button sidebar-close" onClick={() => setOpen(false)} aria-label="Close menu"><X size={18} /></button>
       </div>
       <div className="workspace-label">WORKSPACE</div>
@@ -41,7 +41,7 @@ export default function MainLayout() {
         <div className="topbar-profile"><div className="avatar">HR</div><div className="profile-copy"><strong>Administrator</strong><span>HR team</span></div></div>
       </header>
       <div className="page-content"><Outlet /></div>
-      <footer className="app-footer">PeopleOS <span>·</span> Employee management</footer>
+      <footer className="app-footer">Orgnexa <span>·</span> Employee management</footer>
     </main>
   </div>;
 }

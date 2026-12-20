@@ -9,11 +9,23 @@ import jakarta.validation.Valid;
 
 import org.example.ems.DTO.EmployeeRequestDTO;
 import org.example.ems.DTO.EmployeeResponseDTO;
+import org.example.ems.DTO.EmployeeFilterDTO;
+import org.example.ems.DTO.EmployeeHistoryDTO;
+import org.example.ems.DTO.EmployeeStatusRequestDTO;
+import org.example.ems.Entity.EmploymentStatus;
+import org.example.ems.Service.EmployeeExportService;
 import org.example.ems.Exception.EmployeeNotFoundException;
 import org.example.ems.Service.EmployeeService;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.web.PageableDefault;
+import org.springframework.data.domain.Sort;
+import org.springframework.http.HttpHeaders;
+import org.springframework.http.MediaType;
+import org.springframework.web.multipart.MultipartFile;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -26,9 +38,11 @@ import java.util.List;
 public class EmployeeController {
 
     private final EmployeeService employeeService;
+    private final EmployeeExportService employeeExportService;
 
-    public EmployeeController(EmployeeService employeeService) {
+    public EmployeeController(EmployeeService employeeService, EmployeeExportService employeeExportService) {
         this.employeeService = employeeService;
+        this.employeeExportService = employeeExportService;
     }
     @Operation(
             summary = "Add Employee",
@@ -249,6 +263,84 @@ public class EmployeeController {
         );
 
         return ResponseEntity.ok(employees);
+    }
+
+    @GetMapping("/api/employee/code/{code}")
+    public ResponseEntity<EmployeeResponseDTO> getEmployeeByCode(@PathVariable String code) {
+        Page<EmployeeResponseDTO> result = employeeService.filterEmployees(codeFilter(code), Pageable.unpaged());
+        return result.getContent().stream().findFirst().map(ResponseEntity::ok)
+                .orElseThrow(() -> new EmployeeNotFoundException("Employee not found with code: " + code));
+    }
+
+    @GetMapping("/api/employees/{id}/profile")
+    public ResponseEntity<EmployeeResponseDTO> getEmployeeProfile(@PathVariable Long id) {
+        return ResponseEntity.ok(employeeService.getEmployeeProfile(id));
+    }
+
+    @PutMapping("/api/employees/{id}/profile")
+    public ResponseEntity<EmployeeResponseDTO> updateEmployeeProfile(@PathVariable Long id,
+            @Valid @RequestBody EmployeeRequestDTO request) {
+        return ResponseEntity.ok(employeeService.updateEmployeeProfile(id, request));
+    }
+
+    @PatchMapping("/api/employees/{id}/status")
+    public ResponseEntity<EmployeeResponseDTO> updateEmploymentStatus(@PathVariable Long id,
+            @Valid @RequestBody EmployeeStatusRequestDTO request) {
+        return ResponseEntity.ok(employeeService.updateEmploymentStatus(id, request.getStatus(), request.getExitDate()));
+    }
+
+    @PutMapping("/api/employees/{id}/manager/{managerId}")
+    public ResponseEntity<EmployeeResponseDTO> assignManager(@PathVariable Long id, @PathVariable Long managerId) {
+        return ResponseEntity.ok(employeeService.assignManager(id, managerId));
+    }
+
+    @DeleteMapping("/api/employees/{id}/manager")
+    public ResponseEntity<EmployeeResponseDTO> removeManager(@PathVariable Long id) {
+        return ResponseEntity.ok(employeeService.removeManager(id));
+    }
+
+    @GetMapping("/api/employees/{id}/team")
+    public ResponseEntity<List<EmployeeResponseDTO>> getTeamMembers(@PathVariable Long id) {
+        return ResponseEntity.ok(employeeService.getTeamMembers(id));
+    }
+
+    @PostMapping(value = "/api/employees/{id}/photo", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
+    public ResponseEntity<EmployeeResponseDTO> uploadProfilePhoto(@PathVariable Long id,
+            @RequestPart("file") MultipartFile file) {
+        employeeService.uploadProfilePhoto(id, file);
+        return ResponseEntity.ok(employeeService.getEmployeeProfile(id));
+    }
+
+    @DeleteMapping("/api/employees/{id}/photo")
+    public ResponseEntity<Void> removeProfilePhoto(@PathVariable Long id) {
+        employeeService.removeProfilePhoto(id);
+        return ResponseEntity.noContent().build();
+    }
+
+    @GetMapping("/api/employees/filter")
+    public ResponseEntity<Page<EmployeeResponseDTO>> filterEmployees(@ModelAttribute EmployeeFilterDTO filter,
+            @PageableDefault(size = 10, sort = "name", direction = Sort.Direction.ASC) Pageable pageable) {
+        return ResponseEntity.ok(employeeService.filterEmployees(filter, pageable));
+    }
+
+    @GetMapping("/api/employees/{id}/history")
+    public ResponseEntity<List<EmployeeHistoryDTO>> getEmployeeHistory(@PathVariable Long id) {
+        return ResponseEntity.ok(employeeService.getEmployeeHistory(id));
+    }
+
+    @GetMapping(value = "/api/employees/export", produces = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+    public ResponseEntity<byte[]> exportEmployees(@ModelAttribute EmployeeFilterDTO filter) {
+        byte[] workbook = employeeExportService.export(filter);
+        return ResponseEntity.ok()
+                .contentType(MediaType.parseMediaType("application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"))
+                .header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=\"orgnexa-employees.xlsx\"")
+                .body(workbook);
+    }
+
+    private EmployeeFilterDTO codeFilter(String code) {
+        EmployeeFilterDTO filter = new EmployeeFilterDTO();
+        filter.setEmployeeCode(code);
+        return filter;
     }
 
     // CHECK EMPTY LIST

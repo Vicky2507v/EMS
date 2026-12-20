@@ -1,22 +1,28 @@
 import { useEffect, useState } from 'react';
 import { getApiError } from '../../api/axiosConfig';
 import { departmentApi } from '../../api/departmentApi';
+import { employeeApi } from '../../api/employeeApi';
 import { Modal, Loading, InlineError } from '../../components/common/Feedback';
 
-const blank = { name: '', email: '', phone: '', salary: '', age: '', designation: '', gender: '', departmentId: '' };
+const blank = { name: '', email: '', phone: '', salary: '', age: '', designation: '', gender: '', departmentId: '', dateOfBirth: '', joiningDate: '', probationEndDate: '', employmentType: 'FULL_TIME', managerId: '', address: '', emergencyContact: '' };
 
 export default function EmployeeForm({ employee, onClose, onSaved }) {
   const [form, setForm] = useState(blank);
   const [departments, setDepartments] = useState([]);
+  const [managers, setManagers] = useState([]);
   const [loadingDepartments, setLoadingDepartments] = useState(true);
   const [error, setError] = useState('');
   const [fieldError, setFieldError] = useState({});
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    departmentApi.list().then((rows) => setDepartments(Array.isArray(rows) ? rows : []))
-      .catch((e) => setError(getApiError(e))).finally(() => setLoadingDepartments(false));
-    if (employee) setForm({ ...blank, ...employee, departmentId: employee.departmentId ?? '' });
+    const controller = new AbortController();
+    Promise.all([departmentApi.list(controller.signal), employeeApi.filter({ status: 'ACTIVE', size: 100 }, controller.signal)])
+      .then(([rows, people]) => { setDepartments(Array.isArray(rows) ? rows : []); setManagers(Array.isArray(people?.content) ? people.content : []); })
+      .catch((e) => { if (e.name !== 'CanceledError') setError(getApiError(e)); })
+      .finally(() => setLoadingDepartments(false));
+    if (employee) setForm({ ...blank, ...employee, departmentId: employee.departmentId ?? '', managerId: employee.managerId ?? '' });
+    return () => controller.abort();
   }, [employee]);
 
   const change = (event) => {
@@ -31,6 +37,7 @@ export default function EmployeeForm({ employee, onClose, onSaved }) {
     if (!form.phone.trim()) issues.phone = 'Enter a phone number.';
     if (!form.salary || Number(form.salary) <= 0) issues.salary = 'Salary must be greater than zero.';
     if (!form.age || Number(form.age) < 18) issues.age = 'Employees must be at least 18 years old.';
+    if (form.dateOfBirth && Math.floor((Date.now() - new Date(`${form.dateOfBirth}T00:00:00`).getTime()) / 31557600000) !== Number(form.age)) issues.dateOfBirth = 'Age does not match date of birth.';
     if (!form.designation.trim()) issues.designation = 'Enter a designation.';
     if (!form.gender) issues.gender = 'Select a gender.';
     if (!form.departmentId) issues.departmentId = 'Select a department.';
@@ -42,6 +49,7 @@ export default function EmployeeForm({ employee, onClose, onSaved }) {
     setBusy(true);
     const payload = { ...form, name: form.name.trim(), email: form.email.trim(), phone: form.phone.trim(),
       salary: Number(form.salary), age: Number(form.age), departmentId: Number(form.departmentId) };
+    payload.managerId = form.managerId ? Number(form.managerId) : null;
     try { await onSaved(payload); }
     catch (e) {
       setError(getApiError(e));
@@ -65,7 +73,14 @@ export default function EmployeeForm({ employee, onClose, onSaved }) {
         {input('Salary', 'salary', 'number', { min: '0.01', step: '0.01', placeholder: 'e.g. 65000' })}
         {input('Age', 'age', 'number', { min: '18', max: '100', placeholder: 'e.g. 28' })}
         {input('Designation', 'designation', 'text', { placeholder: 'e.g. Product Designer' })}
-        <div className="form-field"><label htmlFor="employee-gender">Gender<span className="required-mark"> *</span></label><select id="employee-gender" name="gender" className={`form-select ${fieldError.gender ? 'is-invalid' : ''}`} value={form.gender} onChange={change}><option value="">Select gender</option><option>Female</option><option>Male</option></select>{fieldError.gender && <div className="invalid-feedback">{fieldError.gender}</div>}</div>
+        {input('Gender', 'gender', 'text', { placeholder: 'Enter gender' })}
+        {input('Date of birth', 'dateOfBirth', 'date')}
+        {input('Joining date', 'joiningDate', 'date')}
+        {input('Probation end date', 'probationEndDate', 'date')}
+        <div className="form-field"><label htmlFor="employee-employmentType">Employment type</label><select id="employee-employmentType" name="employmentType" className="form-select" value={form.employmentType || 'FULL_TIME'} onChange={change}><option value="FULL_TIME">Full time</option><option value="PART_TIME">Part time</option><option value="CONTRACT">Contract</option><option value="INTERN">Intern</option></select></div>
+        <div className="form-field"><label htmlFor="employee-managerId">Reporting manager</label><select id="employee-managerId" name="managerId" className="form-select" value={form.managerId ?? ''} onChange={change}><option value="">No reporting manager</option>{managers.filter((person) => person.id !== employee?.id && person.employmentStatus === 'ACTIVE').map((person) => <option value={person.id} key={person.id}>{person.name} · {person.designation || person.employeeCode}</option>)}</select></div>
+        <div className="form-field"><label htmlFor="employee-address">Address</label><textarea id="employee-address" name="address" className="form-control" rows="2" value={form.address || ''} onChange={change} maxLength="1000" /></div>
+        {input('Emergency contact', 'emergencyContact', 'tel', { placeholder: 'Name and phone number' })}
         <div className="form-field"><label htmlFor="employee-departmentId">Department<span className="required-mark"> *</span></label><select id="employee-departmentId" name="departmentId" className={`form-select ${fieldError.departmentId ? 'is-invalid' : ''}`} value={form.departmentId} onChange={change}><option value="">Select department</option>{departments.map((d) => <option value={d.id} key={d.id}>{d.name}</option>)}</select>{fieldError.departmentId && <div className="invalid-feedback">{fieldError.departmentId}</div>}{departments.length === 0 && <small className="field-hint">Add a department before creating an employee.</small>}</div>
       </div>
       <div className="modal-actions"><button type="button" className="btn btn-light" onClick={onClose} disabled={busy}>Cancel</button><button type="submit" className="btn btn-primary" disabled={busy || loadingDepartments || departments.length === 0}>{busy ? 'Saving…' : employee ? 'Save changes' : 'Create employee'}</button></div>

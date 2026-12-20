@@ -2,6 +2,7 @@ package org.example.ems.Controller;
 
 import jakarta.validation.Valid;
 import org.example.ems.DTO.DepartmentResponseDTO;
+import org.example.ems.DTO.DepartmentRequestDTO;
 import org.example.ems.DTO.EmployeeResponseDTO;
 import org.example.ems.Entity.Department;
 import org.example.ems.Repository.DepartmentRepository;
@@ -30,25 +31,20 @@ public class DepartmentController {
     }
 
     @PostMapping("/api/addDepartment")
-    public ResponseEntity<Department> createDepartment(@Valid @RequestBody Department department) {
-        Department savedDepartment = departmentService.addDepartment(department);
-        return new ResponseEntity<>(savedDepartment, HttpStatus.CREATED);
+    public ResponseEntity<DepartmentResponseDTO> createDepartment(@Valid @RequestBody DepartmentRequestDTO request) {
+        Department department = new Department(); department.setName(request.getName()); department.setDescription(request.getDescription());
+        return new ResponseEntity<>(toDto(departmentService.addDepartment(department)), HttpStatus.CREATED);
     }
 
     @GetMapping({"/api/getAllDepartment", "/api/getAllDepartment/"})
-    public ResponseEntity<List<Department>> getAllDepartments() {
-        return ResponseEntity.ok(departmentService.getAllDepartments());
+    public ResponseEntity<List<DepartmentResponseDTO>> getAllDepartments() {
+        return ResponseEntity.ok(departmentService.getAllDepartments().stream().map(this::toDto).toList());
     }
 
     @GetMapping("/api/getDepartmentId/{id}")
-    public Optional<Department> getDepartmentById(@PathVariable long id) {
-
-        if(departmentRepository.existsById(id)) {
-            return departmentService.getDepartmentById(id);
-        }
-
-        return Optional.empty();
-
+    public ResponseEntity<DepartmentResponseDTO> getDepartmentById(@PathVariable long id) {
+        return departmentService.getDepartmentById(id).map(department -> ResponseEntity.ok(toDto(department)))
+                .orElseGet(() -> ResponseEntity.notFound().build());
     }
 
     @DeleteMapping({"/api/deleteDepartment/{id}", "/api/deleteDepartmentId/{id}"})
@@ -61,12 +57,9 @@ public class DepartmentController {
     }
 
     @PutMapping("/api/updateDepartment/{id}")
-    public ResponseEntity<Department> updateDepartment(@PathVariable long id, @Valid @RequestBody Department department) {
-
-        if (departmentRepository.existsById(id)) {
-            return ResponseEntity.ok(departmentService.updateDepartment(id, department));
-        }
-        return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+    public ResponseEntity<DepartmentResponseDTO> updateDepartment(@PathVariable long id, @Valid @RequestBody DepartmentRequestDTO request) {
+        Department department = new Department(); department.setName(request.getName()); department.setDescription(request.getDescription());
+        return ResponseEntity.ok(toDto(departmentService.updateDepartment(id, department)));
 
     }
 
@@ -95,6 +88,12 @@ public class DepartmentController {
         return ResponseEntity.ok(
                 departmentService.getDepartmentWithEmployees(id)
         );
+    }
+
+    private DepartmentResponseDTO toDto(Department department) {
+        DepartmentResponseDTO dto = new DepartmentResponseDTO(); dto.setId(department.getId());
+        dto.setName(department.getName()); dto.setDescription(department.getDescription());
+        return dto;
     }
 
 }

@@ -18,7 +18,7 @@ public class EmployeeResponseDTO {
 
     private String phone;
 
-    private Double salary;
+    private BigDecimal salary;
 
     private Integer age;
 
@@ -49,6 +49,9 @@ public class EmployeeResponseDTO {
     private String managerName;
 
     private String employeeCode;
+
+    private String address;
+    private String emergencyContact;
 
     public Long getDepartmentId() {
         return departmentId;
@@ -106,11 +109,11 @@ public class EmployeeResponseDTO {
         this.phone = phone;
     }
 
-    public Double getSalary() {
+    public BigDecimal getSalary() {
         return salary;
     }
 
-    public void setSalary(Double salary) {
+    public void setSalary(BigDecimal salary) {
         this.salary = salary;
     }
 
@@ -217,4 +220,9 @@ public class EmployeeResponseDTO {
     public String getEmployeeCode() {
         return employeeCode;
     }
+
+    public String getAddress() { return address; }
+    public void setAddress(String address) { this.address = address; }
+    public String getEmergencyContact() { return emergencyContact; }
+    public void setEmergencyContact(String emergencyContact) { this.emergencyContact = emergencyContact; }
 }

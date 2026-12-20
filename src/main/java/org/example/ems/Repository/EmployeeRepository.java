@@ -11,6 +11,7 @@ import org.springframework.stereotype.Repository;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
+import java.math.BigDecimal;
 
 @Repository
 public interface EmployeeRepository
@@ -24,7 +25,7 @@ public interface EmployeeRepository
 
     List<Employee> findByPhone(String phone);
 
-    List<Employee> findBySalary(Double salary);
+    List<Employee> findBySalary(BigDecimal salary);
 
     List<Employee> findByAge(int age);
 
@@ -35,7 +36,7 @@ public interface EmployeeRepository
     List<Employee> findByDepartment_Id(Long departmentId);
 
     // Employee Code
-    Optional<Employee> findEmployeeByCode(String employeeCode);
+    Optional<Employee> findByEmployeeCode(String employeeCode);
 
     boolean existsByEmployeeCode(String employeeCode);
 
@@ -43,7 +44,7 @@ public interface EmployeeRepository
     List<Employee> findByManager_Id(Long managerId);
 
     // Employment Status
-    List<Employee> findEmploymentStatus(EmploymentStatus  employmentStatus);
+    List<Employee> findByEmploymentStatus(EmploymentStatus employmentStatus);
 
     // Employment Type
     List<Employee> findByEmploymentType(EmploymentType employmentType);
@@ -52,6 +53,6 @@ public interface EmployeeRepository
     List<Employee> findByJoiningDateBetween(LocalDate startDate, LocalDate endDate);
 
     // Department and status
-    List<Employee> findByDepartment_IdAndEmployeeStatus(Long departmentId, EmploymentStatus employmentStatus);
+    List<Employee> findByDepartment_IdAndEmploymentStatus(Long departmentId, EmploymentStatus employmentStatus);
 
 }

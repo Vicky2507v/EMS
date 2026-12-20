@@ -5,6 +5,8 @@ import { ToastViewport } from './components/common/Feedback';
 import Dashboard from './pages/Dashboard';
 import EmployeeList from './pages/employees/EmployeeList';
 import DepartmentList from './pages/departments/DepartmentList';
+import EmployeeProfile from './pages/employees/EmployeeProfile';
+import EmployeeRouteForm from './pages/employees/EmployeeRouteForm';
 
 export const notifyEvent = new EventTarget();
 
@@ -20,8 +22,13 @@ function AppRoutes() {
   }, []);
   return <>
     <Routes><Route element={<MainLayout />}>
-      <Route index element={<Dashboard />} />
+      <Route index element={<Navigate to="/dashboard" replace />} />
+      <Route path="dashboard" element={<Dashboard />} />
       <Route path="employees" element={<EmployeeList />} />
+      <Route path="employees/new" element={<EmployeeRouteForm />} />
+      <Route path="employees/:id" element={<EmployeeProfile />} />
+      <Route path="employees/:id/edit" element={<EmployeeRouteForm edit />} />
+      <Route path="employees/:id/history" element={<EmployeeProfile initialTab="history" />} />
       <Route path="departments" element={<DepartmentList />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Route></Routes>

@@ -5,9 +5,11 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Past;
+import jakarta.validation.constraints.PastOrPresent;
 import org.jspecify.annotations.NonNull;
 
 import java.time.LocalDate;
+import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -42,7 +44,7 @@ public class Employee {
 
     @Column
     @NotNull()
-    private Double salary;
+    private BigDecimal salary;
 
     @NotNull()
     @Column
@@ -58,12 +60,7 @@ public class Employee {
     @NotBlank(message = "Gender can't be blank")
     private String gender;
 
-    @Column (
-            name = "employee_code",
-            nullable = false,
-            unique = true,
-            updatable = false
-    )
+    @Column(name = "employee_code", unique = true, length = 24)
     private String employeeCode;
 
     @Column
@@ -72,17 +69,20 @@ public class Employee {
     private LocalDate dateOfBirth;
 
     @Column
-    @NotNull(message = "Date is required")
-    @Past(message = "Joining date is required !!")
+    @PastOrPresent(message = "Joining date must be today or earlier")
     private LocalDate joiningDate;
 
     @Column
-    @NotNull(message = "Probation date is required")
     private LocalDate probationEndDate;
 
     @Column
-    @NotNull(message = "Exit date is required")
     private LocalDate exitDate;
+
+    @Column(length = 1000)
+    private String address;
+
+    @Column(length = 50)
+    private String emergencyContact;
 
     @Enumerated(EnumType.STRING)
     private EmploymentType employmentType;
@@ -94,7 +94,9 @@ public class Employee {
     @Column
     private String profilePhotoUrl;
 
-    @Column
+    @Column(length = 255)
+    private String profilePhotoPublicId;
+
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "manager_id")
     private Employee manager;
@@ -142,11 +144,11 @@ public class Employee {
         this.phone = phone;
     }
 
-    public @NonNull Double getSalary() {
+    public @NonNull BigDecimal getSalary() {
         return salary;
     }
 
-    public void setSalary(@NonNull Double salary) {
+    public void setSalary(@NonNull BigDecimal salary) {
         this.salary = salary;
     }
 
@@ -237,6 +239,13 @@ public class Employee {
     public void setProfilePhotoUrl(String profilePhotoUrl) {
         this.profilePhotoUrl = profilePhotoUrl;
     }
+
+    public String getProfilePhotoPublicId() { return profilePhotoPublicId; }
+    public void setProfilePhotoPublicId(String profilePhotoPublicId) { this.profilePhotoPublicId = profilePhotoPublicId; }
+    public String getAddress() { return address; }
+    public void setAddress(String address) { this.address = address; }
+    public String getEmergencyContact() { return emergencyContact; }
+    public void setEmergencyContact(String emergencyContact) { this.emergencyContact = emergencyContact; }
 
     public Employee getManager() {
         return manager;

@@ -1,11 +1,22 @@
 import api from './axiosConfig';
 
 export const employeeApi = {
-  list: async () => (await api.get('/api/findAll')).data,
+  list: async (signal) => (await api.get('/api/findAll', { signal })).data,
   byId: async (id) => (await api.get(`/api/displayById/${id}`)).data,
+  profile: async (id, signal) => (await api.get(`/api/employees/${id}/profile`, { signal })).data,
   create: async (employee) => (await api.post('/api/addEmployee', employee)).data,
   update: async (id, employee) => (await api.put(`/api/updateEmployee/${id}`, employee)).data,
+  saveProfile: async (id, employee) => (await api.put(`/api/employees/${id}/profile`, employee)).data,
   remove: (id) => api.delete(`/api/deleteEmployee/${id}`),
+  updateStatus: async (id, payload) => (await api.patch(`/api/employees/${id}/status`, payload)).data,
+  assignManager: async (id, managerId) => (await api.put(`/api/employees/${id}/manager/${managerId}`)).data,
+  removeManager: async (id) => (await api.delete(`/api/employees/${id}/manager`)).data,
+  team: async (id, signal) => (await api.get(`/api/employees/${id}/team`, { signal })).data,
+  history: async (id, signal) => (await api.get(`/api/employees/${id}/history`, { signal })).data,
+  uploadPhoto: async (id, file) => { const body = new FormData(); body.append('file', file); return (await api.post(`/api/employees/${id}/photo`, body)).data; },
+  removePhoto: (id) => api.delete(`/api/employees/${id}/photo`),
+  filter: async (params, signal) => (await api.get('/api/employees/filter', { params, signal })).data,
+  export: (params, signal) => api.get('/api/employees/export', { params, signal, responseType: 'blob' }),
   search: async (type, value) => {
     const path = {
       department: 'department', name: 'name', email: 'email', phone: 'phone',

@@ -2,8 +2,10 @@ package org.example.ems.DTO;
 
 import jakarta.validation.constraints.*;
 import org.example.ems.Entity.EmploymentType;
+import org.example.ems.Entity.EmploymentStatus;
 
 import java.time.LocalDate;
+import java.math.BigDecimal;
 
 public class EmployeeRequestDTO {
 
@@ -23,31 +25,32 @@ public class EmployeeRequestDTO {
     @NotNull(message = "Salary is required")
     @DecimalMin(value = "0.0", inclusive = false,
             message = "Salary must be greater than zero")
-    private Double salary;
+    private BigDecimal salary;
 
     @NotNull(message = "Age is required")
     @Min(value = 18, message = "Age must be at least 18")
     private Integer age;
 
-    @NotNull(message = "DOB is required")
     @Past(message = "Date of birth must be in the past")
     private LocalDate dateOfBirth;
 
-    @NotNull(message = "Joining Date is required")
     @PastOrPresent(message = "Joining date cannot be in the future")
     private LocalDate joiningDate;
 
-    @NotNull(message = "Probation end date is required")
     private LocalDate probationEndDate;
 
-    @NotNull(message = "Employment Type is required")
     private EmploymentType employmentType;
 
-    @NotNull(message = "Manager ID is required")
     private Long managerId;
 
+    private String address;
+
+    private String emergencyContact;
+
+    @NotBlank(message = "Designation is required")
     private String designation;
 
+    @NotBlank(message = "Gender is required")
     private String gender;
 
     public String getName() {
@@ -82,11 +85,11 @@ public class EmployeeRequestDTO {
         this.phone = phone;
     }
 
-    public Double getSalary() {
+    public BigDecimal getSalary() {
         return salary;
     }
 
-    public void setSalary(Double salary) {
+    public void setSalary(BigDecimal salary) {
         this.salary = salary;
     }
 
@@ -113,4 +116,19 @@ public class EmployeeRequestDTO {
     public void setGender(String gender) {
         this.gender = gender;
     }
+
+    public LocalDate getDateOfBirth() { return dateOfBirth; }
+    public void setDateOfBirth(LocalDate dateOfBirth) { this.dateOfBirth = dateOfBirth; }
+    public LocalDate getJoiningDate() { return joiningDate; }
+    public void setJoiningDate(LocalDate joiningDate) { this.joiningDate = joiningDate; }
+    public LocalDate getProbationEndDate() { return probationEndDate; }
+    public void setProbationEndDate(LocalDate probationEndDate) { this.probationEndDate = probationEndDate; }
+    public EmploymentType getEmploymentType() { return employmentType; }
+    public void setEmploymentType(EmploymentType employmentType) { this.employmentType = employmentType; }
+    public Long getManagerId() { return managerId; }
+    public void setManagerId(Long managerId) { this.managerId = managerId; }
+    public String getAddress() { return address; }
+    public void setAddress(String address) { this.address = address; }
+    public String getEmergencyContact() { return emergencyContact; }
+    public void setEmergencyContact(String emergencyContact) { this.emergencyContact = emergencyContact; }
 }

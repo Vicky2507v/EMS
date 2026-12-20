@@ -10,6 +10,7 @@ import org.example.ems.Exception.EmployeeNotFoundException;
 import org.example.ems.Exception.GlobalExceptionHandler;
 import org.example.ems.Repository.EmployeeRepository;
 import org.example.ems.Service.EmployeeService;
+import org.example.ems.Service.EmployeeExportService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
@@ -39,6 +40,9 @@ class GlobalExceptionHandlerTest {
     private EmployeeService employeeService;
 
     @MockitoBean
+    private EmployeeExportService employeeExportService;
+
+    @MockitoBean
     private EmployeeRepository employeeRepository;
 
     @Test
@@ -66,7 +70,7 @@ class GlobalExceptionHandlerTest {
         String validBody = """
                 {
                   "name": "Alice",
-                  "department": "Engineering",
+                  "departmentId": 1,
                   "email": "alice@example.com",
                   "phone": "1234567890",
                   "salary": 75000.0,
@@ -96,7 +100,7 @@ class GlobalExceptionHandlerTest {
         String validBody = """
                 {
                   "name": "Alice",
-                  "department": "Engineering",
+                  "departmentId": 1,
                   "email": "alice@example.com",
                   "phone": "1234567890",
                   "salary": 75000.0,
