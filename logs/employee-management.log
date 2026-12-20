@@ -3190,3 +3190,469 @@ Need more flexibility with validation rules? Learn more: https://help.red-gate.c
 	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1824) ~[spring-beans-7.1.0.jar:7.1.0]
 	... 17 common frames omitted
 
+2026-12-20T22:45:19.951+05:30  INFO 24076 --- [EMS] [main] org.example.ems.EmsApplication           : Starting EmsApplication using Java 17.0.17 with PID 24076 (C:\Users\Vicky\IdeaProjects\EMS\target\classes started by Vicky in C:\Users\Vicky\IdeaProjects\EMS)
+2026-12-20T22:45:19.959+05:30 DEBUG 24076 --- [EMS] [main] org.example.ems.EmsApplication           : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-20T22:45:19.961+05:30  INFO 24076 --- [EMS] [main] org.example.ems.EmsApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-20T22:45:21.117+05:30  INFO 24076 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-20T22:45:21.205+05:30  INFO 24076 --- [EMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 78 ms. Found 4 JPA repository interfaces.
+2026-12-20T22:45:22.146+05:30  INFO 24076 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8989 (http)
+2026-12-20T22:45:22.159+05:30  INFO 24076 --- [EMS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-20T22:45:22.159+05:30  INFO 24076 --- [EMS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-20T22:45:22.223+05:30  INFO 24076 --- [EMS] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2198 ms
+2026-12-20T22:45:22.663+05:30  INFO 24076 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-20T22:45:26.516+05:30  INFO 24076 --- [EMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e77678c
+2026-12-20T22:45:26.519+05:30  INFO 24076 --- [EMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-20T22:45:26.848+05:30  INFO 24076 --- [EMS] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://yamanote.proxy.rlwy.net:45144/railway (MySQL 9.7)
+2026-12-20T22:45:30.212+05:30  WARN 24076 --- [EMS] [main] o.f.c.internal.database.base.Database    : Using MySQL 9.7 which is newer than the version Flyway has been verified with. The latest verified version of MySQL is 9.4.
+2026-12-20T22:45:32.692+05:30  INFO 24076 --- [EMS] [main] o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:02.160s)
+2026-12-20T22:45:37.043+05:30  INFO 24076 --- [EMS] [main] o.f.core.internal.command.DbMigrate      : Current version of schema `railway`: 3
+2026-12-20T22:45:38.584+05:30  INFO 24076 --- [EMS] [main] o.f.core.internal.command.DbMigrate      : Migrating schema `railway` to version "4 - your next database change"
+2026-12-20T22:45:45.603+05:30  INFO 24076 --- [EMS] [main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema `railway`, now at version v4 (execution time 00:01.524s)
+2026-12-20T22:45:47.826+05:30  INFO 24076 --- [EMS] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-20T22:45:47.883+05:30  INFO 24076 --- [EMS] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-20T22:45:48.250+05:30  INFO 24076 --- [EMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-20T22:45:49.530+05:30  INFO 24076 --- [EMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://yamanote.proxy.rlwy.net:45144/railway]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7.4
+	Default catalog/schema: railway/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-20T22:45:50.380+05:30  INFO 24076 --- [EMS] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-20T22:45:51.698+05:30  INFO 24076 --- [EMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-20T22:45:51.769+05:30  INFO 24076 --- [EMS] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-20T22:45:52.293+05:30  WARN 24076 --- [EMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-20T22:45:52.738+05:30  INFO 24076 --- [EMS] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8989 (http) with context path '/'
+2026-12-20T22:45:52.745+05:30  INFO 24076 --- [EMS] [main] org.example.ems.EmsApplication           : Started EmsApplication in 33.586 seconds (process running for 34.235)
+2026-12-20T22:45:52.749+05:30  WARN 24076 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-20T22:45:52.749+05:30  WARN 24076 --- [EMS] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-20T22:46:37.168+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-20T22:46:37.169+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-20T22:46:37.170+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-20T22:46:42.453+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-20T22:46:42.740+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-20T22:46:42.756+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-20T22:46:42.756+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-20T22:46:42.756+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-20T22:46:43.088+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-20T22:46:43.339+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-20T22:46:43.372+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-20T22:46:43.372+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-20T22:46:43.389+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-20T22:46:44.605+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-20T22:46:44.855+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-20T22:46:45.222+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-20T22:46:45.456+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-20T22:46:46.366+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-20T22:46:46.663+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-20T22:46:46.663+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-20T22:46:46.679+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-20T22:46:46.742+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-20T22:46:46.963+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-20T22:46:46.979+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-20T22:46:47.279+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-20T22:46:47.279+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-20T22:46:47.295+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-20T22:46:47.377+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-20T22:46:47.566+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-20T22:46:48.491+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-20T22:46:49.112+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-20T22:46:55.267+05:30  WARN 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-12-20T22:46:55.587+05:30 ERROR 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.e.Exception.GlobalExceptionHandler   : Unhandled request failure for /api/employees/filter
+
+org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletResponse failed to flushBuffer: java.io.IOException: An established connection was aborted by the software in your host machine
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.handleIOException(StandardServletAsyncWebRequest.java:340) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.flushBuffer(StandardServletAsyncWebRequest.java:319) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.http.server.ServletServerHttpResponse.flush(ServletServerHttpResponse.java:124) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:268) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseEntityReturnValueHandler.handleReturnValue(ResponseEntityReturnValueHandler.java:80) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:77) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:135) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59) ~[tomcat-embed-websocket-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+Caused by: org.apache.catalina.connector.ClientAbortException: java.io.IOException: An established connection was aborted by the software in your host machine
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:293) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:255) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.Response.flushBuffer(Response.java:474) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.ResponseFacade.flushBuffer(ResponseFacade.java:184) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.flushBuffer(StandardServletAsyncWebRequest.java:316) ~[spring-web-7.1.0.jar:7.1.0]
+	... 43 common frames omitted
+Caused by: java.io.IOException: An established connection was aborted by the software in your host machine
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:132) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:97) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:53) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:532) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:151) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1836) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:969) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:937) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:922) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:603) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:141) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:222) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1286) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:463) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.Response.action(Response.java:240) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:289) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	... 47 common frames omitted
+
+2026-12-20T22:47:00.481+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-20T22:47:00.764+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-20T22:47:00.764+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-20T22:47:00.781+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-20T22:47:00.781+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-20T22:47:01.103+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-20T22:47:01.364+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-20T22:47:01.364+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-20T22:47:01.381+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-20T22:47:01.398+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-20T22:47:02.601+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-20T22:47:02.641+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-20T22:47:02.882+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-20T22:47:02.884+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-20T22:47:02.914+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-20T22:47:02.914+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-20T22:47:03.220+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-20T22:47:03.259+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-20T22:47:03.479+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-20T22:47:03.479+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-20T22:47:03.535+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-20T22:47:03.539+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-20T22:47:04.746+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-20T22:47:04.786+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-20T22:47:05.029+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-20T22:47:05.401+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-20T22:47:05.617+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-20T22:47:05.697+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-20T22:47:50.347+05:30 ERROR 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.e.Exception.GlobalExceptionHandler   : Unhandled request failure for /api/employees/filter
+
+org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletResponse failed to flushBuffer: java.io.IOException: An established connection was aborted by the software in your host machine
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.handleIOException(StandardServletAsyncWebRequest.java:340) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.flushBuffer(StandardServletAsyncWebRequest.java:319) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.http.server.ServletServerHttpResponse.flush(ServletServerHttpResponse.java:124) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:268) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseEntityReturnValueHandler.handleReturnValue(ResponseEntityReturnValueHandler.java:80) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:77) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:135) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59) ~[tomcat-embed-websocket-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+Caused by: org.apache.catalina.connector.ClientAbortException: java.io.IOException: An established connection was aborted by the software in your host machine
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:293) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:255) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.Response.flushBuffer(Response.java:474) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.ResponseFacade.flushBuffer(ResponseFacade.java:184) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.flushBuffer(StandardServletAsyncWebRequest.java:316) ~[spring-web-7.1.0.jar:7.1.0]
+	... 43 common frames omitted
+Caused by: java.io.IOException: An established connection was aborted by the software in your host machine
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:132) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:97) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:53) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:532) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:151) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1836) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:969) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:937) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:922) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:603) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:141) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:222) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1286) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:463) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.Response.action(Response.java:240) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:289) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	... 47 common frames omitted
+
+2026-12-20T22:48:04.219+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-20T22:48:04.233+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-20T22:48:04.566+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-20T22:48:04.566+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-20T22:48:04.567+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-20T22:48:04.933+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-20T22:48:04.933+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-20T22:48:05.200+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-20T22:48:05.217+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-20T22:48:05.250+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-20T22:48:06.466+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-20T22:48:06.483+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-20T22:48:07.100+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-20T22:48:07.116+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-20T22:48:08.578+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-20T22:48:08.626+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-20T22:48:08.659+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-20T22:48:08.883+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-20T22:48:08.885+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-20T22:48:08.899+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-20T22:48:09.186+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-20T22:48:09.234+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-20T22:48:09.283+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-20T22:48:09.489+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-20T22:48:09.510+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-20T22:48:09.510+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-20T22:48:10.707+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-20T22:48:11.328+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-20T22:48:31.649+05:30 ERROR 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.e.Exception.GlobalExceptionHandler   : Unhandled request failure for /api/employees/filter
+
+org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletResponse failed to flushBuffer: java.io.IOException: An established connection was aborted by the software in your host machine
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.handleIOException(StandardServletAsyncWebRequest.java:340) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.flushBuffer(StandardServletAsyncWebRequest.java:319) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.http.server.ServletServerHttpResponse.flush(ServletServerHttpResponse.java:124) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:268) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseEntityReturnValueHandler.handleReturnValue(ResponseEntityReturnValueHandler.java:80) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:77) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:135) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59) ~[tomcat-embed-websocket-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+Caused by: org.apache.catalina.connector.ClientAbortException: java.io.IOException: An established connection was aborted by the software in your host machine
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:293) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:255) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.Response.flushBuffer(Response.java:474) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.ResponseFacade.flushBuffer(ResponseFacade.java:184) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.flushBuffer(StandardServletAsyncWebRequest.java:316) ~[spring-web-7.1.0.jar:7.1.0]
+	... 43 common frames omitted
+Caused by: java.io.IOException: An established connection was aborted by the software in your host machine
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:132) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:97) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:53) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:532) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:151) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1836) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:969) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:937) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:922) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:603) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:141) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:222) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1286) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:463) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.Response.action(Response.java:240) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:289) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	... 47 common frames omitted
+
+2026-12-20T22:48:35.136+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-20T22:48:35.434+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-20T22:48:35.435+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-20T22:48:35.435+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-20T22:48:35.451+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-20T22:48:35.752+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-20T22:48:36.052+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-20T22:48:36.068+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-20T22:48:36.068+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-20T22:48:36.068+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-20T22:48:37.268+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-20T22:48:37.284+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-20T22:48:37.585+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 5
+2026-12-20T22:48:37.585+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-20T22:48:37.601+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 1
+2026-12-20T22:48:37.617+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 3
+2026-12-20T22:48:37.867+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-2] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-20T22:48:37.900+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-20T22:48:38.184+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-9] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 5
+2026-12-20T22:48:38.200+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-10] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-20T22:48:38.217+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-4] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 1
+2026-12-20T22:48:38.234+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-3] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 3
+2026-12-20T22:48:39.376+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 4
+2026-12-20T22:48:39.424+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 6
+2026-12-20T22:48:39.710+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 7
+2026-12-20T22:48:39.989+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-8] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 4
+2026-12-20T22:48:40.037+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-7] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 6
+2026-12-20T22:48:40.313+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-1] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 7
+2026-12-20T22:48:43.780+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Fetching department with employees: 2
+2026-12-20T22:48:44.396+05:30  INFO 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-6] o.e.ems.Service.DepartmentServiceImpl    : Department fetched successfully: 2
+2026-12-20T22:49:00.998+05:30 ERROR 24076 --- [EMS] [http-nio-0.0.0.0-8989-exec-5] o.e.e.Exception.GlobalExceptionHandler   : Unhandled request failure for /api/employees/filter
+
+org.springframework.web.context.request.async.AsyncRequestNotUsableException: ServletResponse failed to flushBuffer: java.io.IOException: An established connection was aborted by the software in your host machine
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.handleIOException(StandardServletAsyncWebRequest.java:340) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.flushBuffer(StandardServletAsyncWebRequest.java:319) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.http.server.ServletServerHttpResponse.flush(ServletServerHttpResponse.java:124) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:268) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseEntityReturnValueHandler.handleReturnValue(ResponseEntityReturnValueHandler.java:80) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:77) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:135) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:890) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59) ~[tomcat-embed-websocket-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+Caused by: org.apache.catalina.connector.ClientAbortException: java.io.IOException: An established connection was aborted by the software in your host machine
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:293) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:255) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.Response.flushBuffer(Response.java:474) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.ResponseFacade.flushBuffer(ResponseFacade.java:184) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleHttpServletResponse.flushBuffer(StandardServletAsyncWebRequest.java:316) ~[spring-web-7.1.0.jar:7.1.0]
+	... 43 common frames omitted
+Caused by: java.io.IOException: An established connection was aborted by the software in your host machine
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:132) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:97) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:53) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:532) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:151) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1836) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:969) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:937) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:922) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:603) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:141) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:222) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1286) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:463) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.Response.action(Response.java:240) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:289) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	... 47 common frames omitted
+
