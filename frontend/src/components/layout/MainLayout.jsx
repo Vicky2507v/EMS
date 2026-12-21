@@ -1,18 +1,24 @@
 import { useState } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
-import { Building2, LayoutDashboard, Menu, Users, X } from 'lucide-react';
+import { Building2, LayoutDashboard, LogOut, Menu, Users, UserCog, X } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import { useAuth } from '../../auth/AuthContext';
 
 const items = [
   { to: '/dashboard', label: 'Overview', icon: LayoutDashboard, end: true },
   { to: '/employees', label: 'Employees', icon: Users },
   { to: '/departments', label: 'Departments', icon: Building2 },
+  { to: '/admin/users', label: 'User accounts', icon: UserCog },
 ];
 
 export default function MainLayout() {
+  const { user, logout } = useAuth();
+  const navigate = useNavigate();
   const [open, setOpen] = useState(false);
   const location = useLocation();
   const title = location.pathname.startsWith('/employees') ? 'Employees'
-    : location.pathname.startsWith('/departments') ? 'Departments' : 'Overview';
+    : location.pathname.startsWith('/departments') ? 'Departments'
+      : location.pathname.includes('/users') ? 'User accounts' : 'Overview';
 
   return <div className="app-shell">
     {open && <button className="sidebar-scrim" aria-label="Close navigation" onClick={() => setOpen(false)} />}
@@ -38,7 +44,7 @@ export default function MainLayout() {
       <header className="topbar">
         <button className="icon-button menu-toggle" onClick={() => setOpen(true)} aria-label="Open menu"><Menu size={21} /></button>
         <div className="topbar-crumb"><span>Workspace</span><span className="crumb-divider">/</span><strong>{title}</strong></div>
-        <div className="topbar-profile"><div className="avatar">HR</div><div className="profile-copy"><strong>Administrator</strong><span>HR team</span></div></div>
+        <div className="topbar-profile"><div className="avatar">{user?.email?.[0]?.toUpperCase() || 'H'}</div><div className="profile-copy"><strong>{user?.employeeName || user?.email}</strong><span>HR Administrator</span></div><button className="icon-button" aria-label="Sign out" title="Sign out" onClick={async () => { await logout(); navigate('/login', { replace: true }); }}><LogOut size={17} /></button></div>
       </header>
       <div className="page-content"><Outlet /></div>
       <footer className="app-footer">Orgnexa <span>·</span> Employee management</footer>

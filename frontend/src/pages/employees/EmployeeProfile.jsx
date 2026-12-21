@@ -35,13 +35,20 @@ export default function EmployeeProfile({ initialTab = 'overview' }) {
     setLoading(true); setError(''); setNotFound(false); setEmployee(null); setTeam([]); setHistory([]);
     Promise.all([
       employeeApi.profile(id, controller.signal), employeeApi.team(id, controller.signal),
-      employeeApi.history(id, controller.signal), employeeApi.filter({ status: 'ACTIVE', size: 100 }, controller.signal),
-    ]).then(([profile, directReports, changes, allPeople]) => {
-      setEmployee(profile); setTeam(directReports); setHistory(changes); setPeople(allPeople.content || []);
+      employeeApi.history(id, controller.signal),
+    ]).then(([profile, directReports, changes]) => {
+      setEmployee(profile); setTeam(directReports); setHistory(changes);
     }).catch((e) => { if (e.name !== 'CanceledError') { setNotFound(e?.response?.status === 404); setError(getApiError(e)); } })
       .finally(() => { if (!controller.signal.aborted) setLoading(false); });
     return () => controller.abort();
   }, [id]);
+  useEffect(() => {
+    if (!employee?.departmentId) { setPeople([]); return; }
+    const controller = new AbortController();
+    employeeApi.managersByDepartment(employee.departmentId, controller.signal).then(setPeople)
+      .catch((e) => { if (e.name !== 'CanceledError') setError(getApiError(e)); });
+    return () => controller.abort();
+  }, [employee?.departmentId]);
 
   const reload = async () => {
     const [profile, directReports, changes] = await Promise.all([employeeApi.profile(id), employeeApi.team(id), employeeApi.history(id)]);

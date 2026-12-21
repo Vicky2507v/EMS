@@ -6,7 +6,7 @@ import { employeeApi } from '../../api/employeeApi';
 import { departmentApi } from '../../api/departmentApi';
 
 vi.mock('../../api/employeeApi', () => ({ employeeApi: {
-  list: vi.fn(), filter: vi.fn(), remove: vi.fn(), export: vi.fn(),
+  list: vi.fn(), managers: vi.fn(), filter: vi.fn(), remove: vi.fn(), export: vi.fn(), stats: vi.fn(),
 } }));
 vi.mock('../../api/departmentApi', () => ({ departmentApi: { list: vi.fn() } }));
 
@@ -15,6 +15,8 @@ afterEach(() => cleanup());
 describe('EmployeeList URL filters', () => {
   it('loads filtered page state from URL parameters', async () => {
     employeeApi.list.mockResolvedValue([]);
+    employeeApi.managers.mockResolvedValue([]);
+    employeeApi.stats.mockResolvedValue({ totalEmployees: 11, activeEmployees: 9, onLeaveEmployees: 1, departments: 3 });
     employeeApi.filter.mockResolvedValue({ content: [{
       id: 12, name: 'Nora Singh', employeeCode: 'EMP-0012', email: 'nora@example.com',
       phone: '555-0112', departmentName: 'Design', designation: 'Designer', employmentStatus: 'ACTIVE', salary: 72000,

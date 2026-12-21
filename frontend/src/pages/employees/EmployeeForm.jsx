@@ -10,6 +10,7 @@ export default function EmployeeForm({ employee, onClose, onSaved }) {
   const [form, setForm] = useState(blank);
   const [departments, setDepartments] = useState([]);
   const [managers, setManagers] = useState([]);
+  const [loadingManagers, setLoadingManagers] = useState(false);
   const [loadingDepartments, setLoadingDepartments] = useState(true);
   const [error, setError] = useState('');
   const [fieldError, setFieldError] = useState({});
@@ -17,17 +18,34 @@ export default function EmployeeForm({ employee, onClose, onSaved }) {
 
   useEffect(() => {
     const controller = new AbortController();
-    Promise.all([departmentApi.list(controller.signal), employeeApi.filter({ status: 'ACTIVE', size: 100 }, controller.signal)])
-      .then(([rows, people]) => { setDepartments(Array.isArray(rows) ? rows : []); setManagers(Array.isArray(people?.content) ? people.content : []); })
+    departmentApi.list(controller.signal)
+      .then((rows) => { setDepartments(Array.isArray(rows) ? rows : []); })
       .catch((e) => { if (e.name !== 'CanceledError') setError(getApiError(e)); })
       .finally(() => setLoadingDepartments(false));
     if (employee) setForm({ ...blank, ...employee, departmentId: employee.departmentId ?? '', managerId: employee.managerId ?? '' });
     return () => controller.abort();
   }, [employee]);
 
+  useEffect(() => {
+    if (!form.departmentId) { setManagers([]); setLoadingManagers(false); return; }
+    const controller = new AbortController();
+    setLoadingManagers(true);
+    employeeApi.managersByDepartment(form.departmentId, controller.signal)
+      .then((eligible) => {
+        const result = Array.isArray(eligible) ? eligible : [];
+        setManagers(result);
+        setForm((current) => current.managerId && !result.some((item) => String(item.id) === String(current.managerId))
+          ? { ...current, managerId: '' } : current);
+      })
+      .catch((e) => { if (e.name !== 'CanceledError') { setManagers([]); setError(getApiError(e)); } })
+      .finally(() => { if (!controller.signal.aborted) setLoadingManagers(false); });
+    return () => controller.abort();
+  }, [form.departmentId]);
+
   const change = (event) => {
     const { name, value } = event.target;
-    setForm((current) => ({ ...current, [name]: value }));
+    setForm((current) => ({ ...current, [name]: value, ...(name === 'departmentId' ? { managerId: '' } : {}) }));
+    if (name === 'departmentId') setManagers([]);
     setFieldError((current) => ({ ...current, [name]: '' }));
   };
   const validate = () => {
@@ -78,7 +96,7 @@ export default function EmployeeForm({ employee, onClose, onSaved }) {
         {input('Joining date', 'joiningDate', 'date')}
         {input('Probation end date', 'probationEndDate', 'date')}
         <div className="form-field"><label htmlFor="employee-employmentType">Employment type</label><select id="employee-employmentType" name="employmentType" className="form-select" value={form.employmentType || 'FULL_TIME'} onChange={change}><option value="FULL_TIME">Full time</option><option value="PART_TIME">Part time</option><option value="CONTRACT">Contract</option><option value="INTERN">Intern</option></select></div>
-        <div className="form-field"><label htmlFor="employee-managerId">Reporting manager</label><select id="employee-managerId" name="managerId" className="form-select" value={form.managerId ?? ''} onChange={change}><option value="">No reporting manager</option>{managers.filter((person) => person.id !== employee?.id && person.employmentStatus === 'ACTIVE').map((person) => <option value={person.id} key={person.id}>{person.name} · {person.designation || person.employeeCode}</option>)}</select></div>
+        <div className="form-field"><label htmlFor="employee-managerId">Reporting manager</label><select id="employee-managerId" name="managerId" className="form-select" value={form.managerId ?? ''} onChange={change} disabled={!form.departmentId || loadingManagers}><option value="">No reporting manager</option>{managers.filter((person) => person.id !== employee?.id).map((person) => <option value={person.id} key={person.id}>{person.name} · {person.designation || person.employeeCode}</option>)}</select><small className="field-hint">{loadingManagers ? 'Loading managers for this department…' : form.departmentId && managers.length === 0 ? 'No active managers are available in this department.' : 'Only active managers in the selected department are listed.'}</small></div>
         <div className="form-field"><label htmlFor="employee-address">Address</label><textarea id="employee-address" name="address" className="form-control" rows="2" value={form.address || ''} onChange={change} maxLength="1000" /></div>
         {input('Emergency contact', 'emergencyContact', 'tel', { placeholder: 'Name and phone number' })}
         <div className="form-field"><label htmlFor="employee-departmentId">Department<span className="required-mark"> *</span></label><select id="employee-departmentId" name="departmentId" className={`form-select ${fieldError.departmentId ? 'is-invalid' : ''}`} value={form.departmentId} onChange={change}><option value="">Select department</option>{departments.map((d) => <option value={d.id} key={d.id}>{d.name}</option>)}</select>{fieldError.departmentId && <div className="invalid-feedback">{fieldError.departmentId}</div>}{departments.length === 0 && <small className="field-hint">Add a department before creating an employee.</small>}</div>

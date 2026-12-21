@@ -16,6 +16,9 @@ import org.example.ems.Entity.EmploymentStatus;
 import org.example.ems.Service.EmployeeExportService;
 import org.example.ems.Exception.EmployeeNotFoundException;
 import org.example.ems.Service.EmployeeService;
+import org.example.ems.Service.UserAccountManagementService;
+import org.example.ems.Service.EmployeeStatsService;
+import org.springframework.security.access.prepost.PreAuthorize;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -35,14 +38,19 @@ import java.util.List;
         description = "APIs for managing employee records"
 )
 @RestController
+@PreAuthorize("hasRole('HR_ADMIN')")
 public class EmployeeController {
 
     private final EmployeeService employeeService;
     private final EmployeeExportService employeeExportService;
+    private final UserAccountManagementService accountManagement;
+    private final EmployeeStatsService statsService;
 
-    public EmployeeController(EmployeeService employeeService, EmployeeExportService employeeExportService) {
+    public EmployeeController(EmployeeService employeeService, EmployeeExportService employeeExportService, UserAccountManagementService accountManagement, EmployeeStatsService statsService) {
         this.employeeService = employeeService;
         this.employeeExportService = employeeExportService;
+        this.accountManagement = accountManagement;
+        this.statsService = statsService;
     }
     @Operation(
             summary = "Add Employee",
@@ -60,6 +68,8 @@ public class EmployeeController {
     @PostMapping("/api/addEmployee")
     public ResponseEntity<EmployeeResponseDTO> createEmployee(
             @Valid @RequestBody EmployeeRequestDTO employee) {
+
+        if (employee.getManagerId() != null) accountManagement.validateManagerForDepartment(employee.getManagerId(), employee.getDepartmentId());
 
         EmployeeResponseDTO response =
                 employeeService.createEmployee(employee);
@@ -127,6 +137,13 @@ public class EmployeeController {
     )
     @PutMapping("/api/updateEmployee/{id}")
     public ResponseEntity<EmployeeResponseDTO> updateEmployee(@PathVariable Long id, @Valid @RequestBody EmployeeRequestDTO employee) {
+
+        if (employee.getManagerId() != null) accountManagement.validateManagerForDepartment(employee.getManagerId(), employee.getDepartmentId());
+        else {
+            EmployeeResponseDTO current = employeeService.getEmployeeProfile(id);
+            if (current.getManagerId() != null && !java.util.Objects.equals(current.getDepartmentId(), employee.getDepartmentId()))
+                accountManagement.validateManagerForDepartment(current.getManagerId(), employee.getDepartmentId());
+        }
 
         EmployeeResponseDTO updatedEmployee = employeeService.updateEmployee(id, employee);
 
@@ -280,6 +297,12 @@ public class EmployeeController {
     @PutMapping("/api/employees/{id}/profile")
     public ResponseEntity<EmployeeResponseDTO> updateEmployeeProfile(@PathVariable Long id,
             @Valid @RequestBody EmployeeRequestDTO request) {
+        if (request.getManagerId() != null) accountManagement.validateManagerForDepartment(request.getManagerId(), request.getDepartmentId());
+        else {
+            EmployeeResponseDTO current = employeeService.getEmployeeProfile(id);
+            if (current.getManagerId() != null && !java.util.Objects.equals(current.getDepartmentId(), request.getDepartmentId()))
+                accountManagement.validateManagerForDepartment(current.getManagerId(), request.getDepartmentId());
+        }
         return ResponseEntity.ok(employeeService.updateEmployeeProfile(id, request));
     }
 
@@ -291,6 +314,8 @@ public class EmployeeController {
 
     @PutMapping("/api/employees/{id}/manager/{managerId}")
     public ResponseEntity<EmployeeResponseDTO> assignManager(@PathVariable Long id, @PathVariable Long managerId) {
+        EmployeeResponseDTO employee = employeeService.getEmployeeProfile(id);
+        accountManagement.validateManagerForDepartment(managerId, employee.getDepartmentId());
         return ResponseEntity.ok(employeeService.assignManager(id, managerId));
     }
 
@@ -322,6 +347,9 @@ public class EmployeeController {
             @PageableDefault(size = 10, sort = "name", direction = Sort.Direction.ASC) Pageable pageable) {
         return ResponseEntity.ok(employeeService.filterEmployees(filter, pageable));
     }
+
+    @GetMapping("/api/employees/stats")
+    public ResponseEntity<org.example.ems.DTO.EmployeeStatsDTO> employeeStats() { return ResponseEntity.ok(statsService.stats()); }
 
     @GetMapping("/api/employees/{id}/history")
     public ResponseEntity<List<EmployeeHistoryDTO>> getEmployeeHistory(@PathVariable Long id) {

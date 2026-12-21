@@ -26,4 +26,14 @@ export const employeeApi = {
     return Array.isArray(data) ? data : [data];
   },
   byDepartmentId: async (id) => (await api.get(`/api/departments/${id}/employees`)).data,
+  managersByDepartment: async (id, signal) => (await api.get(`/api/managers/department/${id}`, { signal })).data,
+  managers: async (signal) => (await api.get('/api/managers', { signal })).data,
+  stats: async (signal) => (await api.get('/api/employees/stats', { signal })).data,
+  myProfile: async (signal) => (await api.get('/api/me/profile', { signal })).data,
+  updateMyProfile: async (payload) => (await api.put('/api/me/profile', payload)).data,
+  myHistory: async (signal) => (await api.get('/api/me/history', { signal })).data,
+  managerDashboard: async (signal) => (await api.get('/api/manager/dashboard', { signal })).data,
+  managerTeam: async (signal) => (await api.get('/api/manager/team', { signal })).data,
+  managerTeamFilter: async (params, signal) => (await api.get('/api/manager/team/filter', { params, signal })).data,
+  managerMember: async (id, signal) => (await api.get(`/api/manager/team/${id}`, { signal })).data,
 };

@@ -10,12 +10,14 @@ import org.example.ems.Service.DepartmentService;
 import org.example.ems.Service.EmployeeService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 import java.util.Optional;
 
 @RestController
+@PreAuthorize("hasRole('HR_ADMIN')")
 public class DepartmentController {
 
     private final DepartmentService departmentService;

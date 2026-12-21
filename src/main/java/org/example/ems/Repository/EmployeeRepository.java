@@ -42,9 +42,11 @@ public interface EmployeeRepository
 
     // Reporting Manager
     List<Employee> findByManager_Id(Long managerId);
+    List<Employee> findByManager_IdAndDepartment_Id(Long managerId, Long departmentId);
 
     // Employment Status
     List<Employee> findByEmploymentStatus(EmploymentStatus employmentStatus);
+    long countByEmploymentStatus(EmploymentStatus employmentStatus);
 
     // Employment Type
     List<Employee> findByEmploymentType(EmploymentType employmentType);

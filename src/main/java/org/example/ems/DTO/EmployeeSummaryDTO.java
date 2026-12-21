@@ -1,10 +1,17 @@
 package org.example.ems.DTO;
 
+import org.example.ems.Entity.EmploymentStatus;
+
 public class EmployeeSummaryDTO {
     private Long id;
     private String name;
     private String designation;
     private String email;
+    private String employeeCode;
+    private String departmentName;
+    private EmploymentStatus employmentStatus;
+    private String profilePhotoUrl;
+    private String managerName;
 
     public Long getId() {
         return id;
@@ -37,4 +44,14 @@ public class EmployeeSummaryDTO {
     public void setEmail(String email) {
         this.email = email;
     }
+    public String getEmployeeCode() { return employeeCode; }
+    public void setEmployeeCode(String employeeCode) { this.employeeCode = employeeCode; }
+    public String getDepartmentName() { return departmentName; }
+    public void setDepartmentName(String departmentName) { this.departmentName = departmentName; }
+    public EmploymentStatus getEmploymentStatus() { return employmentStatus; }
+    public void setEmploymentStatus(EmploymentStatus employmentStatus) { this.employmentStatus = employmentStatus; }
+    public String getProfilePhotoUrl() { return profilePhotoUrl; }
+    public void setProfilePhotoUrl(String profilePhotoUrl) { this.profilePhotoUrl = profilePhotoUrl; }
+    public String getManagerName() { return managerName; }
+    public void setManagerName(String managerName) { this.managerName = managerName; }
 }

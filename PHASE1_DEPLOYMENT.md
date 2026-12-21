@@ -46,4 +46,41 @@ npm test
 npm run build
 ```
 
-The current application has no authentication or authorization. Do not expose employee records to the public internet or use it with real HR data until access control, audit identity, and privacy controls have been implemented and reviewed. The history actor currently identifies itself as `system (authentication not configured)`.
+## Phase 2 authentication and security
+
+Flyway migration `V3__security_accounts_and_sessions.sql` adds user accounts, hashed refresh sessions, and password reset challenges. It leaves V1 and V2 unchanged. The application now requires HTTPS in production and uses short-lived signed bearer tokens, rotating HttpOnly refresh cookies, BCrypt password hashes, role checks, and authenticated history actors.
+
+Set these additional Render environment variables:
+
+| Variable | Value |
+| --- | --- |
+| `JWT_SECRET` | Base64 encoded random secret containing at least 32 bytes; keep stable across instances |
+| `PASSWORD_RESET_HASH_SECRET` | Separate random secret of at least 32 characters |
+| `SECURITY_BOOTSTRAP_ADMIN_EMAIL` | Initial HR administrator email, only used if the account table is empty |
+| `SECURITY_BOOTSTRAP_ADMIN_PASSWORD` | Strong initial password; remove from environment after first successful bootstrap |
+| `AUTH_COOKIE_SECURE` | `true` in production; `false` for local HTTP development |
+| `MAIL_HOST` | SMTP server host for password reset messages |
+| `MAIL_PORT` | SMTP server port, commonly 587 with STARTTLS |
+| `MAIL_USERNAME` | SMTP account |
+| `MAIL_PASSWORD` | SMTP credential or app password |
+| `MAIL_FROM` | Verified sender address |
+
+Generate secrets with a cryptographically secure random generator. Do not use the example strings from test configuration. Keep JWT and OTP hash secrets identical across backend instances, and rotate them only with a planned session invalidation. Configure `CORS_ALLOWED_ORIGINS` with exact frontend origins, comma-separated if needed. The browser refresh cookie uses `SameSite=None; Secure` in production. Vercel and Render default domains are cross-site, and browser third-party-cookie policies may block that cookie; use same-site custom domains or a same-site reverse proxy for reliable session restoration.
+
+On first deployment, confirm the Railway database backup, deploy the backend, and inspect Flyway's V3 result before creating accounts. If the account table is empty, startup requires bootstrap email and password. Sign in once as that administrator, then remove the bootstrap password from the environment. HR administrators provision linked employee and manager accounts in **User accounts**; employee and manager account email must match the linked employee record.
+
+### Role access
+
+| Role | Main access |
+| --- | --- |
+| `HR_ADMIN` | Employee and department administration, user accounts, all employee records and filters |
+| `MANAGER` | Dashboard and direct reports in the manager's department; limited employee fields |
+| `EMPLOYEE` | Own profile, permitted contact updates, own department and history, password change |
+
+Key endpoints include `/api/auth/login`, `/api/auth/refresh`, `/api/auth/logout`, `/api/auth/me`, `/api/auth/change-password`, `/api/auth/forgot-password`, `/api/auth/verify-otp`, `/api/auth/reset-password`, `/api/admin/users`, `/api/managers/department/{departmentId}`, `/api/manager/dashboard`, `/api/manager/team`, and `/api/me/profile`. Employee and department administration endpoints require `HR_ADMIN`; manager and self-service endpoints apply server-side ownership and department checks.
+
+Password reset uses a six-digit, five-minute OTP, limits attempts and request frequency, and returns an enumeration-safe response. SMTP must be configured for delivery. A database record or a generic successful response does not prove email delivery.
+
+### Verification status
+
+The automated backend and frontend checks are the local verification for this implementation. The MySQL V3 migration and SMTP delivery must still be confirmed in the target Railway/Render environment, and browser cookie behavior must be checked on the deployed frontend/backend domains. No production deployment has been performed.

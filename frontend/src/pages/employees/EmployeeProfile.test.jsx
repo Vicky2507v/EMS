@@ -5,7 +5,7 @@ import EmployeeProfile from './EmployeeProfile';
 import { employeeApi } from '../../api/employeeApi';
 
 vi.mock('../../api/employeeApi', () => ({ employeeApi: {
-  profile: vi.fn(), team: vi.fn(), history: vi.fn(), list: vi.fn(), filter: vi.fn(),
+  profile: vi.fn(), team: vi.fn(), history: vi.fn(), list: vi.fn(), filter: vi.fn(), managersByDepartment: vi.fn(),
   updateStatus: vi.fn(), assignManager: vi.fn(), removeManager: vi.fn(),
   uploadPhoto: vi.fn(), removePhoto: vi.fn(),
 } }));
@@ -21,6 +21,7 @@ describe('EmployeeProfile direct route loading', () => {
     employeeApi.history.mockResolvedValue([]);
     employeeApi.list.mockResolvedValue([]);
     employeeApi.filter.mockResolvedValue({ content: [] });
+    employeeApi.managersByDepartment.mockResolvedValue([]);
 
     render(<MemoryRouter initialEntries={['/employees/7']}><Routes><Route path="/employees/:id" element={<EmployeeProfile />} /></Routes></MemoryRouter>);
 
@@ -35,6 +36,7 @@ describe('EmployeeProfile direct route loading', () => {
     employeeApi.history.mockResolvedValue([]);
     employeeApi.list.mockResolvedValue([]);
     employeeApi.filter.mockResolvedValue({ content: [] });
+    employeeApi.managersByDepartment.mockResolvedValue([]);
     function SwitchId() { const navigate = useNavigate(); return <><button onClick={() => navigate('/employees/9')}>Next employee</button><EmployeeProfile /></>; }
     render(<MemoryRouter initialEntries={['/employees/8']}><Routes><Route path="/employees/:id" element={<SwitchId />} /></Routes></MemoryRouter>);
     expect(await screen.findByRole('heading', { name: 'Mia Chen' })).toBeInTheDocument();
